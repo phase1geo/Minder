@@ -198,20 +198,14 @@ public class ReleaseNotes : Granite.Dialog {
   // Create the HTML document
   private string make_release_html( Xml.Node* description, string version, string date ) {
 
-    Xml.Doc*  doc   = new Xml.Doc( "1.0" );
-    Xml.Node* body  = new Xml.Node( null, "body" );
-
-    doc->set_root_element( body );
+    Xml.Node* body = new Xml.Node( null, "body" );
 
     add_release( body, description, true, version, date );
 
-    string html = "";
-    doc->dump_memory_format( out html );
-    delete doc;
+    var buf = new Xml.Buffer();
+    buf.node_dump( null, body, 0, 1 );
 
-    var lines = html.split( "\n" );
-
-    return( string.joinv( "\n", lines[2:lines.length-1] ) );
+    return( buf.content() );
 
   }
 
