@@ -91,6 +91,7 @@
         <ul>
           <li>Updated Swedish translation (thanks to Jonatan Nyberg).</li>
           <li>Updated Italian translation (thanks to Albano Battistella).</li>
+          <li>Enhanced release notes parser and display.</li>
         </ul>
         <p>Bug Fixes</p>
         <ul>
