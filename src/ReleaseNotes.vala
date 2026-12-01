@@ -23,10 +23,11 @@ using Gtk;
 
 public class ReleaseNotes : Granite.Dialog {
 
-  private WebKit.WebView _viewer;
-  private Array<string>  _notes;
-  private bool           _on_startup   = false;
-  private int            _max_releases = 10;
+  private TextView   _viewer;
+  private TextBuffer _buffer;
+  private int        _num_releases = 0;
+  private bool       _on_startup   = false;
+  private int        _max_releases = 10;
 
   //-------------------------------------------------------------
   // Displays the release notes window.
@@ -40,36 +41,87 @@ public class ReleaseNotes : Granite.Dialog {
       default_height: 600
     );
 
-    _notes = new Array<string>();
-
-    var settings = new WebKit.Settings() {
-      enable_javascript                     = false,
-      allow_file_access_from_file_urls      = true,
-      allow_universal_access_from_file_urls = true,
-      enable_developer_extras               = false
+    _viewer = new TextView() {
+      editable      = false,
+      cursor_visible = false,
+      wrap_mode     = WrapMode.WORD_CHAR,
+      left_margin   = 16,
+      right_margin  = 16,
+      top_margin    = 16,
+      bottom_margin = 16
     };
 
-    _viewer = new WebKit.WebView() {
-      halign   = Align.FILL,
-      valign   = Align.FILL,
-      hexpand  = true,
-      vexpand  = true,
-      settings = settings
+    _buffer = _viewer.buffer;
+
+    create_tags();
+
+    var sw = new ScrolledWindow() {
+      halign            = Align.FILL,
+      valign            = Align.FILL,
+      hexpand           = true,
+      vexpand           = true,
+      hscrollbar_policy = PolicyType.NEVER,
+      child             = _viewer
     };
 
-    // Suppress displaying the contextual menu to avoid issues
-    _viewer.context_menu.connect( (menu, hit) => {
-      return( true );
-    });
-
-    var box = new Box( Orientation.VERTICAL, 0 );
-    box.append( _viewer );
-
-    get_content_area().append( box );
+    get_content_area().append( sw );
 
     var close_button = (Gtk.Button)add_button( _("Close"), Gtk.ResponseType.CLOSE );
     close_button.clicked.connect(() => {
       destroy();
+    });
+
+  }
+
+  //-------------------------------------------------------------
+  // Creates the text tags that mimic the HTML elements that were
+  // previously rendered by the web view.
+  private void create_tags() {
+
+    var table = _buffer.tag_table;
+
+    // <h1> - Release number
+    table.add( new TextTag( "h1" ) {
+      scale               = 2.0,
+      weight              = (int)Pango.Weight.BOLD,
+      pixels_below_lines  = 4
+    });
+
+    // <p><i>date</i></p>
+    table.add( new TextTag( "date" ) {
+      style               = Pango.Style.ITALIC,
+      pixels_below_lines  = 12
+    });
+
+    // <h3> - Section titles (New, Changes, Bug Fixes, ...)
+    table.add( new TextTag( "h3" ) {
+      scale               = 1.17,
+      weight              = (int)Pango.Weight.BOLD,
+      pixels_above_lines  = 10,
+      pixels_below_lines  = 4
+    });
+
+    // "Important" paragraphs
+    table.add( new TextTag( "important" ) {
+      weight              = (int)Pango.Weight.BOLD,
+      foreground          = "#e01b24",
+      pixels_above_lines  = 10,
+      pixels_below_lines  = 4
+    });
+
+    // <li> - hanging indent so that wrapped lines align with the item text
+    table.add( new TextTag( "li" ) {
+      left_margin         = 40,
+      indent              = -16,
+      pixels_below_lines  = 3
+    });
+
+    // <hr> - a tiny line whose paragraph background fills the full width
+    var hr_color = Gdk.RGBA();
+    hr_color.parse( "rgba(128,128,128,0.5)" );
+    table.add( new TextTag( "hr" ) {
+      size_points                = 1.0,
+      paragraph_background_rgba  = hr_color
     });
 
   }
@@ -116,7 +168,7 @@ public class ReleaseNotes : Granite.Dialog {
 
   //-------------------------------------------------------------
   // Opens the appdata file and extract the release notes so that
-  // we can output it to the web view.
+  // we can output it to the text view.
   private void load_xml( string last_version ) {
 
     var file = File.new_for_uri( "resource:///io/github/phase1geo/minder/appdata.xml" );
@@ -126,8 +178,9 @@ public class ReleaseNotes : Granite.Dialog {
         uint8[] contents;
         string  etag_out;
         if( file.load_contents_async.end( res, out contents, out etag_out ) ) {
+          _buffer.text  = "";
+          _num_releases = 0;
           parse_xml( (string)contents, last_version );
-          _viewer.load_html( make_html(), null );
         } else {
           stdout.printf( "ERROR: Unable to load resource file contents\n" );
         }
@@ -139,8 +192,8 @@ public class ReleaseNotes : Granite.Dialog {
   }
 
   //-------------------------------------------------------------
-  // Parses the release notes contents, extracting release information
-  // as it finds it.
+  // Parses the release notes contents, adding each release to the
+  // text buffer as it is found.
   private bool parse_xml( string contents, string last_version ) {
 
     Xml.Doc* doc = Xml.Parser.read_memory( contents, contents.length, null, null, (Xml.ParserOption.HUGE | Xml.ParserOption.NOWARNING) );
@@ -159,14 +212,14 @@ public class ReleaseNotes : Granite.Dialog {
             assert( version != null );
             assert( date != null );
             if( ( _on_startup && (Utils.compare_versions( version, last_version ) != 1)) ||
-                (!_on_startup && (_notes.length >= _max_releases)) ) {
+                (!_on_startup && (_num_releases >= _max_releases)) ) {
               delete doc;
               return( true );
             }
             for( Xml.Node* it3 = it2->children; it3 != null; it3 = it3->next ) {
               if( (it3->type == Xml.ElementType.ELEMENT_NODE) && (it3->name == "description") ) {
-                var html = make_release_html( it3, version, date );
-                _notes.append_val( html );
+                add_release( it3, version, date );
+                _num_releases++;
               }
             }
           }
@@ -181,62 +234,90 @@ public class ReleaseNotes : Granite.Dialog {
   }
 
   //-------------------------------------------------------------
-  // Create the HTML document
-  private string make_html() {
+  // Appends the text to the end of the buffer, applying the given
+  // tag (if specified) to the inserted text.
+  private void append( string text, string? tag = null ) {
 
-    string[] body = {};
+    TextIter start, end;
 
-    for( int i=0; i<_notes.length; i++ ) {
-      body += _notes.index( i );
+    _buffer.get_end_iter( out end );
+    var start_offset = end.get_offset();
+
+    _buffer.insert( ref end, text, -1 );
+
+    if( tag != null ) {
+      _buffer.get_iter_at_offset( out start, start_offset );
+      _buffer.get_end_iter( out end );
+      _buffer.apply_tag_by_name( tag, start, end );
     }
 
-    return( "<html><head/><body>%s</body></html>".printf( string.joinv( "<br/><hr/><br/>", body ) ) );
+  }
+
+  //-------------------------------------------------------------
+  // Collapses all runs of whitespace (including the newlines and
+  // indentation from the XML source) into single spaces.
+  private string normalize( string? text ) {
+
+    string[] words = {};
+
+    if( text == null ) {
+      return( "" );
+    }
+
+    foreach( var word in text.split_set( " \t\r\n" ) ) {
+      if( word != "" ) {
+        words += word;
+      }
+    }
+
+    return( string.joinv( " ", words ) );
 
   }
 
   //-------------------------------------------------------------
-  // Create the HTML document
-  private string make_release_html( Xml.Node* description, string version, string date ) {
+  // Appends the description information to the text buffer.
+  private void add_release( Xml.Node* description, string version, string date ) {
 
-    Xml.Node* body = new Xml.Node( null, "body" );
+    // Separate this release from the previous one (<br/><hr/><br/>)
+    if( _num_releases > 0 ) {
+      append( "\n" );
+      append( "\n", "hr" );
+      append( "\n" );
+    }
 
-    add_release( body, description, true, version, date );
-
-    var buf = new Xml.Buffer();
-    buf.node_dump( null, body, 0, 1 );
-
-    return( buf.content() );
-
-  }
-
-  //-------------------------------------------------------------
-  // Appends the description information to the body.
-  private void add_release( Xml.Node* body, Xml.Node* description, bool first, string version, string date ) {
-
-    Xml.Node* h1 = new Xml.Node( null, "h1" ); 
-    Xml.Node* p  = new Xml.Node( null, "p" );
-    Xml.Node* i  = new Xml.Node( null, "i" );
-    Xml.Node* br = new Xml.Node( null, "br" );
-
-    h1->set_content( _( "Release %s" ).printf( version ) );
-    body->add_child( h1 );
-
-    i->set_content( date );
-    p->add_child( i );
-    body->add_child( p );
-
-    body->add_child( br );
+    append( _( "Release %s" ).printf( version ) + "\n", "h1" );
+    append( date + "\n", "date" );
 
     for( Xml.Node* it = description->children; it != null; it = it->next ) {
-      Xml.Node* node = it->copy( 1 );
-      if( (it->type == Xml.ElementType.ELEMENT_NODE) && (it->name == "p") ) {
-        if( it->get_content().has_prefix( "Important" ) ) {
-          node->set_prop( "style", "color: red; font-weight: bold;" );
-        } else {
-          node->set_name( "h3" );
-        }
+
+      if( it->type != Xml.ElementType.ELEMENT_NODE ) {
+        continue;
       }
-      body->add_child( node );
+
+      switch( it->name ) {
+
+        case "p" :
+          var text = normalize( it->get_content() );
+          append( text + "\n", text.has_prefix( "Important" ) ? "important" : "h3" );
+          break;
+
+        case "ul" :
+        case "ol" :
+          var num = 1;
+          for( Xml.Node* li = it->children; li != null; li = li->next ) {
+            if( (li->type == Xml.ElementType.ELEMENT_NODE) && (li->name == "li") ) {
+              var marker = (it->name == "ol") ? "%d.".printf( num++ ) : "\u2022";
+              append( "%s\t%s\n".printf( marker, normalize( li->get_content() ) ), "li" );
+            }
+          }
+          break;
+
+        default :
+          append( normalize( it->get_content() ) + "\n" );
+          break;
+
+      }
+
     }
 
   }
