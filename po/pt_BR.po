@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 21:47-0600\n"
+"POT-Creation-Date: 2026-11-30 21:38-0600\n"
 "PO-Revision-Date: 2019-03-24 15:24+0100\n"
 "Last-Translator: Helder Bertoldo <helder.bertoldo@gmail.com>\n"
 "Language-Team: none\n"
@@ -1797,7 +1797,7 @@ msgstr "Lista de Atalhos"
 msgid "Documentation"
 msgstr "Documento sem Nome"
 
-#: src/MainWindow.vala:1403 src/ReleaseNotes.vala:36
+#: src/MainWindow.vala:1403 src/ReleaseNotes.vala:37
 #, fuzzy
 msgid "Release Notes"
 msgstr "Balancear Nós"
@@ -2553,7 +2553,7 @@ msgstr "Atalhos do Minder"
 msgid "Advanced"
 msgstr "Avance"
 
-#: src/Preferences.vala:93 src/ReleaseNotes.vala:70 src/StyleInspector.vala:254
+#: src/Preferences.vala:93 src/ReleaseNotes.vala:69 src/StyleInspector.vala:254
 #, fuzzy
 msgid "Close"
 msgstr "Fechar"
@@ -2842,7 +2842,7 @@ msgstr "Balancear Nós"
 msgid "Insert"
 msgstr "inserir nó"
 
-#: src/ReleaseNotes.vala:227
+#: src/ReleaseNotes.vala:288
 #, c-format
 msgid "Release %s"
 msgstr ""

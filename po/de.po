@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-21 21:47-0600\n"
+"POT-Creation-Date: 2026-11-30 21:38-0600\n"
 "PO-Revision-Date: 2026-10-12 22:02+0200\n"
 "Last-Translator: Benjamin Weis <benjamin.weis@gmx.com>\n"
 "Language-Team: \n"
@@ -1663,7 +1663,7 @@ msgstr "Übersicht über Tastenkombinationen"
 msgid "Documentation"
 msgstr "Dokumentation"
 
-#: src/MainWindow.vala:1403 src/ReleaseNotes.vala:36
+#: src/MainWindow.vala:1403 src/ReleaseNotes.vala:37
 msgid "Release Notes"
 msgstr "Versionshinweise"
 
@@ -2364,7 +2364,7 @@ msgstr "Tastenkombinationen"
 msgid "Advanced"
 msgstr "Erweitert"
 
-#: src/Preferences.vala:93 src/ReleaseNotes.vala:70 src/StyleInspector.vala:254
+#: src/Preferences.vala:93 src/ReleaseNotes.vala:69 src/StyleInspector.vala:254
 msgid "Close"
 msgstr "Schließen"
 
@@ -2686,7 +2686,7 @@ msgstr "Ersetzen"
 msgid "Insert"
 msgstr "Einfügen"
 
-#: src/ReleaseNotes.vala:227
+#: src/ReleaseNotes.vala:288
 #, c-format
 msgid "Release %s"
 msgstr "Version %s"
