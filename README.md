@@ -114,6 +114,12 @@ For Fedora users, install the RPM package with:
 
 `$ sudo dnf install minder`
 
+### openSUSE Tumbleweed
+
+Minder is packaged in openSUSE Tumbleweed, install it with `zypper`:
+
+`$ sudo zypper install minder`
+
 ### Debian/Ubuntu
 
 Debian/Ubuntu package is also available:
