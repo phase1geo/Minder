@@ -685,11 +685,20 @@ public class MainWindow : Gtk.ApplicationWindow {
       tab_revealer.reveal_child = true; // (_nb.get_n_pages() > 1);
     });
     tab_motion.leave.connect(() => {
-      tab_revealer.reveal_child = (_nb.page == tab_index);
+      tab_revealer.reveal_child = (_nb.page == _nb.page_num( overlay ));
+    });
+    _nb.switch_page.connect((page, page_num) => {
+      var this_page = _nb.page_num( overlay );
+      if( this_page == page_num ) {
+        tab_revealer.reveal_child = true;
+      }
+      if( this_page == _nb.get_current_page() ) {
+        tab_revealer.reveal_child = false;
+      }
     });
 
     tab_close.clicked.connect(() => {
-      close_tab( tab_index );
+      close_tab( _nb.page_num( overlay ) );
     });
 
     // Update the titlebar
