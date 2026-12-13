@@ -1866,6 +1866,8 @@ public class MainWindow : Gtk.ApplicationWindow {
             var map = add_tab_conditionally( null, TabAddReason.IMPORT );
             update_title( map );
             if( exports.index( i ).import( fname, map ) ) {
+              map.doc.save_xml();
+              map.doc.save();
               save_tab_state( _nb.page );
               return( true );
             }
@@ -1886,6 +1888,9 @@ public class MainWindow : Gtk.ApplicationWindow {
         var map = add_tab_conditionally( null, TabAddReason.IMPORT );
         update_title( map );
         if( exports.index( i ).import( fname, map ) ) {
+          map.doc.save_xml();
+          map.doc.save();
+          save_tab_state( _nb.page );
           return( true );
         }
         close_current_tab();
