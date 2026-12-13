@@ -86,17 +86,23 @@
         <p>New</p>
         <ul>
           <li>Added ability to draw horizontal rules when rendering node with horizontal rule Markdown syntax.</li>
+          <li>Added new Markdown export options.</li>
         </ul>
         <p>Changes</p>
         <ul>
           <li>Updated Swedish translation (thanks to Jonatan Nyberg).</li>
           <li>Updated Italian translation (thanks to Albano Battistella).</li>
           <li>Enhanced release notes parser and display.</li>
+          <li>Improved Markdown export formatting and import processing.</li>
+          <li>Improved the display of export option scales.</li>
+          <li>Improved export option text help display to reduce clutter.</li>
         </ul>
         <p>Bug Fixes</p>
         <ul>
           <li>Fixed issue where URL links in PDFs were not clickable.</li>
           <li>Fixed issue when keyboard shortcut is used to open URL that the cursor is over when the cursor is not over a URL.</li>
+          <li>Fixed issue with export value scales not using the displayed value in all cases.</li>
+          <li>Fixed file name collision issues when multiple files are imported.</li>
         </ul>
       </description>
     </release>

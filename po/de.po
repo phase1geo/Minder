@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:38-0600\n"
+"POT-Creation-Date: 2026-12-13 00:27-0600\n"
 "PO-Revision-Date: 2026-10-12 22:02+0200\n"
 "Last-Translator: Benjamin Weis <benjamin.weis@gmx.com>\n"
 "Language-Team: \n"
@@ -35,7 +35,7 @@ msgstr "Minder im AppCenter"
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak-Laufzeitumgebung: %s"
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2002
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2007
 msgid "Minder"
 msgstr "Minder"
 
@@ -311,7 +311,7 @@ msgstr ""
 msgid "Cancel"
 msgstr "Abbrechen"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2447
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2452
 #: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "Anwenden"
@@ -320,7 +320,7 @@ msgstr "Anwenden"
 msgid "Don't show this dialog again"
 msgstr "Diesen Dialog nicht erneut anzeigen"
 
-#: src/Document.vala:722 src/MainWindow.vala:2484
+#: src/Document.vala:722 src/MainWindow.vala:2489
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>Dies kann in den Voreinstellungen geändert werden</small>"
 
@@ -451,16 +451,34 @@ msgstr "Zoom %"
 msgid "Quality"
 msgstr "Qualität"
 
-#: src/exports/ExportMarkdown.vala:34 src/NoteView.vala:328
+#: src/exports/ExportMarkdown.vala:35 src/NoteView.vala:328
 #: src/TextMenu.vala:68
 msgid "Markdown"
 msgstr "Markdown"
 
-#: src/exports/ExportMarkdown.vala:401
+#: src/exports/ExportMarkdown.vala:464
+#, fuzzy
+msgid "Use Markdown headers to node depth"
+msgstr "Markdown-Syntax für Überschrift 1 einfügen"
+
+#: src/exports/ExportMarkdown.vala:465
+msgid "Uses Markdown header syntax for all nodes to a given depth in the tree"
+msgstr ""
+
+#: src/exports/ExportMarkdown.vala:467
+#, fuzzy
+msgid "Indentation spaces"
+msgstr "Unter Verwendung von Leerzeichen für die Einrückung exportieren"
+
+#: src/exports/ExportMarkdown.vala:468
+msgid "Number of spaces to use when indenting"
+msgstr ""
+
+#: src/exports/ExportMarkdown.vala:470
 msgid "Include image links"
 msgstr "Bildlinks einbeziehen"
 
-#: src/exports/ExportMarkdown.vala:402
+#: src/exports/ExportMarkdown.vala:471
 msgid "Creates a directory containing the Markdown and embedded images"
 msgstr ""
 "Erstellt ein Verzeichnis, das den Markdown und die eingebetteten Bilder "
@@ -1542,7 +1560,7 @@ msgstr "Vergrößern"
 msgid "Zoom Out"
 msgstr "Verkleinern"
 
-#: src/MainWindow.vala:870 src/MainWindow.vala:2068
+#: src/MainWindow.vala:870 src/MainWindow.vala:2073
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "Zoom (%d%%)"
@@ -1727,7 +1745,7 @@ msgstr "<sub>Tiefgestellt</sub>"
 msgid "[Link text](URL)"
 msgstr "[Linktext](URL)"
 
-#: src/MainWindow.vala:1505 src/MainWindow.vala:2193
+#: src/MainWindow.vala:1505 src/MainWindow.vala:2198
 msgid "Show Property Sidebar"
 msgstr "Eigenschaften-Seitenleiste anzeigen"
 
@@ -1764,7 +1782,7 @@ msgstr "Änderungen gehen dauerhaft verloren, wenn nicht gespeichert wird."
 msgid "Discard Changes"
 msgstr "Änderungen verwerfen"
 
-#: src/MainWindow.vala:1704 src/MainWindow.vala:1998 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1704 src/MainWindow.vala:2003 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "Speichern"
 
@@ -1793,23 +1811,23 @@ msgstr "Verzeichnis öffnen"
 msgid "Open"
 msgstr "Öffnen"
 
-#: src/MainWindow.vala:1998
+#: src/MainWindow.vala:2003
 msgid "Save File"
 msgstr "Datei speichern"
 
-#: src/MainWindow.vala:2098
+#: src/MainWindow.vala:2103
 msgid "Keep Property Sidebar Shown"
 msgstr "Eigenschaften-Seitenleiste angezeigt lassen"
 
-#: src/MainWindow.vala:2113 src/MainWindow.vala:2122
+#: src/MainWindow.vala:2118 src/MainWindow.vala:2127
 msgid "Hide Property Sidebar"
 msgstr "Eigenschaften-Seitenleiste ausblenden"
 
-#: src/MainWindow.vala:2438
+#: src/MainWindow.vala:2443
 msgid "File upgrades needed"
 msgstr "Dateiaktualisierungen benötigt"
 
-#: src/MainWindow.vala:2439
+#: src/MainWindow.vala:2444
 msgid ""
 "All previously opened tabs contain Minder files that need to be upgraded to "
 "be edited by this version of Minder.\n"
@@ -1821,15 +1839,15 @@ msgstr ""
 "\n"
 "Wähle eine der folgenden Aktualisierungsoptionen aus."
 
-#: src/MainWindow.vala:2444
+#: src/MainWindow.vala:2449
 msgid "Quit Minder"
 msgstr "Minder beenden"
 
-#: src/MainWindow.vala:2464
+#: src/MainWindow.vala:2469
 msgid "Detail"
 msgstr "Detail"
 
-#: src/MainWindow.vala:2472
+#: src/MainWindow.vala:2477
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session.  This action is irreversible as older versions of Minder "
@@ -1839,7 +1857,7 @@ msgstr ""
 "ein Tab geöffnet war. Diese Aktion ist irreversibel, da ältere Versionen von "
 "Minder das aktualisierte Format nicht lesen können.</small>"
 
-#: src/MainWindow.vala:2473
+#: src/MainWindow.vala:2478
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session, but saves a copy of the older, original file in its original "
@@ -1849,7 +1867,7 @@ msgstr ""
 "ein Tab geöffnet war, speichert jedoch eine Kopie der älteren Originaldatei "
 "im ursprünglichen Verzeichnis.</small>"
 
-#: src/MainWindow.vala:2474
+#: src/MainWindow.vala:2479
 msgid ""
 "<small>Leaves each Minder file in the original format, but opens each tab as "
 "read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
@@ -1862,13 +1880,13 @@ msgstr ""
 "kann die Schaltfläche ‚Speichern unter‘ in der Kopfzeile verwendet werden, "
 "um sie im neueren Format zu schreiben.</small>"
 
-#: src/MainWindow.vala:2481
+#: src/MainWindow.vala:2486
 msgid "Use the selected option when future older Minder files are opened"
 msgstr ""
 "Die ausgewählte Option beim Öffnen zukünftiger älterer Minder-Dateien "
 "verwenden"
 
-#: src/MainWindow.vala:2506
+#: src/MainWindow.vala:2511
 msgid "Upgrades Needed"
 msgstr "Aktualisierungen benötigt"
 
@@ -2332,19 +2350,19 @@ msgstr "Tabelle gekürzt"
 msgid "Tables are limited to %d rows, %d columns, and %d cells."
 msgstr "Tabellen sind auf %d Zeilen, %d Spalten und %d Zellen begrenzt."
 
-#: src/Node.vala:2888
+#: src/Node.vala:2901
 msgid "Node Title"
 msgstr "Knoten-Titel"
 
-#: src/Node.vala:2894
+#: src/Node.vala:2907
 msgid "Node Note"
 msgstr "Knotenhinweis"
 
-#: src/Node.vala:2900
+#: src/Node.vala:2913
 msgid "Node Table"
 msgstr "Knotentabelle"
 
-#: src/Node.vala:2908
+#: src/Node.vala:2921
 msgid "Callout Text"
 msgstr "Beigelungstext"
 

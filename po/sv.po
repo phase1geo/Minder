@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.phase1geo.minder 3.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-30 21:38-0600\n"
+"POT-Creation-Date: 2026-12-13 00:27-0600\n"
 "PO-Revision-Date: 2026-11-21 12:28+0200\n"
 "Last-Translator: Jonatan Nyberg <84130654+NickWick13@users.noreply.github."
 "com>\n"
@@ -36,7 +36,7 @@ msgstr "Minder i AppCenter"
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak-körmiljö: %s"
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2002
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2007
 msgid "Minder"
 msgstr "Minder"
 
@@ -308,7 +308,7 @@ msgstr ""
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2447
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2452
 #: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "Tillämpa"
@@ -317,7 +317,7 @@ msgstr "Tillämpa"
 msgid "Don't show this dialog again"
 msgstr "Visa inte denna dialogruta igen"
 
-#: src/Document.vala:722 src/MainWindow.vala:2484
+#: src/Document.vala:722 src/MainWindow.vala:2489
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>Detta kan ändras i inställningarna</small>"
 
@@ -447,16 +447,34 @@ msgstr "Zoom (%)"
 msgid "Quality"
 msgstr "Kvalitet"
 
-#: src/exports/ExportMarkdown.vala:34 src/NoteView.vala:328
+#: src/exports/ExportMarkdown.vala:35 src/NoteView.vala:328
 #: src/TextMenu.vala:68
 msgid "Markdown"
 msgstr "Markdown"
 
-#: src/exports/ExportMarkdown.vala:401
+#: src/exports/ExportMarkdown.vala:464
+#, fuzzy
+msgid "Use Markdown headers to node depth"
+msgstr "Infoga Markdown-syntax för rubrik 1"
+
+#: src/exports/ExportMarkdown.vala:465
+msgid "Uses Markdown header syntax for all nodes to a given depth in the tree"
+msgstr ""
+
+#: src/exports/ExportMarkdown.vala:467
+#, fuzzy
+msgid "Indentation spaces"
+msgstr "Använd mellanslag för indrag vid export"
+
+#: src/exports/ExportMarkdown.vala:468
+msgid "Number of spaces to use when indenting"
+msgstr ""
+
+#: src/exports/ExportMarkdown.vala:470
 msgid "Include image links"
 msgstr "Inkludera bildlänkar"
 
-#: src/exports/ExportMarkdown.vala:402
+#: src/exports/ExportMarkdown.vala:471
 msgid "Creates a directory containing the Markdown and embedded images"
 msgstr "Skapar en katalog med Markdown-filen och de inbäddade bilderna"
 
@@ -1532,7 +1550,7 @@ msgstr "Zooma in"
 msgid "Zoom Out"
 msgstr "Zooma ut"
 
-#: src/MainWindow.vala:870 src/MainWindow.vala:2068
+#: src/MainWindow.vala:870 src/MainWindow.vala:2073
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "Zoom (%d %%)"
@@ -1717,7 +1735,7 @@ msgstr "<sub>Nedsänkt text</sub>"
 msgid "[Link text](URL)"
 msgstr "[Länktext](URL)"
 
-#: src/MainWindow.vala:1505 src/MainWindow.vala:2193
+#: src/MainWindow.vala:1505 src/MainWindow.vala:2198
 msgid "Show Property Sidebar"
 msgstr "Visa sidofältet för egenskaper"
 
@@ -1754,7 +1772,7 @@ msgstr "Ändringar kommer att gå förlorade permanent om de inte sparas."
 msgid "Discard Changes"
 msgstr "Kassera ändringar"
 
-#: src/MainWindow.vala:1704 src/MainWindow.vala:1998 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1704 src/MainWindow.vala:2003 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "Spara"
 
@@ -1783,23 +1801,23 @@ msgstr "Öppna katalog"
 msgid "Open"
 msgstr "Öppna"
 
-#: src/MainWindow.vala:1998
+#: src/MainWindow.vala:2003
 msgid "Save File"
 msgstr "Spara fil"
 
-#: src/MainWindow.vala:2098
+#: src/MainWindow.vala:2103
 msgid "Keep Property Sidebar Shown"
 msgstr "Håll sidofältet för egenskaper öppet"
 
-#: src/MainWindow.vala:2113 src/MainWindow.vala:2122
+#: src/MainWindow.vala:2118 src/MainWindow.vala:2127
 msgid "Hide Property Sidebar"
 msgstr "Dölj sidofältet för egenskaper"
 
-#: src/MainWindow.vala:2438
+#: src/MainWindow.vala:2443
 msgid "File upgrades needed"
 msgstr "Filuppgraderingar behövs"
 
-#: src/MainWindow.vala:2439
+#: src/MainWindow.vala:2444
 msgid ""
 "All previously opened tabs contain Minder files that need to be upgraded to "
 "be edited by this version of Minder.\n"
@@ -1811,15 +1829,15 @@ msgstr ""
 "\n"
 "Välj ett uppgraderingsalternativ nedan."
 
-#: src/MainWindow.vala:2444
+#: src/MainWindow.vala:2449
 msgid "Quit Minder"
 msgstr "Avsluta Minder"
 
-#: src/MainWindow.vala:2464
+#: src/MainWindow.vala:2469
 msgid "Detail"
 msgstr "Detalj"
 
-#: src/MainWindow.vala:2472
+#: src/MainWindow.vala:2477
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session.  This action is irreversible as older versions of Minder "
@@ -1829,7 +1847,7 @@ msgstr ""
 "programmet. Det går inte att ångra eftersom äldre versioner av Minder inte "
 "kan läsa det nya formatet.</small>"
 
-#: src/MainWindow.vala:2473
+#: src/MainWindow.vala:2478
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session, but saves a copy of the older, original file in its original "
@@ -1839,7 +1857,7 @@ msgstr ""
 "programmet. En kopia av varje original sparas i samma katalog som filen.</"
 "small>"
 
-#: src/MainWindow.vala:2474
+#: src/MainWindow.vala:2479
 msgid ""
 "<small>Leaves each Minder file in the original format, but opens each tab as "
 "read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
@@ -1850,12 +1868,12 @@ msgstr ""
 "i var sin flik. För att redigera en skrivskyddad tankekarta kan du spara en "
 "kopia i det nyare formatet med knappen ”Spara som” i namnlisten.</small>"
 
-#: src/MainWindow.vala:2481
+#: src/MainWindow.vala:2486
 msgid "Use the selected option when future older Minder files are opened"
 msgstr ""
 "Använd det valda alternativet när äldre Minder-filer öppnas i framtiden"
 
-#: src/MainWindow.vala:2506
+#: src/MainWindow.vala:2511
 msgid "Upgrades Needed"
 msgstr "Uppgraderingar behövs"
 
@@ -2319,19 +2337,19 @@ msgstr "Tabellen har kortats ned"
 msgid "Tables are limited to %d rows, %d columns, and %d cells."
 msgstr "En tabell får innehålla högst %d rader, %d kolumner och %d celler."
 
-#: src/Node.vala:2888
+#: src/Node.vala:2901
 msgid "Node Title"
 msgstr "Nodens titel"
 
-#: src/Node.vala:2894
+#: src/Node.vala:2907
 msgid "Node Note"
 msgstr "Nodens anteckning"
 
-#: src/Node.vala:2900
+#: src/Node.vala:2913
 msgid "Node Table"
 msgstr "Nodtabell"
 
-#: src/Node.vala:2908
+#: src/Node.vala:2921
 msgid "Callout Text"
 msgstr "Pratbubblans text"
 
