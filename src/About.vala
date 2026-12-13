@@ -39,8 +39,8 @@ public class About {
       copyright          = _( "Copyright" ) + " © 2018-2026 Trevor Williams",
       version            = Minder.static_version,
       license_type       = License.GPL_3_0,
-      website            = "https://appcenter.elementary.io/io.github.phase1geo.minder/",
-      website_label      = _( "Minder in AppCenter" ),
+      website            = "https://github.com/phase1geo/Minder",
+      website_label      = _( "Minder on GitHub" ),
       system_information = get_system_info(),
       logo               = image.get_paintable()
     };

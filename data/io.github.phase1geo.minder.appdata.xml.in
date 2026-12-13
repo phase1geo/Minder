@@ -81,7 +81,7 @@
   </custom>
   <content_rating type="oars-1.1" />
   <releases>
-    <release version="3.1.0" date="2026-12-01">
+    <release version="3.1.0" date="2026-12-15">
       <description>
         <p>New</p>
         <ul>
@@ -96,6 +96,7 @@
           <li>Improved Markdown export formatting and import processing.</li>
           <li>Improved the display of export option scales.</li>
           <li>Improved export option text help display to reduce clutter.</li>
+          <li>Improved tab display behavior when tabs are changed.</li>
         </ul>
         <p>Bug Fixes</p>
         <ul>
@@ -103,6 +104,9 @@
           <li>Fixed issue when keyboard shortcut is used to open URL that the cursor is over when the cursor is not over a URL.</li>
           <li>Fixed issue with export value scales not using the displayed value in all cases.</li>
           <li>Fixed file name collision issues when multiple files are imported.</li>
+          <li>Fixed potential critical errors when tabs are removed.</li>
+          <li>Fixing image output in Markdown format.</li>
+          <li>Fixing issues with tracking link index on a per-map basis.</li>
         </ul>
       </description>
     </release>

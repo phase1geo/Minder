@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 00:27-0600\n"
+"POT-Creation-Date: 2026-12-13 16:39-0600\n"
 "PO-Revision-Date: 2026-10-17 08:37+0200\n"
 "Last-Translator: Albano Battistella <albanobattistella@gmail.com>\n"
 "Language-Team: Italian <LL@li.org>\n"
@@ -34,7 +34,7 @@ msgstr "Minder in AppCenter"
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak Runtime: %s"
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2007
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2016
 msgid "Minder"
 msgstr "Minder"
 
@@ -301,13 +301,13 @@ msgstr ""
 "Nota: i file aggiornati non possono essere visualizzati/modificati con le "
 "versioni precedenti di Minder."
 
-#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1701
+#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1710
 #: src/QuickEntry.vala:167 src/StickerSet.vala:75 src/TableEditor.vala:504
 #: src/TemplateEditor.vala:100 src/ThemeEditor.vala:168 src/UrlEditor.vala:63
 msgid "Cancel"
 msgstr "Cancella"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2452
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2461
 #: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "Applica"
@@ -316,7 +316,7 @@ msgstr "Applica"
 msgid "Don't show this dialog again"
 msgstr "Non mostrare più questa finestra di dialogo"
 
-#: src/Document.vala:722 src/MainWindow.vala:2489
+#: src/Document.vala:722 src/MainWindow.vala:2498
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>Questo può essere modificato nelle preferenze</small>"
 
@@ -359,7 +359,7 @@ msgstr "modifica dell'endpoint di connessione"
 msgid "connection drag"
 msgstr "trascina della connessione"
 
-#: src/DrawArea.vala:2322 src/MapModel.vala:1888 src/MapModel.vala:1903
+#: src/DrawArea.vala:2322 src/MapModel.vala:1904 src/MapModel.vala:1919
 msgid "Another Idea"
 msgstr "Un'altra idea"
 
@@ -405,7 +405,7 @@ msgstr "Opzioni di Esportazione"
 msgid "Export As %s"
 msgstr "Esporta Come %s"
 
-#: src/Exporter.vala:131 src/MainWindow.vala:1310 src/StickerSet.vala:352
+#: src/Exporter.vala:131 src/MainWindow.vala:1319 src/StickerSet.vala:352
 msgid "Export"
 msgstr "Esporta"
 
@@ -1488,7 +1488,7 @@ msgid "Select a group color"
 msgstr "Seleziona un colore di gruppo"
 
 #: src/layouts/LayoutManual.vala:27 src/MapInspector.vala:265
-#: src/MapInspector.vala:511 src/MapModel.vala:2376
+#: src/MapInspector.vala:511 src/MapModel.vala:2392
 msgid "Manual"
 msgstr "Manuale"
 
@@ -1496,7 +1496,7 @@ msgstr "Manuale"
 msgid "New File"
 msgstr "Nuovo File"
 
-#: src/MainWindow.vala:315 src/MainWindow.vala:1791
+#: src/MainWindow.vala:315 src/MainWindow.vala:1800
 msgid "Open File"
 msgstr "Apri File"
 
@@ -1512,314 +1512,314 @@ msgstr "Annulla"
 msgid "Redo"
 msgstr "Rifai"
 
-#: src/MainWindow.vala:793
+#: src/MainWindow.vala:802
 msgid "Tag Highlight Mode"
 msgstr "Modalità di evidenziazione dei tag"
 
-#: src/MainWindow.vala:795 src/MainWindow.vala:1380
+#: src/MainWindow.vala:804 src/MainWindow.vala:1389
 msgid "Focus Mode"
 msgstr "Modalità messa a fuoco"
 
-#: src/MainWindow.vala:798
+#: src/MainWindow.vala:807
 msgid "Unnamed Document"
 msgstr "Documento senza nome"
 
-#: src/MainWindow.vala:801
+#: src/MainWindow.vala:810
 msgid "Read-Only"
 msgstr "Solo-lettura"
 
-#: src/MainWindow.vala:820
+#: src/MainWindow.vala:829
 msgid "Zoom to Fit"
 msgstr "Zoom adattivo"
 
-#: src/MainWindow.vala:821
+#: src/MainWindow.vala:830
 msgid "Zoom to Fit Selected Node Tree"
 msgstr "Zoom per adattare l'albero del nodo selezionato"
 
-#: src/MainWindow.vala:822
+#: src/MainWindow.vala:831
 msgid "Zoom to Actual Size"
 msgstr "Zoom su dimensione reale"
 
-#: src/MainWindow.vala:830
+#: src/MainWindow.vala:839
 msgid "Zoom to Percent"
 msgstr "Zoom in percentuale"
 
-#: src/MainWindow.vala:845 src/ZoomWidget.vala:105
+#: src/MainWindow.vala:854 src/ZoomWidget.vala:105
 msgid "Zoom In"
 msgstr "Zoom avanti"
 
-#: src/MainWindow.vala:852 src/ZoomWidget.vala:93
+#: src/MainWindow.vala:861 src/ZoomWidget.vala:93
 msgid "Zoom Out"
 msgstr "Zoom Indietro"
 
-#: src/MainWindow.vala:870 src/MainWindow.vala:2073
+#: src/MainWindow.vala:879 src/MainWindow.vala:2082
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "Zoom (%d%%)"
 
-#: src/MainWindow.vala:899
+#: src/MainWindow.vala:908
 msgid "Where"
 msgstr "Posizione"
 
-#: src/MainWindow.vala:931
+#: src/MainWindow.vala:940
 msgid "Matched Content"
 msgstr "Contenuto corrispondente"
 
-#: src/MainWindow.vala:961 src/QuickEntry.vala:89
+#: src/MainWindow.vala:970 src/QuickEntry.vala:89
 msgid "Tab"
 msgstr "Scheda"
 
-#: src/MainWindow.vala:978
+#: src/MainWindow.vala:987
 msgid "Search Nodes, Callouts and Connections"
 msgstr "Cerca Nodi, Chiamate e Connessioni"
 
-#: src/MainWindow.vala:1044
+#: src/MainWindow.vala:1053
 msgid "Search Criteria"
 msgstr "Criterio di ricerca"
 
-#: src/MainWindow.vala:1048
+#: src/MainWindow.vala:1057
 msgid "Search all tabs"
 msgstr "Cerca in tutte le schede"
 
-#: src/MainWindow.vala:1089 src/StickerSet.vala:114
+#: src/MainWindow.vala:1098 src/StickerSet.vala:114
 msgid "Search"
 msgstr "Cerca"
 
-#: src/MainWindow.vala:1098
+#: src/MainWindow.vala:1107
 msgid "Nodes"
 msgstr "Nodi"
 
-#: src/MainWindow.vala:1099
+#: src/MainWindow.vala:1108
 msgid "Connections"
 msgstr "Connessioni"
 
-#: src/MainWindow.vala:1100
+#: src/MainWindow.vala:1109
 msgid "Callouts"
 msgstr "Chiamate"
 
-#: src/MainWindow.vala:1101
+#: src/MainWindow.vala:1110
 msgid "Groups"
 msgstr "Gruppi"
 
-#: src/MainWindow.vala:1102
+#: src/MainWindow.vala:1111
 msgid "Titles"
 msgstr "Titoli"
 
-#: src/MainWindow.vala:1103
+#: src/MainWindow.vala:1112
 msgid "Notes"
 msgstr "Note"
 
-#: src/MainWindow.vala:1104
+#: src/MainWindow.vala:1113
 msgid "Tables"
 msgstr "Tabelle"
 
-#: src/MainWindow.vala:1105
+#: src/MainWindow.vala:1114
 msgid "Folded"
 msgstr "Piegato"
 
-#: src/MainWindow.vala:1106
+#: src/MainWindow.vala:1115
 msgid "Unfolded"
 msgstr "Non piegato"
 
-#: src/MainWindow.vala:1107
+#: src/MainWindow.vala:1116
 msgid "Tasks"
 msgstr "Attività"
 
-#: src/MainWindow.vala:1108
+#: src/MainWindow.vala:1117
 msgid "Non-tasks"
 msgstr "Non-attività"
 
-#: src/MainWindow.vala:1109
+#: src/MainWindow.vala:1118
 msgid "No priority"
 msgstr "Nessuna priorità "
 
-#: src/MainWindow.vala:1110 src/NodeMenu.vala:44 src/NodesMenu.vala:38
+#: src/MainWindow.vala:1119 src/NodeMenu.vala:44 src/NodesMenu.vala:38
 msgid "Priority 1"
 msgstr "Priorità 1"
 
-#: src/MainWindow.vala:1111 src/NodeMenu.vala:45 src/NodesMenu.vala:39
+#: src/MainWindow.vala:1120 src/NodeMenu.vala:45 src/NodesMenu.vala:39
 msgid "Priority 2"
 msgstr "Priorità 2"
 
-#: src/MainWindow.vala:1112 src/NodeMenu.vala:46 src/NodesMenu.vala:40
+#: src/MainWindow.vala:1121 src/NodeMenu.vala:46 src/NodesMenu.vala:40
 msgid "Priority 3"
 msgstr "Priorità 3"
 
-#: src/MainWindow.vala:1113 src/NodeMenu.vala:47 src/NodesMenu.vala:41
+#: src/MainWindow.vala:1122 src/NodeMenu.vala:47 src/NodesMenu.vala:41
 msgid "Priority 4"
 msgstr "Priorità 4"
 
-#: src/MainWindow.vala:1114 src/NodeMenu.vala:48 src/NodesMenu.vala:42
+#: src/MainWindow.vala:1123 src/NodeMenu.vala:48 src/NodesMenu.vala:42
 msgid "Priority 5"
 msgstr "Priorità 5"
 
-#: src/MainWindow.vala:1285
+#: src/MainWindow.vala:1294
 msgid "Print…"
 msgstr "Stampa…"
 
-#: src/MainWindow.vala:1324
+#: src/MainWindow.vala:1333
 msgid "Brain Dump"
 msgstr "Dump mentale"
 
-#: src/MainWindow.vala:1400 src/Preferences.vala:50
+#: src/MainWindow.vala:1409 src/Preferences.vala:50
 msgid "Preferences"
 msgstr "Preferenze"
 
-#: src/MainWindow.vala:1401
+#: src/MainWindow.vala:1410
 msgid "Shortcuts Cheatsheet"
 msgstr "collegamenti note"
 
-#: src/MainWindow.vala:1402
+#: src/MainWindow.vala:1411
 msgid "Documentation"
 msgstr "Documentazione"
 
-#: src/MainWindow.vala:1403 src/ReleaseNotes.vala:37
+#: src/MainWindow.vala:1412 src/ReleaseNotes.vala:37
 msgid "Release Notes"
 msgstr "Note di rilascio"
 
-#: src/MainWindow.vala:1406
+#: src/MainWindow.vala:1415
 msgid "About Minder"
 msgstr "Informazioni su Minder"
 
-#: src/MainWindow.vala:1429 src/TextMenu.vala:52
+#: src/MainWindow.vala:1438 src/TextMenu.vala:52
 msgid "# Header1"
 msgstr "# Titolo 1"
 
-#: src/MainWindow.vala:1430 src/TextMenu.vala:53
+#: src/MainWindow.vala:1439 src/TextMenu.vala:53
 msgid "## Header2"
 msgstr "## Titolo 2"
 
-#: src/MainWindow.vala:1431 src/TextMenu.vala:54
+#: src/MainWindow.vala:1440 src/TextMenu.vala:54
 msgid "### Header3"
 msgstr "### Titolo 3"
 
-#: src/MainWindow.vala:1432 src/TextMenu.vala:55
+#: src/MainWindow.vala:1441 src/TextMenu.vala:55
 msgid "#### Header4"
 msgstr "#### Titolo 4"
 
-#: src/MainWindow.vala:1433 src/TextMenu.vala:56
+#: src/MainWindow.vala:1442 src/TextMenu.vala:56
 msgid "##### Header5"
 msgstr "##### Titolo 5"
 
-#: src/MainWindow.vala:1434 src/TextMenu.vala:57
+#: src/MainWindow.vala:1443 src/TextMenu.vala:57
 msgid "###### Header6"
 msgstr "###### Titolo 6"
 
-#: src/MainWindow.vala:1435 src/TextMenu.vala:58
+#: src/MainWindow.vala:1444 src/TextMenu.vala:58
 msgid "**Bold**"
 msgstr "**Grassetto**"
 
-#: src/MainWindow.vala:1436 src/TextMenu.vala:59
+#: src/MainWindow.vala:1445 src/TextMenu.vala:59
 msgid "__Italicize_"
 msgstr "__Corsivo_"
 
-#: src/MainWindow.vala:1437 src/TextMenu.vala:60
+#: src/MainWindow.vala:1446 src/TextMenu.vala:60
 msgid "~~Strikeout~~"
 msgstr "~~Barrato~~"
 
-#: src/MainWindow.vala:1438 src/TextMenu.vala:61
+#: src/MainWindow.vala:1447 src/TextMenu.vala:61
 msgid "`Code`"
 msgstr "`Codice`"
 
-#: src/MainWindow.vala:1439 src/TextMenu.vala:62
+#: src/MainWindow.vala:1448 src/TextMenu.vala:62
 msgid "==Highlight=="
 msgstr "==Evidenziato=="
 
-#: src/MainWindow.vala:1440 src/TextMenu.vala:63
+#: src/MainWindow.vala:1449 src/TextMenu.vala:63
 msgid "<sup>Superscript</sup>"
 msgstr "<sup>Apice</sup>"
 
-#: src/MainWindow.vala:1441 src/TextMenu.vala:64
+#: src/MainWindow.vala:1450 src/TextMenu.vala:64
 msgid "<sub>Subscript</sub>"
 msgstr "<sub>Pedice</sub>"
 
-#: src/MainWindow.vala:1442 src/TextMenu.vala:65
+#: src/MainWindow.vala:1451 src/TextMenu.vala:65
 msgid "[Link text](URL)"
 msgstr "[Testo del collegamento](URL)"
 
-#: src/MainWindow.vala:1505 src/MainWindow.vala:2198
+#: src/MainWindow.vala:1514 src/MainWindow.vala:2207
 msgid "Show Property Sidebar"
 msgstr "Mostra barra laterale della proprietà"
 
-#: src/MainWindow.vala:1540 src/MainWindow.vala:1598
+#: src/MainWindow.vala:1549 src/MainWindow.vala:1607
 msgid "Current"
 msgstr "Corrente"
 
-#: src/MainWindow.vala:1541 src/MainWindow.vala:1599
+#: src/MainWindow.vala:1550 src/MainWindow.vala:1608
 #: src/StyleInspector.vala:362
 msgid "Style"
 msgstr "Stile"
 
-#: src/MainWindow.vala:1542 src/MainWindow.vala:1600 src/Preferences.vala:68
+#: src/MainWindow.vala:1551 src/MainWindow.vala:1609 src/Preferences.vala:68
 msgid "Tags"
 msgstr "Tag"
 
-#: src/MainWindow.vala:1543 src/MainWindow.vala:1601
+#: src/MainWindow.vala:1552 src/MainWindow.vala:1610
 msgid "Stickers"
 msgstr "Etichette"
 
-#: src/MainWindow.vala:1544 src/MainWindow.vala:1602
+#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
 msgid "Map"
 msgstr "Mappa"
 
-#: src/MainWindow.vala:1692
+#: src/MainWindow.vala:1701
 msgid "Save current unnamed document?"
 msgstr "Salvare il documento attuale senza nome?"
 
-#: src/MainWindow.vala:1693
+#: src/MainWindow.vala:1702
 msgid "Changes will be permanently lost if not saved."
 msgstr "Le modifiche andranno perse in modo permanente se non vengono salvate."
 
-#: src/MainWindow.vala:1698
+#: src/MainWindow.vala:1707
 msgid "Discard Changes"
 msgstr "Annullare le Modifiche"
 
-#: src/MainWindow.vala:1704 src/MainWindow.vala:2003 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1713 src/MainWindow.vala:2012 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "Salva"
 
-#: src/MainWindow.vala:1736
+#: src/MainWindow.vala:1745
 #, c-format
 msgid "The file %s was modified outside of the application."
 msgstr "Il file %s è stato modificato al di fuori dell'applicazione."
 
-#: src/MainWindow.vala:1737
+#: src/MainWindow.vala:1746
 msgid "What do you want to do?"
 msgstr "Cosa vuoi fare?"
 
-#: src/MainWindow.vala:1742
+#: src/MainWindow.vala:1751
 msgid "Discard Changes and reload"
 msgstr "Elimina modifiche e ricarica"
 
-#: src/MainWindow.vala:1745
+#: src/MainWindow.vala:1754
 msgid "Save local version and overwrite"
 msgstr "Salva la versione locale e sovrascrivi"
 
-#: src/MainWindow.vala:1791
+#: src/MainWindow.vala:1800
 msgid "Open Directory"
 msgstr "Apri Directory"
 
-#: src/MainWindow.vala:1791
+#: src/MainWindow.vala:1800
 msgid "Open"
 msgstr "Apri"
 
-#: src/MainWindow.vala:2003
+#: src/MainWindow.vala:2012
 msgid "Save File"
 msgstr "Salva File"
 
-#: src/MainWindow.vala:2103
+#: src/MainWindow.vala:2112
 msgid "Keep Property Sidebar Shown"
 msgstr "Mantieni visibile la barra laterale delle proprietà"
 
-#: src/MainWindow.vala:2118 src/MainWindow.vala:2127
+#: src/MainWindow.vala:2127 src/MainWindow.vala:2136
 msgid "Hide Property Sidebar"
 msgstr "Nascondi barra laterale delle proprietà"
 
-#: src/MainWindow.vala:2443
+#: src/MainWindow.vala:2452
 msgid "File upgrades needed"
 msgstr "Aggiornamenti dei file necessari"
 
-#: src/MainWindow.vala:2444
+#: src/MainWindow.vala:2453
 msgid ""
 "All previously opened tabs contain Minder files that need to be upgraded to "
 "be edited by this version of Minder.\n"
@@ -1831,15 +1831,15 @@ msgstr ""
 "\n"
 "Seleziona un'opzione di aggiornamento qui sotto."
 
-#: src/MainWindow.vala:2449
+#: src/MainWindow.vala:2458
 msgid "Quit Minder"
 msgstr "Esci da Minder"
 
-#: src/MainWindow.vala:2469
+#: src/MainWindow.vala:2478
 msgid "Detail"
 msgstr "Dettagli"
 
-#: src/MainWindow.vala:2477
+#: src/MainWindow.vala:2486
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session.  This action is irreversible as older versions of Minder "
@@ -1850,7 +1850,7 @@ msgstr ""
 "versioni precedenti di Minder non sono in grado di leggere il formato "
 "aggiornato.</small>"
 
-#: src/MainWindow.vala:2478
+#: src/MainWindow.vala:2487
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session, but saves a copy of the older, original file in its original "
@@ -1860,7 +1860,7 @@ msgstr ""
 "nell'ultima sessione di Minder, ma salva una copia del file originale più "
 "vecchio nella sua directory originale.</small>"
 
-#: src/MainWindow.vala:2479
+#: src/MainWindow.vala:2488
 msgid ""
 "<small>Leaves each Minder file in the original format, but opens each tab as "
 "read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
@@ -1873,13 +1873,13 @@ msgstr ""
 "utilizzare il pulsante 'Salva con nome' nella barra dell'intestazione per "
 "salvarla nel formato più recente.</small>"
 
-#: src/MainWindow.vala:2486
+#: src/MainWindow.vala:2495
 msgid "Use the selected option when future older Minder files are opened"
 msgstr ""
 "Utilizza l'opzione selezionata quando verranno aperti i file Minder più "
 "vecchi in futuro"
 
-#: src/MainWindow.vala:2511
+#: src/MainWindow.vala:2520
 msgid "Upgrades Needed"
 msgstr "Aggiornamenti necessari"
 
@@ -4742,7 +4742,7 @@ msgstr "Luce Solarizzata"
 msgid "Error parsing regular expression"
 msgstr "Errore durante l'analisi dell'espressione regolare"
 
-#: src/Theme.vala:320
+#: src/Theme.vala:313
 msgid "Root"
 msgstr "Radice"
 
