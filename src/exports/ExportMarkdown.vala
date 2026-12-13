@@ -24,8 +24,9 @@ using Gtk;
 public class ExportMarkdown : Export {
 
   struct Hier {
-    public int  spaces;
-    public Node node;
+    public int    spaces;
+    public string bullet;
+    public Node   node;
   }
 
   //-------------------------------------------------------------
@@ -178,6 +179,34 @@ public class ExportMarkdown : Export {
   }
 
   //-------------------------------------------------------------
+  // Returns 1 if the current node is a child of the stack node,
+  // 0 if the current node is a sibling of the stack node, or -1
+  // if it an ancestor of the stack node.
+  private int node_compare( int spaces, string bullet, Array<Hier?> stack ) {
+    var top_spaces = stack.index( stack.length - 1 ).spaces;
+    var top_bullet = stack.index( stack.length - 1 ).bullet;
+    if( top_bullet.get_char( 0 ) == '#' ) {
+      if( bullet.get_char( 0 ) == '#' ) {
+        if( bullet.length == top_bullet.length ) {
+          return( 0 );
+        } else if( bullet.length > top_bullet.length ) {
+          return( 1 );
+        } else {
+          return( -1 );
+        }
+      } else {
+        return( 1 );
+      }
+    } else if( (spaces == top_spaces) && (bullet == top_bullet) ) {
+      return( 0 );
+    } else if( spaces > top_spaces ) {
+      return( 1 );
+    } else {
+      return( -1 );
+    }
+  }
+
+  //-------------------------------------------------------------
   // Imports a mindmap from the given text
   private void import_text( string txt, MindMap map, string current_dir ) {
 
@@ -185,7 +214,7 @@ public class ExportMarkdown : Export {
 
       var stack   = new Array<Hier?>();
       var lines   = txt.split( "\n" );
-      var re      = new Regex( "^(\\s*)((\\-|\\+|\\*|#|>|\\d+\\.)\\s*)?(\\[([ xX])\\]\\s*)?(.*)$" );
+      var re      = new Regex( "^(\\s*)((\\-|\\+|\\*|#+|>|\\d+\\.)\\s*)?(\\[([ xX])\\]\\s*)?(.*)$" );
       var current = map.get_current_node();
       var table_rows = new Array<string>();
       Node? table_node = null;
@@ -193,7 +222,7 @@ public class ExportMarkdown : Export {
       // Populate the stack with the current node, if one exists.  Set the spaces
       // count to -1 so that everything but a new header is added to this node.
       if( current != null ) {
-        stack.append_val( {-1, current} );
+        stack.append_val( {-1, "", current} );
       }
 
       foreach( string line in lines ) {
@@ -221,6 +250,8 @@ public class ExportMarkdown : Export {
           apply_table_rows( map, table_node, table_rows );
           table_node = null;
 
+          int ncomp = (stack.length > 0) ? node_compare( spaces, bullet, stack ) : -1;
+
           // Add note
           if( stripped == "" ) continue;
           if( bullet == ">" ) {
@@ -235,34 +266,35 @@ public class ExportMarkdown : Export {
           // If the stack is empty
           } else if( stack.length == 0 ) {
             node = make_node( map, null, bullet, task, str, current_dir );
-            stack.append_val( {spaces, node} );
+            stack.append_val( {spaces, bullet, node} );
 
           // Add sibling node
-          } else if( spaces == stack.index( stack.length - 1 ).spaces ) {
+          } else if( ncomp == 0 ) {
             node = make_node( map, stack.index( stack.length - 1 ).node.parent, bullet, task, str, current_dir, true );
             stack.remove_index( stack.length - 1 );
-            stack.append_val( {spaces, node} );
+            stack.append_val( {spaces, bullet, node} );
 
           // Add child node
-          } else if( spaces > stack.index( stack.length - 1 ).spaces ) {
+          } else if( ncomp == 1 ) {
             node = make_node( map, stack.index( stack.length - 1 ).node, bullet, task, str, current_dir );
-            stack.append_val( {spaces, node} );
+            stack.append_val( {spaces, bullet, node} );
 
           // Add ancestor node
           } else {
-            while( (stack.length > 0) && (spaces < stack.index( stack.length - 1 ).spaces) ) {
+            while( ncomp == -1 ) {
               stack.remove_index( stack.length - 1 );
+              ncomp = (stack.length > 0) ? node_compare( spaces, bullet, stack ) : -1;
             }
             if( stack.length == 0 ) {
               node = make_node( map, null, bullet, task, str, current_dir );
-              stack.append_val( {spaces, node} );
-            } else if( spaces == stack.index( stack.length - 1 ).spaces ) {
+              stack.append_val( {spaces, bullet, node} );
+            } else if( ncomp == 0 ) {
               node = make_node( map, stack.index( stack.length - 1 ).node.parent, bullet, task, str, current_dir );
               stack.remove_index( stack.length - 1 );
-              stack.append_val( {spaces, node} );
+              stack.append_val( {spaces, bullet, node} );
             } else {
               node = make_node( map, stack.index( stack.length - 1 ).node, bullet, task, str, current_dir );
-              stack.append_val( {spaces, node} );
+              stack.append_val( {spaces, bullet, node} );
             }
           }
 
@@ -310,7 +342,6 @@ public class ExportMarkdown : Export {
 
     var retval = "";
     var nodes  = map.get_nodes();
-    var indent = string.nfill( get_scale( "indent-spaces" ), ' ' );
 
     for( int i=0; i<nodes.length; i++ ) {
       var title = "# " + nodes.index( i ).name.text.text + "\n\n";
