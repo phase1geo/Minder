@@ -56,7 +56,7 @@ public class ExportMarkdown : Export {
   }
 
   //-------------------------------------------------------------
-  // Exports the given drawing area to the file of the given name
+  // Imports the given file to the drawing area.
   public override bool import( string fname, MindMap map ) {
     var file        = File.new_for_path( fname );
     var current_dir = Path.get_dirname( fname );
@@ -310,20 +310,22 @@ public class ExportMarkdown : Export {
 
     var retval = "";
     var nodes  = map.get_nodes();
+    var indent = string.nfill( get_scale( "indent-spaces" ), ' ' );
 
     for( int i=0; i<nodes.length; i++ ) {
       var title = "# " + nodes.index( i ).name.text.text + "\n\n";
       retval += title;
       if( nodes.index( i ).note != "" ) {
-        var note = "  > " + nodes.index( i ).note.replace( "\n", "\n  > " ) + "\n\n";
+        var note = "> " + nodes.index( i ).note.replace( "\n", "  \n> " ) + "\n\n";
         retval += note;
       }
       if( nodes.index( i ).table != null ) {
         retval += nodes.index( i ).table.to_markdown() + "\n\n";
       }
       var children = nodes.index( i ).children();
+      var child_title_prefix = child_title_prefix( nodes.index( i ), "#" );
       for( int j=0; j<children.length; j++ ) {
-        retval += export_node( map.image_manager, children.index( j ), imgdir );
+        retval += export_node( map.image_manager, children.index( j ), child_title_prefix, imgdir, "" );
       }
     }
 
@@ -347,11 +349,38 @@ public class ExportMarkdown : Export {
   }
 
   //-------------------------------------------------------------
+  // Checks to see if any of the children of this node are tasks.
+  // If any are, the children cannot use Markdown headers.
+  private string child_title_prefix( Node node, string parent_title_prefix ) {
+    var header_depth = get_scale( "header-depth" );
+    var parent_char  = parent_title_prefix.get_char( 0 );
+    if( parent_char == '#' ) {
+      var node_depth = node.get_depth() + 1;
+      if( node_depth <= header_depth ) {
+        for( int i=0; i<node.children().length; i++ ) {
+          var child = node.children().index( i );
+          if( child.is_task() ) {
+            return( "- " );
+          }
+        }
+        return( "%s ".printf( string.nfill( node_depth, '#' ) ) );
+      }
+      return( "- " );
+    } else {
+      switch( parent_char ) {
+        case '-' :  return( "* " );
+        case '*' :  return( "+ " );
+        default  :  return( "- " );
+      }
+    }
+  }
+
+  //-------------------------------------------------------------
   // Draws the given node and its children to the output stream
-  private string export_node( ImageManager im, Node node, string? imgdir, string prefix = "  " ) {
+  private string export_node( ImageManager im, Node node, string title_prefix, string? imgdir, string prefix ) {
 
     var retval = "";
-    var title = prefix + (node.is_in_sequence() ? "%d. ".printf( node.index() + 1 ) : "- ");
+    var title  = prefix + (node.is_in_sequence() ? "%d. ".printf( node.index() + 1 ) : title_prefix);
 
     if( node.is_task() ) {
       if( node.is_task_done() ) {
@@ -371,23 +400,26 @@ public class ExportMarkdown : Export {
       }
     }
 
+    var child_title_prefix = child_title_prefix( node, title_prefix );
+    var child_prefix = (title_prefix.get_char( 0 ) == '#') ? "" : (prefix + string.nfill( get_scale( "indent-spaces" ), ' ' ));
+
     title  += node.name.text.text.replace( "\n", prefix + " " ) + "\n";
     retval += title;
 
     if( node.note != "" ) {
-      var note = prefix + "  > " + node.note.replace( "\n", "\n" + prefix + "  > " ) + "\n";
+      var note = child_prefix + "\n" + child_prefix + "> " + node.note.replace( "\n", "  \n" + child_prefix + "> " ) + "\n";
       retval += note;
     }
 
-      if( node.table != null ) {
-        retval += prefix + "  " + node.table.to_markdown().replace( "\n", "\n" + prefix + "  " ) + "\n";
-      }
+    if( node.table != null ) {
+      retval += child_prefix + "  " + node.table.to_markdown().replace( "\n", "\n" + child_prefix + "  " ) + "\n";
+    }
 
-      retval += "\n";
+    retval += "\n";
 
     var children = node.children();
     for( int i=0; i<children.length; i++ ) {
-      retval += export_node( im, children.index( i ), imgdir, prefix + "  " );
+      retval += export_node( im, children.index( i ), child_title_prefix, imgdir, child_prefix );
     }
 
     return( retval );
@@ -398,6 +430,12 @@ public class ExportMarkdown : Export {
   // Add the PNG settings
   public override void add_settings( Grid grid ) {
 
+    add_setting_scale( "header-depth", grid, _( "Use Markdown headers to node depth" ),
+      _( "Uses Markdown header syntax for all nodes to a given depth in the tree" ), 1, 6, 1, 1 );
+
+    add_setting_scale( "indent-spaces", grid, _( "Indentation spaces" ),
+      _( "Number of spaces to use when indenting" ), 2, 10, 2, 4 );
+
     add_setting_bool( "include-image-links", grid, _( "Include image links" ),
       _( "Creates a directory containing the Markdown and embedded images" ), false );
 
@@ -407,6 +445,8 @@ public class ExportMarkdown : Export {
   // Save the settings
   public override void save_settings( Xml.Node* node ) {
 
+    node->set_prop( "header-depth", get_scale( "header-depth" ).to_string() );
+    node->set_prop( "indent-spaces", get_scale( "indent-spaces" ).to_string() );
     node->set_prop( "include-image-links", get_bool( "include-image-links" ).to_string() );
 
   }
@@ -414,6 +454,16 @@ public class ExportMarkdown : Export {
   //-------------------------------------------------------------
   // Load the settings
   public override void load_settings( Xml.Node* node ) {
+
+    var d = node->get_prop( "header-depth" );
+    if( d != null ) {
+      set_scale( "header-depth", int.parse( d ) );
+    }
+
+    var s = node->get_prop( "indent-spaces" );
+    if( s != null ) {
+      set_scale( "indent-spaces", int.parse( s ) );
+    }
 
     var i = node->get_prop( "include-image-links" );
     if( i != null ) {

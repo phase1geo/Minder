@@ -250,7 +250,7 @@ public class Export {
   protected int get_scale( string name ) {
     assert( _settings.has_key( name ) );
     var scale = (Scale)_settings.@get( name );
-    return( (int)scale.get_value() );
+    return( (int)Math.round( scale.get_value() ) );
   }
 
   public void set_zoom( string name, int value ) {

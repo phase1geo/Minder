@@ -1638,6 +1638,19 @@ public class Node : Object {
   }
 
   //-------------------------------------------------------------
+  // Returns the depth of this node within the tree.  Root nodes
+  // have a depth of 1.
+  public int get_depth() {
+    int depth = 1;
+    var p     = parent;
+    while( p != null ) {
+      depth++;
+      p = p.parent;
+    }
+    return( depth );
+  }
+
+  //-------------------------------------------------------------
   // Returns the child index of this node within its parent.
   public virtual int index() {
     if( !is_root() ) {
