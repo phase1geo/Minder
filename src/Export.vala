@@ -85,7 +85,8 @@ public class Export {
   // Creates a help label to be used in settings and returns it.
   private Label make_help( string help ) {
 
-    var lbl = new Label( help ) {
+    var lbl = new Label( "<i>" + help + "</i>" ) {
+      use_markup      = true,
       margin_start    = 10,
       margin_bottom   = 10,
       xalign          = (float)0,
@@ -94,6 +95,7 @@ public class Export {
       wrap_mode       = Pango.WrapMode.WORD,
       wrap            = true
     };
+    lbl.add_css_class( "dim-label" );
 
     return( lbl );
 
@@ -147,11 +149,12 @@ public class Export {
     lbl.add_css_class( "titled" );
 
     var scale = new Scale.with_range( Orientation.HORIZONTAL, min, max, step ) {
-      halign       = Align.FILL,
+      halign       = Align.END,
       draw_value   = true,
       round_digits = max.to_string().char_count()
     };
     scale.set_value( dflt );
+    scale.set_size_request( 100, -1 );
     scale.value_changed.connect(() => {
       settings_changed();
     });
