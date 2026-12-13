@@ -272,7 +272,7 @@ public class ExportFreemind : Export {
       if( color_map.has_key( c ) ) {
         node.link_color = color_map.get( c );
       } else {
-        node.link_color = map.get_theme().next_color();
+        node.link_color = map.next_link_color();
         color_map.set( c, node.link_color );
       }
     }

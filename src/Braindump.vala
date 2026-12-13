@@ -62,7 +62,7 @@ public class Braindump : Box {
     };
 
     _entry.activate.connect(() => {
-      add_idea( _entry.text );
+      add_idea( win.get_current_map(), _entry.text );
       ideas_changed( BraindumpChangeType.ADD, _entry.text );
       _entry.text = "";
     });
@@ -129,7 +129,7 @@ public class Braindump : Box {
 
   //-------------------------------------------------------------
   // Adds a new item to the ideas listbox.
-  private void add_idea( string text ) {
+  private void add_idea( MindMap map, string text ) {
 
     var label = new Label( text ) {
       wrap          = true,
@@ -150,7 +150,7 @@ public class Braindump : Box {
 
     label.add_controller( drag );
 
-    drag.set_icon( create_icon( label, text ), 10, 10 );
+    drag.set_icon( create_icon( map, label, text ), 10, 10 );
 
     drag.prepare.connect((x, y) => {
       var val = Value( typeof(Idea) );
@@ -178,11 +178,11 @@ public class Braindump : Box {
   //-------------------------------------------------------------
   // Creates the icon that will be displayed when dragging and dropping
   // the given text from the brainstorm list.
-  private Paintable create_icon( Label label, string text ) {
+  private Paintable create_icon( MindMap map, Label label, string text ) {
     
     Pango.Rectangle log, ink;
 
-    var theme = _win.get_current_map().model.get_theme();
+    var theme = map.model.get_theme();
 
     var layout = label.create_pango_layout( text );
     layout.set_wrap( Pango.WrapMode.WORD_CHAR );
@@ -224,10 +224,10 @@ public class Braindump : Box {
 
   //-------------------------------------------------------------
   // Sets the current brainstorm list to the given array of strings.
-  public void set_list( Array<string> list ) {
+  public void set_list( MindMap map ) {
     _ideas.remove_all();
-    for( int i=0; i<list.length; i++ ) {
-      add_idea( list.index( i ) );
+    for( int i=0; i<map.model.braindump.length; i++ ) {
+      add_idea( map, map.model.braindump.index( i ) );
     }
   }
 

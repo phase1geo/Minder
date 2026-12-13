@@ -542,7 +542,7 @@ public class MainWindow : Gtk.ApplicationWindow {
     on_current_changed( map );
     update_title( map );
     canvas_changed( map );
-    _brain.set_list( map.model.braindump );
+    _brain.set_list( map );
     _brain_btn.sensitive = map.editable;
     set_braindump_ui( map, map.model.braindump_shown );
     save_tab_state( page_num );

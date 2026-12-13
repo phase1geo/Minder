@@ -71,6 +71,7 @@ public class MapModel {
   private bool          _hide_callouts  = false;
   private Array<string> _braindump;
   private Tags          _tags;
+  private int           _link_index     = -1;
 
   public Layouts        layouts         { set; get; default = new Layouts(); }
   public ImageManager   image_manager   { set; get; default = new ImageManager(); }
@@ -216,6 +217,12 @@ public class MapModel {
   }
 
   //-------------------------------------------------------------
+  // Returns the next link color for this index.
+  public RGBA next_link_color() {
+    return( _theme.next_color( ref _link_index ) );
+  }
+
+  //-------------------------------------------------------------
   // Returns the current theme.
   public Theme get_theme() {
     return( _theme );
@@ -309,6 +316,11 @@ public class MapModel {
   //-------------------------------------------------------------
   // Loads the given theme from the list of available options.
   private void load_theme( Xml.Node* n ) {
+
+    var li = n->get_prop( "link-index" );
+    if( li != null ) {
+      _link_index = int.parse( li );
+    }
 
     // Load the theme
     var theme = new Theme();
@@ -453,7 +465,11 @@ public class MapModel {
   // stream.
   public bool save( Xml.Node* parent ) {
 
-    parent->add_child( _theme.save() );
+    Xml.Node* theme_node = _theme.save();
+
+    theme_node->set_prop( "link-index", _link_index.to_string() );
+
+    parent->add_child( theme_node );
 
     Xml.Node* style = new Xml.Node( null, "global-style" );
     _map.global_style.save_node_in_node( style );

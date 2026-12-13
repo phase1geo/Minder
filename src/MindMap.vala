@@ -1253,6 +1253,12 @@ public class MindMap {
   }
 
   //-------------------------------------------------------------
+  // Returns the next link color to use for this mindmap.
+  public RGBA next_link_color() {
+    return( _model.next_link_color() );
+  }
+
+  //-------------------------------------------------------------
   // Convenience function that returns the current theme.
   public Theme get_theme() {
     return( _model.get_theme() );

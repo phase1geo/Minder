@@ -249,7 +249,7 @@ public class SummaryNode : Node {
     }
     */
     if( theme != null ) {
-      link_color_child = main_branch() ? theme.next_color() : parent.link_color;
+      link_color_child = main_branch() ? map.next_link_color() : parent.link_color;
     }
   }
 

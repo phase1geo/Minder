@@ -29,7 +29,6 @@ public class Theme : Object {
 
   public string name   { set; get; }
   public string label  { set; get; }
-  public int    index  { set; get; default = -1; }
   public bool   custom { private set; get; default = false; }
 
   //-------------------------------------------------------------
@@ -156,7 +155,7 @@ public class Theme : Object {
 
   //-------------------------------------------------------------
   // Returns the next available link color index.
-  public RGBA? next_color() {
+  public RGBA? next_color( ref int index ) {
     if( index == -1 ) {
       index = 0;
     } else if( Minder.settings.get_boolean( "rotate-main-link-colors" ) ) {
@@ -249,11 +248,6 @@ public class Theme : Object {
       label = nn;
     }
 
-    string? idx = n->get_prop( "index" );
-    if( idx != null ) {
-      index = int.parse( idx );
-    }
-
     var cs = colors();
     for( int i=0; i<cs.length; i++ ) {
       var name = cs.index( i );
@@ -275,7 +269,6 @@ public class Theme : Object {
 
     n->new_prop( "name",  name );
     n->new_prop( "label", label );
-    n->new_prop( "index", index.to_string() );
 
     if( custom ) {
       var cs = colors();

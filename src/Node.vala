@@ -1959,7 +1959,7 @@ public class Node : Object {
       for( int j=0; j<_children.length; j++ ) {
         var child = _children.index( j );
         if( !child._link_color_set ) {
-          child.link_color_child = map.get_theme().next_color();
+          child.link_color_child = map.next_link_color();
         }
       }
     }
@@ -2658,7 +2658,7 @@ public class Node : Object {
       layout.handle_update_by_insert( parent, this, index );
     }
     if( theme != null ) {
-      link_color_child = main_branch() ? theme.next_color() : parent.link_color;
+      link_color_child = main_branch() ? _map.next_link_color() : parent.link_color;
     }
     attached = true;
   }
