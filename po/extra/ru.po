@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Minder 1.12.5\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 16:39-0600\n"
+"POT-Creation-Date: 2026-12-14 09:12-0600\n"
 "PO-Revision-Date: 2024-01-15 07:09+0100\n"
 "Last-Translator: Alexandre Prokoudine <alexandre.prokoudine@gmail.com>\n"
 "Language-Team: Russian <gnome-cyr@lists.gnome.org>\n"
@@ -402,12 +402,13 @@ msgid "Fixed potential critical errors when tabs are removed."
 msgstr "Исправлена ошибка центрирования узлов с помощью Shift+C."
 
 #: data/io.github.phase1geo.minder.appdata.xml.in:108
-msgid "Fixing image output in Markdown format."
-msgstr ""
+#, fuzzy
+msgid "Fixed image output in Markdown format."
+msgstr "Используйте форматирование Markdown."
 
 #: data/io.github.phase1geo.minder.appdata.xml.in:109
 #, fuzzy
-msgid "Fixing issues with tracking link index on a per-map basis."
+msgid "Fixed issues with tracking link color index on a per-map basis."
 msgstr "Добавлен экспорт в формат Mermaid."
 
 #: data/io.github.phase1geo.minder.appdata.xml.in:115

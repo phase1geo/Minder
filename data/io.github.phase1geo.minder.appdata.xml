@@ -166,8 +166,8 @@
           <li>Fixed issue with export value scales not using the displayed value in all cases.</li>
           <li>Fixed file name collision issues when multiple files are imported.</li>
           <li>Fixed potential critical errors when tabs are removed.</li>
-          <li>Fixing image output in Markdown format.</li>
-          <li>Fixing issues with tracking link index on a per-map basis.</li>
+          <li>Fixed image output in Markdown format.</li>
+          <li>Fixed issues with tracking link color index on a per-map basis.</li>
         </ul>
       </description>
     </release>

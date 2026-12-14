@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.phase1geo.minder 3.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 16:39-0600\n"
+"POT-Creation-Date: 2026-12-14 09:12-0600\n"
 "PO-Revision-Date: 2026-11-21 12:28+0200\n"
 "Last-Translator: Jonatan Nyberg <84130654+NickWick13@users.noreply.github."
 "com>\n"
@@ -28,15 +28,15 @@ msgid "Copyright"
 msgstr "Upphovsrätt"
 
 #: src/About.vala:43
-msgid "Minder in AppCenter"
-msgstr "Minder i AppCenter"
+msgid "Minder on GitHub"
+msgstr ""
 
 #: src/About.vala:60
 #, c-format
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak-körmiljö: %s"
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2016
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2019
 msgid "Minder"
 msgstr "Minder"
 
@@ -302,13 +302,13 @@ msgstr ""
 "Obs! Uppgraderade filer går inte att visa eller redigera i äldre versioner "
 "av Minder."
 
-#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1710
+#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1713
 #: src/QuickEntry.vala:167 src/StickerSet.vala:75 src/TableEditor.vala:504
 #: src/TemplateEditor.vala:100 src/ThemeEditor.vala:168 src/UrlEditor.vala:63
 msgid "Cancel"
 msgstr "Avbryt"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2461
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2464
 #: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "Tillämpa"
@@ -317,7 +317,7 @@ msgstr "Tillämpa"
 msgid "Don't show this dialog again"
 msgstr "Visa inte denna dialogruta igen"
 
-#: src/Document.vala:722 src/MainWindow.vala:2498
+#: src/Document.vala:722 src/MainWindow.vala:2501
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>Detta kan ändras i inställningarna</small>"
 
@@ -1494,7 +1494,7 @@ msgstr "Manuell"
 msgid "New File"
 msgstr "Ny fil"
 
-#: src/MainWindow.vala:315 src/MainWindow.vala:1800
+#: src/MainWindow.vala:315 src/MainWindow.vala:1803
 msgid "Open File"
 msgstr "Öppna fil"
 
@@ -1550,7 +1550,7 @@ msgstr "Zooma in"
 msgid "Zoom Out"
 msgstr "Zooma ut"
 
-#: src/MainWindow.vala:879 src/MainWindow.vala:2082
+#: src/MainWindow.vala:879 src/MainWindow.vala:2085
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "Zoom (%d %%)"
@@ -1663,161 +1663,161 @@ msgstr "Idélista"
 msgid "Preferences"
 msgstr "Inställningar"
 
-#: src/MainWindow.vala:1410
+#: src/MainWindow.vala:1412
 msgid "Shortcuts Cheatsheet"
 msgstr "Lathund för kortkommandon"
 
-#: src/MainWindow.vala:1411
+#: src/MainWindow.vala:1413
 msgid "Documentation"
 msgstr "Dokumentation"
 
-#: src/MainWindow.vala:1412 src/ReleaseNotes.vala:37
+#: src/MainWindow.vala:1414 src/ReleaseNotes.vala:37
 msgid "Release Notes"
 msgstr "Versionsnyheter"
 
-#: src/MainWindow.vala:1415
+#: src/MainWindow.vala:1417
 msgid "About Minder"
 msgstr "Om Minder"
 
-#: src/MainWindow.vala:1438 src/TextMenu.vala:52
+#: src/MainWindow.vala:1441 src/TextMenu.vala:52
 msgid "# Header1"
 msgstr "# Rubrik 1"
 
-#: src/MainWindow.vala:1439 src/TextMenu.vala:53
+#: src/MainWindow.vala:1442 src/TextMenu.vala:53
 msgid "## Header2"
 msgstr "## Rubrik 2"
 
-#: src/MainWindow.vala:1440 src/TextMenu.vala:54
+#: src/MainWindow.vala:1443 src/TextMenu.vala:54
 msgid "### Header3"
 msgstr "### Rubrik 3"
 
-#: src/MainWindow.vala:1441 src/TextMenu.vala:55
+#: src/MainWindow.vala:1444 src/TextMenu.vala:55
 msgid "#### Header4"
 msgstr "#### Rubrik 4"
 
-#: src/MainWindow.vala:1442 src/TextMenu.vala:56
+#: src/MainWindow.vala:1445 src/TextMenu.vala:56
 msgid "##### Header5"
 msgstr "##### Rubrik 5"
 
-#: src/MainWindow.vala:1443 src/TextMenu.vala:57
+#: src/MainWindow.vala:1446 src/TextMenu.vala:57
 msgid "###### Header6"
 msgstr "###### Rubrik 6"
 
-#: src/MainWindow.vala:1444 src/TextMenu.vala:58
+#: src/MainWindow.vala:1447 src/TextMenu.vala:58
 msgid "**Bold**"
 msgstr "**Fetstil**"
 
-#: src/MainWindow.vala:1445 src/TextMenu.vala:59
+#: src/MainWindow.vala:1448 src/TextMenu.vala:59
 msgid "__Italicize_"
 msgstr "__Kursiv stil_"
 
-#: src/MainWindow.vala:1446 src/TextMenu.vala:60
+#: src/MainWindow.vala:1449 src/TextMenu.vala:60
 msgid "~~Strikeout~~"
 msgstr "~~Genomstruken~~"
 
-#: src/MainWindow.vala:1447 src/TextMenu.vala:61
+#: src/MainWindow.vala:1450 src/TextMenu.vala:61
 msgid "`Code`"
 msgstr "`Kod`"
 
-#: src/MainWindow.vala:1448 src/TextMenu.vala:62
+#: src/MainWindow.vala:1451 src/TextMenu.vala:62
 msgid "==Highlight=="
 msgstr "==Markering=="
 
-#: src/MainWindow.vala:1449 src/TextMenu.vala:63
+#: src/MainWindow.vala:1452 src/TextMenu.vala:63
 msgid "<sup>Superscript</sup>"
 msgstr "<sup>Upphöjd text</sup>"
 
-#: src/MainWindow.vala:1450 src/TextMenu.vala:64
+#: src/MainWindow.vala:1453 src/TextMenu.vala:64
 msgid "<sub>Subscript</sub>"
 msgstr "<sub>Nedsänkt text</sub>"
 
-#: src/MainWindow.vala:1451 src/TextMenu.vala:65
+#: src/MainWindow.vala:1454 src/TextMenu.vala:65
 msgid "[Link text](URL)"
 msgstr "[Länktext](URL)"
 
-#: src/MainWindow.vala:1514 src/MainWindow.vala:2207
+#: src/MainWindow.vala:1517 src/MainWindow.vala:2210
 msgid "Show Property Sidebar"
 msgstr "Visa sidofältet för egenskaper"
 
-#: src/MainWindow.vala:1549 src/MainWindow.vala:1607
+#: src/MainWindow.vala:1552 src/MainWindow.vala:1610
 msgid "Current"
 msgstr "Nuvarande"
 
-#: src/MainWindow.vala:1550 src/MainWindow.vala:1608
+#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
 #: src/StyleInspector.vala:362
 msgid "Style"
 msgstr "Stil"
 
-#: src/MainWindow.vala:1551 src/MainWindow.vala:1609 src/Preferences.vala:68
+#: src/MainWindow.vala:1554 src/MainWindow.vala:1612 src/Preferences.vala:68
 msgid "Tags"
 msgstr "Taggar"
 
-#: src/MainWindow.vala:1552 src/MainWindow.vala:1610
+#: src/MainWindow.vala:1555 src/MainWindow.vala:1613
 msgid "Stickers"
 msgstr "Klistermärken"
 
-#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
+#: src/MainWindow.vala:1556 src/MainWindow.vala:1614
 msgid "Map"
 msgstr "Karta"
 
-#: src/MainWindow.vala:1701
+#: src/MainWindow.vala:1704
 msgid "Save current unnamed document?"
 msgstr "Spara det aktuella namnlösa dokumentet?"
 
-#: src/MainWindow.vala:1702
+#: src/MainWindow.vala:1705
 msgid "Changes will be permanently lost if not saved."
 msgstr "Ändringar kommer att gå förlorade permanent om de inte sparas."
 
-#: src/MainWindow.vala:1707
+#: src/MainWindow.vala:1710
 msgid "Discard Changes"
 msgstr "Kassera ändringar"
 
-#: src/MainWindow.vala:1713 src/MainWindow.vala:2012 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1716 src/MainWindow.vala:2015 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "Spara"
 
-#: src/MainWindow.vala:1745
+#: src/MainWindow.vala:1748
 #, c-format
 msgid "The file %s was modified outside of the application."
 msgstr "Filen %s har ändrats utanför programmet."
 
-#: src/MainWindow.vala:1746
+#: src/MainWindow.vala:1749
 msgid "What do you want to do?"
 msgstr "Vad vill du göra?"
 
-#: src/MainWindow.vala:1751
+#: src/MainWindow.vala:1754
 msgid "Discard Changes and reload"
 msgstr "Kassera ändringarna och läs in filen igen"
 
-#: src/MainWindow.vala:1754
+#: src/MainWindow.vala:1757
 msgid "Save local version and overwrite"
 msgstr "Skriv över filen med den lokala versionen"
 
-#: src/MainWindow.vala:1800
+#: src/MainWindow.vala:1803
 msgid "Open Directory"
 msgstr "Öppna katalog"
 
-#: src/MainWindow.vala:1800
+#: src/MainWindow.vala:1803
 msgid "Open"
 msgstr "Öppna"
 
-#: src/MainWindow.vala:2012
+#: src/MainWindow.vala:2015
 msgid "Save File"
 msgstr "Spara fil"
 
-#: src/MainWindow.vala:2112
+#: src/MainWindow.vala:2115
 msgid "Keep Property Sidebar Shown"
 msgstr "Håll sidofältet för egenskaper öppet"
 
-#: src/MainWindow.vala:2127 src/MainWindow.vala:2136
+#: src/MainWindow.vala:2130 src/MainWindow.vala:2139
 msgid "Hide Property Sidebar"
 msgstr "Dölj sidofältet för egenskaper"
 
-#: src/MainWindow.vala:2452
+#: src/MainWindow.vala:2455
 msgid "File upgrades needed"
 msgstr "Filuppgraderingar behövs"
 
-#: src/MainWindow.vala:2453
+#: src/MainWindow.vala:2456
 msgid ""
 "All previously opened tabs contain Minder files that need to be upgraded to "
 "be edited by this version of Minder.\n"
@@ -1829,15 +1829,15 @@ msgstr ""
 "\n"
 "Välj ett uppgraderingsalternativ nedan."
 
-#: src/MainWindow.vala:2458
+#: src/MainWindow.vala:2461
 msgid "Quit Minder"
 msgstr "Avsluta Minder"
 
-#: src/MainWindow.vala:2478
+#: src/MainWindow.vala:2481
 msgid "Detail"
 msgstr "Detalj"
 
-#: src/MainWindow.vala:2486
+#: src/MainWindow.vala:2489
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session.  This action is irreversible as older versions of Minder "
@@ -1847,7 +1847,7 @@ msgstr ""
 "programmet. Det går inte att ångra eftersom äldre versioner av Minder inte "
 "kan läsa det nya formatet.</small>"
 
-#: src/MainWindow.vala:2487
+#: src/MainWindow.vala:2490
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session, but saves a copy of the older, original file in its original "
@@ -1857,7 +1857,7 @@ msgstr ""
 "programmet. En kopia av varje original sparas i samma katalog som filen.</"
 "small>"
 
-#: src/MainWindow.vala:2488
+#: src/MainWindow.vala:2491
 msgid ""
 "<small>Leaves each Minder file in the original format, but opens each tab as "
 "read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
@@ -1868,12 +1868,12 @@ msgstr ""
 "i var sin flik. För att redigera en skrivskyddad tankekarta kan du spara en "
 "kopia i det nyare formatet med knappen ”Spara som” i namnlisten.</small>"
 
-#: src/MainWindow.vala:2495
+#: src/MainWindow.vala:2498
 msgid "Use the selected option when future older Minder files are opened"
 msgstr ""
 "Använd det valda alternativet när äldre Minder-filer öppnas i framtiden"
 
-#: src/MainWindow.vala:2520
+#: src/MainWindow.vala:2523
 msgid "Upgrades Needed"
 msgstr "Uppgraderingar behövs"
 
@@ -5060,6 +5060,9 @@ msgstr "fel: %s\n"
 #: src/ZoomWidget.vala:99
 msgid "Zoom Actual"
 msgstr "Zooma till faktisk"
+
+#~ msgid "Minder in AppCenter"
+#~ msgstr "Minder i AppCenter"
 
 #, c-format
 #~ msgid "Unable to load background color: %s"

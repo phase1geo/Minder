@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 16:39-0600\n"
+"POT-Creation-Date: 2026-12-14 09:12-0600\n"
 "PO-Revision-Date: 2026-03-31 12:29+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -26,15 +26,15 @@ msgid "Copyright"
 msgstr "საავტორო უფლებები"
 
 #: src/About.vala:43
-msgid "Minder in AppCenter"
-msgstr "Minder AppCenter-ში"
+msgid "Minder on GitHub"
+msgstr ""
 
 #: src/About.vala:60
 #, c-format
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak-ის გაშვების გარემო: %s"
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2016
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2019
 msgid "Minder"
 msgstr "Minder"
 
@@ -300,13 +300,13 @@ msgstr ""
 "\n"
 "შენიშვნა: განახლებულ ფაილებს Minder-ის ძველ ვერ გახსნით/ჩაასწორებთ."
 
-#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1710
+#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1713
 #: src/QuickEntry.vala:167 src/StickerSet.vala:75 src/TableEditor.vala:504
 #: src/TemplateEditor.vala:100 src/ThemeEditor.vala:168 src/UrlEditor.vala:63
 msgid "Cancel"
 msgstr "გაუქმება"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2461
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2464
 #: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "გადატარება"
@@ -315,7 +315,7 @@ msgstr "გადატარება"
 msgid "Don't show this dialog again"
 msgstr "ეს დიალოგი აღარ მაჩვენო"
 
-#: src/Document.vala:722 src/MainWindow.vala:2498
+#: src/Document.vala:722 src/MainWindow.vala:2501
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>ამის შეცვლა მორგების დიალოგში შეგიძლიათ</small>"
 
@@ -1522,7 +1522,7 @@ msgstr "ხელით"
 msgid "New File"
 msgstr "ახალი ფაილი"
 
-#: src/MainWindow.vala:315 src/MainWindow.vala:1800
+#: src/MainWindow.vala:315 src/MainWindow.vala:1803
 msgid "Open File"
 msgstr "ფაილის გახსნა"
 
@@ -1578,7 +1578,7 @@ msgstr "გადიდება"
 msgid "Zoom Out"
 msgstr "დაპატარავება"
 
-#: src/MainWindow.vala:879 src/MainWindow.vala:2082
+#: src/MainWindow.vala:879 src/MainWindow.vala:2085
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "გადიდება (%d%%)"
@@ -1697,166 +1697,166 @@ msgstr "ტვინის დამპი"
 msgid "Preferences"
 msgstr "მორგება"
 
-#: src/MainWindow.vala:1410
+#: src/MainWindow.vala:1412
 msgid "Shortcuts Cheatsheet"
 msgstr "კლავიატურის მალსახმობების სარჩევი"
 
-#: src/MainWindow.vala:1411
+#: src/MainWindow.vala:1413
 #, fuzzy
 msgid "Documentation"
 msgstr "დოკუმენტი"
 
-#: src/MainWindow.vala:1412 src/ReleaseNotes.vala:37
+#: src/MainWindow.vala:1414 src/ReleaseNotes.vala:37
 #, fuzzy
 msgid "Release Notes"
 msgstr "კვანძების ჩანაცვლება"
 
-#: src/MainWindow.vala:1415
+#: src/MainWindow.vala:1417
 msgid "About Minder"
 msgstr "Minder-ის შესახებ"
 
-#: src/MainWindow.vala:1438 src/TextMenu.vala:52
+#: src/MainWindow.vala:1441 src/TextMenu.vala:52
 #, fuzzy
 msgid "# Header1"
 msgstr "ყურსასმენი"
 
-#: src/MainWindow.vala:1439 src/TextMenu.vala:53
+#: src/MainWindow.vala:1442 src/TextMenu.vala:53
 msgid "## Header2"
 msgstr ""
 
-#: src/MainWindow.vala:1440 src/TextMenu.vala:54
+#: src/MainWindow.vala:1443 src/TextMenu.vala:54
 msgid "### Header3"
 msgstr ""
 
-#: src/MainWindow.vala:1441 src/TextMenu.vala:55
+#: src/MainWindow.vala:1444 src/TextMenu.vala:55
 msgid "#### Header4"
 msgstr ""
 
-#: src/MainWindow.vala:1442 src/TextMenu.vala:56
+#: src/MainWindow.vala:1445 src/TextMenu.vala:56
 msgid "##### Header5"
 msgstr ""
 
-#: src/MainWindow.vala:1443 src/TextMenu.vala:57
+#: src/MainWindow.vala:1446 src/TextMenu.vala:57
 msgid "###### Header6"
 msgstr ""
 
-#: src/MainWindow.vala:1444 src/TextMenu.vala:58
+#: src/MainWindow.vala:1447 src/TextMenu.vala:58
 msgid "**Bold**"
 msgstr ""
 
-#: src/MainWindow.vala:1445 src/TextMenu.vala:59
+#: src/MainWindow.vala:1448 src/TextMenu.vala:59
 msgid "__Italicize_"
 msgstr ""
 
-#: src/MainWindow.vala:1446 src/TextMenu.vala:60
+#: src/MainWindow.vala:1449 src/TextMenu.vala:60
 msgid "~~Strikeout~~"
 msgstr ""
 
-#: src/MainWindow.vala:1447 src/TextMenu.vala:61
+#: src/MainWindow.vala:1450 src/TextMenu.vala:61
 msgid "`Code`"
 msgstr ""
 
-#: src/MainWindow.vala:1448 src/TextMenu.vala:62
+#: src/MainWindow.vala:1451 src/TextMenu.vala:62
 #, fuzzy
 msgid "==Highlight=="
 msgstr "გამოკვე_თის რეჟიმი"
 
-#: src/MainWindow.vala:1449 src/TextMenu.vala:63
+#: src/MainWindow.vala:1452 src/TextMenu.vala:63
 msgid "<sup>Superscript</sup>"
 msgstr ""
 
-#: src/MainWindow.vala:1450 src/TextMenu.vala:64
+#: src/MainWindow.vala:1453 src/TextMenu.vala:64
 msgid "<sub>Subscript</sub>"
 msgstr ""
 
-#: src/MainWindow.vala:1451 src/TextMenu.vala:65
+#: src/MainWindow.vala:1454 src/TextMenu.vala:65
 msgid "[Link text](URL)"
 msgstr ""
 
-#: src/MainWindow.vala:1514 src/MainWindow.vala:2207
+#: src/MainWindow.vala:1517 src/MainWindow.vala:2210
 msgid "Show Property Sidebar"
 msgstr "თვისებების პანელის ჩვენება"
 
-#: src/MainWindow.vala:1549 src/MainWindow.vala:1607
+#: src/MainWindow.vala:1552 src/MainWindow.vala:1610
 msgid "Current"
 msgstr "მიმდინარე"
 
-#: src/MainWindow.vala:1550 src/MainWindow.vala:1608
+#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
 #: src/StyleInspector.vala:362
 msgid "Style"
 msgstr "სტილი"
 
-#: src/MainWindow.vala:1551 src/MainWindow.vala:1609 src/Preferences.vala:68
+#: src/MainWindow.vala:1554 src/MainWindow.vala:1612 src/Preferences.vala:68
 msgid "Tags"
 msgstr "ჭდეები"
 
-#: src/MainWindow.vala:1552 src/MainWindow.vala:1610
+#: src/MainWindow.vala:1555 src/MainWindow.vala:1613
 msgid "Stickers"
 msgstr "სტიკერები"
 
-#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
+#: src/MainWindow.vala:1556 src/MainWindow.vala:1614
 msgid "Map"
 msgstr "რუკა"
 
-#: src/MainWindow.vala:1701
+#: src/MainWindow.vala:1704
 msgid "Save current unnamed document?"
 msgstr "გნებავთ ამჟამად უსახელო დოკუმენტის შენახვა?"
 
-#: src/MainWindow.vala:1702
+#: src/MainWindow.vala:1705
 msgid "Changes will be permanently lost if not saved."
 msgstr "თუ არ შეინახავთ, ცვლილებები სამუდამოდ დაიკარგება."
 
-#: src/MainWindow.vala:1707
+#: src/MainWindow.vala:1710
 msgid "Discard Changes"
 msgstr "ცვლილებების გაუქმება"
 
-#: src/MainWindow.vala:1713 src/MainWindow.vala:2012 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1716 src/MainWindow.vala:2015 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "შენახვა"
 
-#: src/MainWindow.vala:1745
+#: src/MainWindow.vala:1748
 #, c-format
 msgid "The file %s was modified outside of the application."
 msgstr "ფაილი %s აპლიკაციის გარეთ შეიცვალა."
 
-#: src/MainWindow.vala:1746
+#: src/MainWindow.vala:1749
 msgid "What do you want to do?"
 msgstr "რა გნებავთ, გააკეთოთ?"
 
-#: src/MainWindow.vala:1751
+#: src/MainWindow.vala:1754
 msgid "Discard Changes and reload"
 msgstr "ცვლილებების გაუქმება და თავიდან ჩატვირთვა"
 
-#: src/MainWindow.vala:1754
+#: src/MainWindow.vala:1757
 msgid "Save local version and overwrite"
 msgstr "ლოკალური ვერსიის შენახვა და თავზე გადაწერა"
 
-#: src/MainWindow.vala:1800
+#: src/MainWindow.vala:1803
 msgid "Open Directory"
 msgstr "საქაღალდის გახსნა"
 
-#: src/MainWindow.vala:1800
+#: src/MainWindow.vala:1803
 msgid "Open"
 msgstr "გახსნა"
 
-#: src/MainWindow.vala:2012
+#: src/MainWindow.vala:2015
 msgid "Save File"
 msgstr "ფაილის შენახვა"
 
-#: src/MainWindow.vala:2112
+#: src/MainWindow.vala:2115
 #, fuzzy
 msgid "Keep Property Sidebar Shown"
 msgstr "თვისებების პანელის დამალვა"
 
-#: src/MainWindow.vala:2127 src/MainWindow.vala:2136
+#: src/MainWindow.vala:2130 src/MainWindow.vala:2139
 msgid "Hide Property Sidebar"
 msgstr "თვისებების პანელის დამალვა"
 
-#: src/MainWindow.vala:2452
+#: src/MainWindow.vala:2455
 msgid "File upgrades needed"
 msgstr "საჭიროა ფაილის განახლებები"
 
-#: src/MainWindow.vala:2453
+#: src/MainWindow.vala:2456
 msgid ""
 "All previously opened tabs contain Minder files that need to be upgraded to "
 "be edited by this version of Minder.\n"
@@ -1868,15 +1868,15 @@ msgstr ""
 "\n"
 "აირჩიეთ აღდგენის ვარიანტი დაბლა."
 
-#: src/MainWindow.vala:2458
+#: src/MainWindow.vala:2461
 msgid "Quit Minder"
 msgstr "გასვლა Minder-იდან"
 
-#: src/MainWindow.vala:2478
+#: src/MainWindow.vala:2481
 msgid "Detail"
 msgstr "დეტალები"
 
-#: src/MainWindow.vala:2486
+#: src/MainWindow.vala:2489
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session.  This action is irreversible as older versions of Minder "
@@ -1886,7 +1886,7 @@ msgstr ""
 "ფაილი ჰქონდა გახსნილი.  ეს ქმედება შეუქცევადია, რადგან Minder-ის ძველ "
 "ვერსიებს განახლებული ფორმატის წაკითხვა არ შეუძლიათ.</small>"
 
-#: src/MainWindow.vala:2487
+#: src/MainWindow.vala:2490
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session, but saves a copy of the older, original file in its original "
@@ -1896,7 +1896,7 @@ msgstr ""
 "ჩანართი ჰქონდა ღია, მაგრამ ძველი, ორიგინალი ფაილის ასლის შენახვით მისივე "
 "საქაღალდეში.</small>"
 
-#: src/MainWindow.vala:2488
+#: src/MainWindow.vala:2491
 msgid ""
 "<small>Leaves each Minder file in the original format, but opens each tab as "
 "read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
@@ -1909,13 +1909,13 @@ msgstr ""
 "წაკითხვადი მენტალური რუკა, შეგიძლიათ თავსართის პანელიდან აირჩიოთ 'შენახვა "
 "მხოლოდ', რომელიც ფაილს ახალ ფორმატში შეინახავს.</small>"
 
-#: src/MainWindow.vala:2495
+#: src/MainWindow.vala:2498
 msgid "Use the selected option when future older Minder files are opened"
 msgstr ""
 "მონიშნული ვარიანტის გამოყენება მომავალშიც, როცა Minder-ის ძველი ფაილების "
 "გახსნა მოხდება"
 
-#: src/MainWindow.vala:2520
+#: src/MainWindow.vala:2523
 msgid "Upgrades Needed"
 msgstr "საჭიროა განახლებები"
 
@@ -5144,6 +5144,9 @@ msgstr "შეცდომა: %s\n"
 #: src/ZoomWidget.vala:99
 msgid "Zoom Actual"
 msgstr "რეალური ზომამდე გადიდება"
+
+#~ msgid "Minder in AppCenter"
+#~ msgstr "Minder AppCenter-ში"
 
 #, c-format
 #~ msgid "Unable to load background color: %s"
