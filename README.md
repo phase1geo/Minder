@@ -86,7 +86,7 @@ Minder is available as a Flatpak (recommended) via Flathub and elementary OS App
 
 You can install the Flathub flatpak from:
 
-https://flathub.org/apps/com.github.phase1geo.minder
+https://flathub.org/apps/io.github.phase1geo.minder
 
 ### elementary OS AppCenter
 
