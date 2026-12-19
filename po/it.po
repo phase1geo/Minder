@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-15 18:30-0600\n"
-"PO-Revision-Date: 2026-10-17 08:37+0200\n"
+"PO-Revision-Date: 2026-12-18 08:37+0200\n"
 "Last-Translator: Albano Battistella <albanobattistella@gmail.com>\n"
 "Language-Team: Italian <LL@li.org>\n"
 "Language: it\n"
@@ -26,9 +26,8 @@ msgid "Copyright"
 msgstr "Copyright"
 
 #: src/About.vala:43
-#, fuzzy
 msgid "Minder on GitHub"
-msgstr "Scorciatoie di Minder"
+msgstr "Minder su GitHub"
 
 #: src/About.vala:60
 #, c-format
@@ -453,22 +452,20 @@ msgid "Markdown"
 msgstr "Markdown"
 
 #: src/exports/ExportMarkdown.vala:464
-#, fuzzy
 msgid "Use Markdown headers to node depth"
-msgstr "Inserisci sintassi titolo 1 Markdown"
+msgstr "Usa le intestazioni Markdown in base alla profondità del nodo"
 
 #: src/exports/ExportMarkdown.vala:465
 msgid "Uses Markdown header syntax for all nodes to a given depth in the tree"
-msgstr ""
+msgstr "Utilizza la sintassi dei titoli Markdown per tutti i nodi fino a una determinata profondità nell'albero"
 
 #: src/exports/ExportMarkdown.vala:467
-#, fuzzy
 msgid "Indentation spaces"
-msgstr "Esporta utilizzando gli spazi di rientro"
+msgstr "Spazi di rientro"
 
 #: src/exports/ExportMarkdown.vala:468
 msgid "Number of spaces to use when indenting"
-msgstr ""
+msgstr "Numero di spazi da utilizzare per il rientro"
 
 #: src/exports/ExportMarkdown.vala:470
 msgid "Include image links"
