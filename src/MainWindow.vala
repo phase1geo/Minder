@@ -294,9 +294,10 @@ public class MainWindow : Gtk.ApplicationWindow {
     _brain.ideas_changed.connect((change, name_index) => {
       var map = get_current_map();
       switch( change ) {
-        case BraindumpChangeType.ADD    :  map.model.braindump.append_val( name_index );  break;
-        case BraindumpChangeType.REMOVE :  map.model.braindump.remove_index( int.parse( name_index ) );  break;
-        case BraindumpChangeType.CLEAR  :  map.model.braindump.remove_range( 0, map.model.braindump.length );  break;
+        case BraindumpChangeType.ADD    :  map.braindump_add( name_index );  break;
+        case BraindumpChangeType.DELETE :  map.braindump_remove( int.parse( name_index ), false );  break;
+        case BraindumpChangeType.REMOVE :  map.braindump_remove( int.parse( name_index ), true );  break;
+        case BraindumpChangeType.CLEAR  :  map.braindump_clear();  break;
       }
       map.auto_save();
     });

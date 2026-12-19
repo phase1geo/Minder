@@ -1,5 +1,9 @@
 sources += files(
 
+    'UndoBraindumpAdd.vala',
+    'UndoBraindumpRemove.vala',
+    'UndoBraindumpClear.vala',
+
     'UndoCalloutResize.vala',
     'UndoCalloutText.vala',
 

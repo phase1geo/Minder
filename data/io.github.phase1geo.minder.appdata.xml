@@ -141,6 +141,16 @@
         <p xml:lang="fr">Modifications</p>
         <ul>
           <li>Removed webkit dependency from meson.build.</li>
+          <li>Updated Italian translation (thanks to @albanobattistella).</li>
+          <li xml:lang="ru">Обновлена итальянская локализация (спасибо @albanobattistella).</li>
+          <li xml:lang="pt">Tradução em Italiano atualizada (obrigado a @albanobattistella).</li>
+        </ul>
+        <p>Bug Fixes</p>
+        <p xml:lang="ru">Исправления ошибок</p>
+        <p xml:lang="pt">Correções</p>
+        <p xml:lang="fr">Corrections de bugs</p>
+        <ul>
+          <li/>
         </ul>
       </description>
     </release>

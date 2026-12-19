@@ -24,6 +24,7 @@ using Gdk;
 
 public enum BraindumpChangeType {
   ADD,
+  DELETE,
   REMOVE,
   CLEAR
 }
@@ -80,7 +81,7 @@ public class Braindump : Box {
         if( keyval == Gdk.Key.Delete ) {
           var index = current.get_index();
           _ideas.remove( current );
-          ideas_changed( BraindumpChangeType.REMOVE, index.to_string() );
+          ideas_changed( BraindumpChangeType.DELETE, index.to_string() );
           return( true );
         }
       }
@@ -129,7 +130,7 @@ public class Braindump : Box {
 
   //-------------------------------------------------------------
   // Adds a new item to the ideas listbox.
-  private void add_idea( MindMap map, string text ) {
+  public void add_idea( MindMap map, string text, int index = -1 ) {
 
     var label = new Label( text ) {
       wrap          = true,
@@ -142,7 +143,11 @@ public class Braindump : Box {
       margin_bottom = 10
     };
 
-    _ideas.append( label );
+    if( index == -1 ) {
+      _ideas.append( label );
+    } else {
+      _ideas.insert( label, index );
+    }
 
     var drag = new DragSource() {
       actions = DragAction.MOVE
@@ -173,6 +178,15 @@ public class Braindump : Box {
       ideas_changed( BraindumpChangeType.REMOVE, _current_index.to_string() );
     });
 
+  }
+
+  //-------------------------------------------------------------
+  // Removes the idea at the given index from the listbox.
+  public void remove_idea( int index ) {
+    var current = _ideas.get_row_at_index( index ); 
+    if( current != null ) {
+      _ideas.remove( current );
+    }
   }
 
   //-------------------------------------------------------------

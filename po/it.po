@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 18:30-0600\n"
+"POT-Creation-Date: 2026-12-18 20:10-0600\n"
 "PO-Revision-Date: 2026-12-18 08:37+0200\n"
 "Last-Translator: Albano Battistella <albanobattistella@gmail.com>\n"
 "Language-Team: Italian <LL@li.org>\n"
@@ -457,7 +457,9 @@ msgstr "Usa le intestazioni Markdown in base alla profondità del nodo"
 
 #: src/exports/ExportMarkdown.vala:465
 msgid "Uses Markdown header syntax for all nodes to a given depth in the tree"
-msgstr "Utilizza la sintassi dei titoli Markdown per tutti i nodi fino a una determinata profondità nell'albero"
+msgstr ""
+"Utilizza la sintassi dei titoli Markdown per tutti i nodi fino a una "
+"determinata profondità nell'albero"
 
 #: src/exports/ExportMarkdown.vala:467
 msgid "Indentation spaces"

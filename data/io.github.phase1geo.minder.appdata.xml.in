@@ -86,6 +86,11 @@
         <p>Changes</p>
         <ul>
           <li>Removed webkit dependency from meson.build.</li>
+          <li>Updated Italian translation (thanks to @albanobattistella).</li>
+        </ul>
+        <p>Bug Fixes</p>
+        <ul>
+          <li></li>
         </ul>
       </description>
     </release>

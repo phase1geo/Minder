@@ -2154,12 +2154,16 @@ public class DrawArea : Gtk.DrawingArea {
   // Handle any drag operations involving text.
   private Gdk.DragAction handle_text_drag_motion( double x, double y ) {
 
-    var scaled_x = scale_value( x );
-    var scaled_y = scale_value( y );
-    var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+    if( _map.editable ) {
 
-    // Set the attach mode
-    _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+      var scaled_x = scale_value( x );
+      var scaled_y = scale_value( y );
+      var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+
+      // Set the attach mode
+      _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+
+    }
 
     return( Gdk.DragAction.COPY );
 
@@ -2188,6 +2192,7 @@ public class DrawArea : Gtk.DrawingArea {
     if( (_map.model.attach_node != null) && (_map.model.attach_node.mode == NodeMode.DROPPABLE) ) {
       node = _map.model.create_child_node( _map.model.attach_node, text );
       _map.add_undo( new UndoNodeInsert( node, node.index() ) );
+      _map.model.set_attach_node( null );
       if( _map.select_node( node ) ) {
         queue_draw();
         see();
@@ -2204,12 +2209,16 @@ public class DrawArea : Gtk.DrawingArea {
   // Handle any drag operations involving a braindump idea.
   private Gdk.DragAction handle_idea_drag_motion( double x, double y ) {
 
-    var scaled_x = scale_value( x );
-    var scaled_y = scale_value( y );
-    var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+    if( _map.editable ) {
 
-    // Set the attach mode
-    _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+      var scaled_x = scale_value( x );
+      var scaled_y = scale_value( y );
+      var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+
+      // Set the attach mode
+      _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+
+    }
 
     return( Gdk.DragAction.MOVE );
 
@@ -2228,14 +2237,13 @@ public class DrawArea : Gtk.DrawingArea {
     if( (_map.model.attach_node != null) && (_map.model.attach_node.mode == NodeMode.DROPPABLE) ) {
       node  = _map.model.create_child_node( _map.model.attach_node, idea.text );
       index = node.index();
+      _map.model.set_attach_node( null );
     } else {
       node  = _map.model.create_root_node( idea.text );
       node.posx = scale_value( x );
       node.posy = scale_value( y );
       index = (int)(_map.get_nodes().length - 1);
     }
-
-    _map.add_undo( new UndoNodeInsert( node, index ) );
 
     if( _map.select_node( node ) ) {
       queue_draw();
@@ -2251,12 +2259,16 @@ public class DrawArea : Gtk.DrawingArea {
   // Called when a tag is dragged across the DrawArea.
   private Gdk.DragAction handle_tag_drag_motion( double x, double y ) {
 
-    var scaled_x = scale_value( x );
-    var scaled_y = scale_value( y );
-    var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+    if( _map.editable ) {
 
-    // Set the attach mode
-    _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+      var scaled_x = scale_value( x );
+      var scaled_y = scale_value( y );
+      var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+
+      // Set the attach mode
+      _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+
+    }
 
     return( Gdk.DragAction.COPY );
 
@@ -2288,12 +2300,16 @@ public class DrawArea : Gtk.DrawingArea {
   // Called whenever we drag something over the canvas.
   private Gdk.DragAction handle_file_drag_motion( double x, double y ) {
 
-    var scaled_x = scale_value( x );
-    var scaled_y = scale_value( y );
-    var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+    if( _map.editable ) {
 
-    // Set the attach node (if valid) as droppable
-    _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+      var scaled_x = scale_value( x );
+      var scaled_y = scale_value( y );
+      var node     = _map.model.get_droppable_node( scaled_x, scaled_y );
+
+      // Set the attach node (if valid) as droppable
+      _map.model.set_attach_node( node, NodeMode.DROPPABLE );
+
+    }
 
     return( Gdk.DragAction.COPY );
 
@@ -2353,18 +2369,22 @@ public class DrawArea : Gtk.DrawingArea {
   // Called whenever we drag a sticker over the canvas.
   private Gdk.DragAction handle_sticker_drag_motion( double x, double y ) {
 
-    Node       attach_node;
-    Connection attach_conn;
-    Sticker    attach_sticker;
+    if( _map.editable ) {
 
-    var scaled_x = scale_value( x );
-    var scaled_y = scale_value( y );
+      Node       attach_node;
+      Connection attach_conn;
+      Sticker    attach_sticker;
 
-    _map.model.get_droppable( scaled_x, scaled_y, out attach_node, out attach_conn, out attach_sticker );
+      var scaled_x = scale_value( x );
+      var scaled_y = scale_value( y );
 
-    _map.model.set_attach_node( attach_node, NodeMode.DROPPABLE );
-    _map.model.set_attach_connection( attach_conn, ConnMode.DROPPABLE );
-    _map.model.set_attach_sticker( attach_sticker, StickerMode.DROPPABLE );
+      _map.model.get_droppable( scaled_x, scaled_y, out attach_node, out attach_conn, out attach_sticker );
+
+      _map.model.set_attach_node( attach_node, NodeMode.DROPPABLE );
+      _map.model.set_attach_connection( attach_conn, ConnMode.DROPPABLE );
+      _map.model.set_attach_sticker( attach_sticker, StickerMode.DROPPABLE );
+
+    }
 
     return( Gdk.DragAction.COPY );
 

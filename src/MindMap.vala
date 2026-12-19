@@ -139,11 +139,6 @@ public class MindMap {
       return( _canvas.animator );
     }
   }
-  public Array<string> braindump {
-    get {
-      return( _model.braindump );
-    }
-  }
   public Connections connections {
     get {
       return( _model.connections );
@@ -1168,6 +1163,34 @@ public class MindMap {
 
     auto_save();
 
+  }
+
+  //-------------------------------------------------------------
+  // BRAINDUMP FUNCTIONS
+  //-------------------------------------------------------------
+
+  //-------------------------------------------------------------
+  // Adds an idea to the braindump list and adds an undo item.
+  public void braindump_add( string text ) {
+    var index = _model.braindump.length;
+    _model.braindump.append_val( text );
+    undo_buffer.add_item( new UndoBraindumpAdd( text, (int)index ) );
+  }
+
+  //-------------------------------------------------------------
+  // Removes the idea that is located at the given index.
+  public void braindump_remove( int index, bool added_to_selected ) {
+    var node = added_to_selected ? selected.current_node() : null;
+    var text = _model.braindump.index( index );
+    _model.braindump.remove_index( index );
+    undo_buffer.add_item( new UndoBraindumpRemove( text, index, node ) );
+  }
+
+  //-------------------------------------------------------------
+  // Clears all of the items from the braindump list and
+  public void braindump_clear() {
+    undo_buffer.add_item( new UndoBraindumpClear( _model.braindump ) );
+    _model.braindump.remove_range( 0, _model.braindump.length );
   }
 
   //-------------------------------------------------------------
