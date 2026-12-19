@@ -157,6 +157,7 @@
         <p xml:lang="fr">Corrections de bugs</p>
         <ul>
           <li>Fixed issue with attachment node when dragging a brainstorm idea to a node.</li>
+          <li>Fixed issues with displaying keyboard shortcuts in menus.</li>
         </ul>
       </description>
     </release>
