@@ -97,6 +97,9 @@ src/themes/ThemeSolarizedDark.vala
 src/themes/ThemeSolarizedLight.vala
 src/Themes.vala
 src/Theme.vala
+src/undo_actions/UndoBraindumpAdd.vala
+src/undo_actions/UndoBraindumpClear.vala
+src/undo_actions/UndoBraindumpRemove.vala
 src/undo_actions/UndoCalloutResize.vala
 src/undo_actions/UndoCalloutText.vala
 src/undo_actions/UndoConnectedNode.vala

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 20:10-0600\n"
+"POT-Creation-Date: 2026-12-19 00:29-0600\n"
 "PO-Revision-Date: 2026-03-31 12:29+0200\n"
 "Last-Translator: Ekaterine Papava <papava.e@gtu.ge>\n"
 "Language-Team: Georgian <(nothing)>\n"
@@ -34,7 +34,7 @@ msgstr ""
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak-ის გაშვების გარემო: %s"
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2019
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2020
 msgid "Minder"
 msgstr "Minder"
 
@@ -133,11 +133,11 @@ msgstr "შეცდომა:  გახსნის შეცდომა ფ�
 msgid "ERROR:  Unable to load Minder input file %s"
 msgstr "შეცდომა: შეუძლებელია Minder-ის შეყვანის ფაილის %s ჩატვირთვა"
 
-#: src/Braindump.vala:57
+#: src/Braindump.vala:58
 msgid "Enter Idea"
 msgstr "იდეის შეყვანა"
 
-#: src/Braindump.vala:103
+#: src/Braindump.vala:104
 msgid "Clear Idea List"
 msgstr "იდეების სიის გასუფთავება"
 
@@ -300,13 +300,13 @@ msgstr ""
 "\n"
 "შენიშვნა: განახლებულ ფაილებს Minder-ის ძველ ვერ გახსნით/ჩაასწორებთ."
 
-#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1713
+#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1714
 #: src/QuickEntry.vala:167 src/StickerSet.vala:75 src/TableEditor.vala:504
 #: src/TemplateEditor.vala:100 src/ThemeEditor.vala:168 src/UrlEditor.vala:63
 msgid "Cancel"
 msgstr "გაუქმება"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2464
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2465
 #: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "გადატარება"
@@ -315,7 +315,7 @@ msgstr "გადატარება"
 msgid "Don't show this dialog again"
 msgstr "ეს დიალოგი აღარ მაჩვენო"
 
-#: src/Document.vala:722 src/MainWindow.vala:2501
+#: src/Document.vala:722 src/MainWindow.vala:2502
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>ამის შეცვლა მორგების დიალოგში შეგიძლიათ</small>"
 
@@ -358,7 +358,7 @@ msgstr "კავშირის ბოლოწერტილის შეც�
 msgid "connection drag"
 msgstr "კავშირის გადათრევა"
 
-#: src/DrawArea.vala:2322 src/MapModel.vala:1904 src/MapModel.vala:1919
+#: src/DrawArea.vala:2338 src/MapModel.vala:1904 src/MapModel.vala:1919
 msgid "Another Idea"
 msgstr "კიდევ ერთი იდეა"
 
@@ -404,7 +404,7 @@ msgstr "გატანის მორგება"
 msgid "Export As %s"
 msgstr "გატანა როგორც %s"
 
-#: src/Exporter.vala:131 src/MainWindow.vala:1319 src/StickerSet.vala:352
+#: src/Exporter.vala:131 src/MainWindow.vala:1320 src/StickerSet.vala:352
 msgid "Export"
 msgstr "გატანა"
 
@@ -1518,345 +1518,345 @@ msgstr "ჯგუფის ფერის არჩევა"
 msgid "Manual"
 msgstr "ხელით"
 
-#: src/MainWindow.vala:310
+#: src/MainWindow.vala:311
 msgid "New File"
 msgstr "ახალი ფაილი"
 
-#: src/MainWindow.vala:315 src/MainWindow.vala:1803
+#: src/MainWindow.vala:316 src/MainWindow.vala:1804
 msgid "Open File"
 msgstr "ფაილის გახსნა"
 
-#: src/MainWindow.vala:320
+#: src/MainWindow.vala:321
 msgid "Save File As"
 msgstr "ფაილის შენახვა, როგორც"
 
-#: src/MainWindow.vala:327 src/StickerSet.vala:307 src/UndoBuffer.vala:91
+#: src/MainWindow.vala:328 src/StickerSet.vala:307 src/UndoBuffer.vala:91
 msgid "Undo"
 msgstr "დაბრუნება"
 
-#: src/MainWindow.vala:334 src/StickerSet.vala:308 src/UndoBuffer.vala:98
+#: src/MainWindow.vala:335 src/StickerSet.vala:308 src/UndoBuffer.vala:98
 msgid "Redo"
 msgstr "აღდგენა"
 
-#: src/MainWindow.vala:802
+#: src/MainWindow.vala:803
 msgid "Tag Highlight Mode"
 msgstr "ჭდის გამოკვეთის რეჟიმი"
 
-#: src/MainWindow.vala:804 src/MainWindow.vala:1389
+#: src/MainWindow.vala:805 src/MainWindow.vala:1390
 msgid "Focus Mode"
 msgstr "ფოკუსის რეჟიმი"
 
-#: src/MainWindow.vala:807
+#: src/MainWindow.vala:808
 msgid "Unnamed Document"
 msgstr "უსახელო დოკუმენტი"
 
-#: src/MainWindow.vala:810
+#: src/MainWindow.vala:811
 msgid "Read-Only"
 msgstr "მხოლოდ-კითხვადი"
 
-#: src/MainWindow.vala:829
+#: src/MainWindow.vala:830
 msgid "Zoom to Fit"
 msgstr "გადიდება მოსარგებად"
 
-#: src/MainWindow.vala:830
+#: src/MainWindow.vala:831
 msgid "Zoom to Fit Selected Node Tree"
 msgstr "გადიდება მონიშნული კვანძების ხის ჩასატევად"
 
-#: src/MainWindow.vala:831
+#: src/MainWindow.vala:832
 msgid "Zoom to Actual Size"
 msgstr "რეალური ზომამდე გადიდება"
 
-#: src/MainWindow.vala:839
+#: src/MainWindow.vala:840
 msgid "Zoom to Percent"
 msgstr "გადიდება პროცენტამდე"
 
-#: src/MainWindow.vala:854 src/ZoomWidget.vala:105
+#: src/MainWindow.vala:855 src/ZoomWidget.vala:105
 msgid "Zoom In"
 msgstr "გადიდება"
 
-#: src/MainWindow.vala:861 src/ZoomWidget.vala:93
+#: src/MainWindow.vala:862 src/ZoomWidget.vala:93
 msgid "Zoom Out"
 msgstr "დაპატარავება"
 
-#: src/MainWindow.vala:879 src/MainWindow.vala:2085
+#: src/MainWindow.vala:880 src/MainWindow.vala:2086
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "გადიდება (%d%%)"
 
-#: src/MainWindow.vala:908
+#: src/MainWindow.vala:909
 msgid "Where"
 msgstr ""
 
-#: src/MainWindow.vala:940
+#: src/MainWindow.vala:941
 msgid "Matched Content"
 msgstr ""
 
-#: src/MainWindow.vala:970 src/QuickEntry.vala:89
+#: src/MainWindow.vala:971 src/QuickEntry.vala:89
 msgid "Tab"
 msgstr "ჩანართი"
 
-#: src/MainWindow.vala:987
+#: src/MainWindow.vala:988
 msgid "Search Nodes, Callouts and Connections"
 msgstr "კვანძების, სქოლიოების და კავშირების ძებნა"
 
-#: src/MainWindow.vala:1053
+#: src/MainWindow.vala:1054
 msgid "Search Criteria"
 msgstr "ძებნის პირობა"
 
-#: src/MainWindow.vala:1057
+#: src/MainWindow.vala:1058
 msgid "Search all tabs"
 msgstr "ძებნა ყველა ჩანართში"
 
-#: src/MainWindow.vala:1098 src/StickerSet.vala:114
+#: src/MainWindow.vala:1099 src/StickerSet.vala:114
 msgid "Search"
 msgstr "ძებნა"
 
-#: src/MainWindow.vala:1107
+#: src/MainWindow.vala:1108
 msgid "Nodes"
 msgstr "კვანძები"
 
-#: src/MainWindow.vala:1108
+#: src/MainWindow.vala:1109
 msgid "Connections"
 msgstr "კავშირები"
 
-#: src/MainWindow.vala:1109
+#: src/MainWindow.vala:1110
 msgid "Callouts"
 msgstr "სქოლიოები"
 
-#: src/MainWindow.vala:1110
+#: src/MainWindow.vala:1111
 msgid "Groups"
 msgstr "ჯგუფები"
 
-#: src/MainWindow.vala:1111
+#: src/MainWindow.vala:1112
 msgid "Titles"
 msgstr "სათაურები"
 
-#: src/MainWindow.vala:1112
+#: src/MainWindow.vala:1113
 msgid "Notes"
 msgstr "შენიშვნები"
 
-#: src/MainWindow.vala:1113
+#: src/MainWindow.vala:1114
 msgid "Tables"
 msgstr ""
 
-#: src/MainWindow.vala:1114
+#: src/MainWindow.vala:1115
 msgid "Folded"
 msgstr "გაკეცილი"
 
-#: src/MainWindow.vala:1115
+#: src/MainWindow.vala:1116
 msgid "Unfolded"
 msgstr "გაშლილი"
 
-#: src/MainWindow.vala:1116
+#: src/MainWindow.vala:1117
 msgid "Tasks"
 msgstr "ამოცანები"
 
-#: src/MainWindow.vala:1117
+#: src/MainWindow.vala:1118
 msgid "Non-tasks"
 msgstr "არაამოცანები"
 
-#: src/MainWindow.vala:1118
+#: src/MainWindow.vala:1119
 #, fuzzy
 msgid "No priority"
 msgstr "დაბალი პრიორიტეტი"
 
-#: src/MainWindow.vala:1119 src/NodeMenu.vala:44 src/NodesMenu.vala:38
+#: src/MainWindow.vala:1120 src/NodeMenu.vala:44 src/NodesMenu.vala:38
 #, fuzzy
 msgid "Priority 1"
 msgstr "დაბალი პრიორიტეტი"
 
-#: src/MainWindow.vala:1120 src/NodeMenu.vala:45 src/NodesMenu.vala:39
+#: src/MainWindow.vala:1121 src/NodeMenu.vala:45 src/NodesMenu.vala:39
 #, fuzzy
 msgid "Priority 2"
 msgstr "დაბალი პრიორიტეტი"
 
-#: src/MainWindow.vala:1121 src/NodeMenu.vala:46 src/NodesMenu.vala:40
+#: src/MainWindow.vala:1122 src/NodeMenu.vala:46 src/NodesMenu.vala:40
 #, fuzzy
 msgid "Priority 3"
 msgstr "დაბალი პრიორიტეტი"
 
-#: src/MainWindow.vala:1122 src/NodeMenu.vala:47 src/NodesMenu.vala:41
+#: src/MainWindow.vala:1123 src/NodeMenu.vala:47 src/NodesMenu.vala:41
 #, fuzzy
 msgid "Priority 4"
 msgstr "დაბალი პრიორიტეტი"
 
-#: src/MainWindow.vala:1123 src/NodeMenu.vala:48 src/NodesMenu.vala:42
+#: src/MainWindow.vala:1124 src/NodeMenu.vala:48 src/NodesMenu.vala:42
 #, fuzzy
 msgid "Priority 5"
 msgstr "დაბალი პრიორიტეტი"
 
-#: src/MainWindow.vala:1294
+#: src/MainWindow.vala:1295
 msgid "Print…"
 msgstr "ბეჭდვა…"
 
-#: src/MainWindow.vala:1333
+#: src/MainWindow.vala:1334
 msgid "Brain Dump"
 msgstr "ტვინის დამპი"
 
-#: src/MainWindow.vala:1409 src/Preferences.vala:50
+#: src/MainWindow.vala:1410 src/Preferences.vala:50
 msgid "Preferences"
 msgstr "მორგება"
 
-#: src/MainWindow.vala:1412
+#: src/MainWindow.vala:1413
 msgid "Shortcuts Cheatsheet"
 msgstr "კლავიატურის მალსახმობების სარჩევი"
 
-#: src/MainWindow.vala:1413
+#: src/MainWindow.vala:1414
 #, fuzzy
 msgid "Documentation"
 msgstr "დოკუმენტი"
 
-#: src/MainWindow.vala:1414 src/ReleaseNotes.vala:37
+#: src/MainWindow.vala:1415 src/ReleaseNotes.vala:37
 #, fuzzy
 msgid "Release Notes"
 msgstr "კვანძების ჩანაცვლება"
 
-#: src/MainWindow.vala:1417
+#: src/MainWindow.vala:1418
 msgid "About Minder"
 msgstr "Minder-ის შესახებ"
 
-#: src/MainWindow.vala:1441 src/TextMenu.vala:52
+#: src/MainWindow.vala:1442 src/TextMenu.vala:52
 #, fuzzy
 msgid "# Header1"
 msgstr "ყურსასმენი"
 
-#: src/MainWindow.vala:1442 src/TextMenu.vala:53
+#: src/MainWindow.vala:1443 src/TextMenu.vala:53
 msgid "## Header2"
 msgstr ""
 
-#: src/MainWindow.vala:1443 src/TextMenu.vala:54
+#: src/MainWindow.vala:1444 src/TextMenu.vala:54
 msgid "### Header3"
 msgstr ""
 
-#: src/MainWindow.vala:1444 src/TextMenu.vala:55
+#: src/MainWindow.vala:1445 src/TextMenu.vala:55
 msgid "#### Header4"
 msgstr ""
 
-#: src/MainWindow.vala:1445 src/TextMenu.vala:56
+#: src/MainWindow.vala:1446 src/TextMenu.vala:56
 msgid "##### Header5"
 msgstr ""
 
-#: src/MainWindow.vala:1446 src/TextMenu.vala:57
+#: src/MainWindow.vala:1447 src/TextMenu.vala:57
 msgid "###### Header6"
 msgstr ""
 
-#: src/MainWindow.vala:1447 src/TextMenu.vala:58
+#: src/MainWindow.vala:1448 src/TextMenu.vala:58
 msgid "**Bold**"
 msgstr ""
 
-#: src/MainWindow.vala:1448 src/TextMenu.vala:59
+#: src/MainWindow.vala:1449 src/TextMenu.vala:59
 msgid "__Italicize_"
 msgstr ""
 
-#: src/MainWindow.vala:1449 src/TextMenu.vala:60
+#: src/MainWindow.vala:1450 src/TextMenu.vala:60
 msgid "~~Strikeout~~"
 msgstr ""
 
-#: src/MainWindow.vala:1450 src/TextMenu.vala:61
+#: src/MainWindow.vala:1451 src/TextMenu.vala:61
 msgid "`Code`"
 msgstr ""
 
-#: src/MainWindow.vala:1451 src/TextMenu.vala:62
+#: src/MainWindow.vala:1452 src/TextMenu.vala:62
 #, fuzzy
 msgid "==Highlight=="
 msgstr "გამოკვე_თის რეჟიმი"
 
-#: src/MainWindow.vala:1452 src/TextMenu.vala:63
+#: src/MainWindow.vala:1453 src/TextMenu.vala:63
 msgid "<sup>Superscript</sup>"
 msgstr ""
 
-#: src/MainWindow.vala:1453 src/TextMenu.vala:64
+#: src/MainWindow.vala:1454 src/TextMenu.vala:64
 msgid "<sub>Subscript</sub>"
 msgstr ""
 
-#: src/MainWindow.vala:1454 src/TextMenu.vala:65
+#: src/MainWindow.vala:1455 src/TextMenu.vala:65
 msgid "[Link text](URL)"
 msgstr ""
 
-#: src/MainWindow.vala:1517 src/MainWindow.vala:2210
+#: src/MainWindow.vala:1518 src/MainWindow.vala:2211
 msgid "Show Property Sidebar"
 msgstr "თვისებების პანელის ჩვენება"
 
-#: src/MainWindow.vala:1552 src/MainWindow.vala:1610
+#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
 msgid "Current"
 msgstr "მიმდინარე"
 
-#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
+#: src/MainWindow.vala:1554 src/MainWindow.vala:1612
 #: src/StyleInspector.vala:362
 msgid "Style"
 msgstr "სტილი"
 
-#: src/MainWindow.vala:1554 src/MainWindow.vala:1612 src/Preferences.vala:68
+#: src/MainWindow.vala:1555 src/MainWindow.vala:1613 src/Preferences.vala:68
 msgid "Tags"
 msgstr "ჭდეები"
 
-#: src/MainWindow.vala:1555 src/MainWindow.vala:1613
+#: src/MainWindow.vala:1556 src/MainWindow.vala:1614
 msgid "Stickers"
 msgstr "სტიკერები"
 
-#: src/MainWindow.vala:1556 src/MainWindow.vala:1614
+#: src/MainWindow.vala:1557 src/MainWindow.vala:1615
 msgid "Map"
 msgstr "რუკა"
 
-#: src/MainWindow.vala:1704
+#: src/MainWindow.vala:1705
 msgid "Save current unnamed document?"
 msgstr "გნებავთ ამჟამად უსახელო დოკუმენტის შენახვა?"
 
-#: src/MainWindow.vala:1705
+#: src/MainWindow.vala:1706
 msgid "Changes will be permanently lost if not saved."
 msgstr "თუ არ შეინახავთ, ცვლილებები სამუდამოდ დაიკარგება."
 
-#: src/MainWindow.vala:1710
+#: src/MainWindow.vala:1711
 msgid "Discard Changes"
 msgstr "ცვლილებების გაუქმება"
 
-#: src/MainWindow.vala:1716 src/MainWindow.vala:2015 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1717 src/MainWindow.vala:2016 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "შენახვა"
 
-#: src/MainWindow.vala:1748
+#: src/MainWindow.vala:1749
 #, c-format
 msgid "The file %s was modified outside of the application."
 msgstr "ფაილი %s აპლიკაციის გარეთ შეიცვალა."
 
-#: src/MainWindow.vala:1749
+#: src/MainWindow.vala:1750
 msgid "What do you want to do?"
 msgstr "რა გნებავთ, გააკეთოთ?"
 
-#: src/MainWindow.vala:1754
+#: src/MainWindow.vala:1755
 msgid "Discard Changes and reload"
 msgstr "ცვლილებების გაუქმება და თავიდან ჩატვირთვა"
 
-#: src/MainWindow.vala:1757
+#: src/MainWindow.vala:1758
 msgid "Save local version and overwrite"
 msgstr "ლოკალური ვერსიის შენახვა და თავზე გადაწერა"
 
-#: src/MainWindow.vala:1803
+#: src/MainWindow.vala:1804
 msgid "Open Directory"
 msgstr "საქაღალდის გახსნა"
 
-#: src/MainWindow.vala:1803
+#: src/MainWindow.vala:1804
 msgid "Open"
 msgstr "გახსნა"
 
-#: src/MainWindow.vala:2015
+#: src/MainWindow.vala:2016
 msgid "Save File"
 msgstr "ფაილის შენახვა"
 
-#: src/MainWindow.vala:2115
+#: src/MainWindow.vala:2116
 #, fuzzy
 msgid "Keep Property Sidebar Shown"
 msgstr "თვისებების პანელის დამალვა"
 
-#: src/MainWindow.vala:2130 src/MainWindow.vala:2139
+#: src/MainWindow.vala:2131 src/MainWindow.vala:2140
 msgid "Hide Property Sidebar"
 msgstr "თვისებების პანელის დამალვა"
 
-#: src/MainWindow.vala:2455
+#: src/MainWindow.vala:2456
 msgid "File upgrades needed"
 msgstr "საჭიროა ფაილის განახლებები"
 
-#: src/MainWindow.vala:2456
+#: src/MainWindow.vala:2457
 msgid ""
 "All previously opened tabs contain Minder files that need to be upgraded to "
 "be edited by this version of Minder.\n"
@@ -1868,15 +1868,15 @@ msgstr ""
 "\n"
 "აირჩიეთ აღდგენის ვარიანტი დაბლა."
 
-#: src/MainWindow.vala:2461
+#: src/MainWindow.vala:2462
 msgid "Quit Minder"
 msgstr "გასვლა Minder-იდან"
 
-#: src/MainWindow.vala:2481
+#: src/MainWindow.vala:2482
 msgid "Detail"
 msgstr "დეტალები"
 
-#: src/MainWindow.vala:2489
+#: src/MainWindow.vala:2490
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session.  This action is irreversible as older versions of Minder "
@@ -1886,7 +1886,7 @@ msgstr ""
 "ფაილი ჰქონდა გახსნილი.  ეს ქმედება შეუქცევადია, რადგან Minder-ის ძველ "
 "ვერსიებს განახლებული ფორმატის წაკითხვა არ შეუძლიათ.</small>"
 
-#: src/MainWindow.vala:2490
+#: src/MainWindow.vala:2491
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session, but saves a copy of the older, original file in its original "
@@ -1896,7 +1896,7 @@ msgstr ""
 "ჩანართი ჰქონდა ღია, მაგრამ ძველი, ორიგინალი ფაილის ასლის შენახვით მისივე "
 "საქაღალდეში.</small>"
 
-#: src/MainWindow.vala:2491
+#: src/MainWindow.vala:2492
 msgid ""
 "<small>Leaves each Minder file in the original format, but opens each tab as "
 "read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
@@ -1909,13 +1909,13 @@ msgstr ""
 "წაკითხვადი მენტალური რუკა, შეგიძლიათ თავსართის პანელიდან აირჩიოთ 'შენახვა "
 "მხოლოდ', რომელიც ფაილს ახალ ფორმატში შეინახავს.</small>"
 
-#: src/MainWindow.vala:2498
+#: src/MainWindow.vala:2499
 msgid "Use the selected option when future older Minder files are opened"
 msgstr ""
 "მონიშნული ვარიანტის გამოყენება მომავალშიც, როცა Minder-ის ძველი ფაილების "
 "გახსნა მოხდება"
 
-#: src/MainWindow.vala:2523
+#: src/MainWindow.vala:2524
 msgid "Upgrades Needed"
 msgstr "საჭიროა განახლებები"
 
@@ -1999,11 +1999,11 @@ msgstr "ყველა კვანძის გაშლა"
 msgid "Unfold All Nodes"
 msgstr "ყველა კვანძის გაშლა"
 
-#: src/MindMap.vala:428
+#: src/MindMap.vala:423
 msgid "Main Idea"
 msgstr "მთავარი იდეა"
 
-#: src/MindMap.vala:1089
+#: src/MindMap.vala:1084
 msgid "Select a link color"
 msgstr "აირჩიეთ ბმულის ფერი"
 
@@ -4799,6 +4799,23 @@ msgstr "რეგულარული გამოსახულების �
 #: src/Theme.vala:313
 msgid "Root"
 msgstr "Root"
+
+#: src/undo_actions/UndoBraindumpAdd.vala:32
+#, fuzzy
+msgid "braindump add"
+msgstr "mindmap-ის ჭდის დამატება"
+
+#: src/undo_actions/UndoBraindumpClear.vala:31
+msgid "braindump clear"
+msgstr ""
+
+#: src/undo_actions/UndoBraindumpRemove.vala:35
+msgid "braindump deletion"
+msgstr ""
+
+#: src/undo_actions/UndoBraindumpRemove.vala:35
+msgid "braindump apply"
+msgstr ""
 
 #: src/undo_actions/UndoCalloutResize.vala:33
 msgid "callout resize"

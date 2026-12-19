@@ -83,6 +83,10 @@
   <releases>
     <release version="3.1.1" date="2026-12-31">
       <description>
+        <p>New</p>
+        <ul>
+          <li>Added undo/redo support for brainstorm operations (add, remove, move to map, clear all).</li>
+        </ul>
         <p>Changes</p>
         <ul>
           <li>Removed webkit dependency from meson.build.</li>
@@ -90,7 +94,7 @@
         </ul>
         <p>Bug Fixes</p>
         <ul>
-          <li></li>
+          <li>Fixed issue with attachment node when dragging a brainstorm idea to a node.</li>
         </ul>
       </description>
     </release>

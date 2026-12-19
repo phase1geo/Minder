@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-18 20:10-0600\n"
+"POT-Creation-Date: 2026-12-19 00:29-0600\n"
 "PO-Revision-Date: 2025-11-14 08:53+0100\n"
 "Last-Translator: Alexandre Prokoudine <alexandre.prokoudine@gmail.com>\n"
 "Language-Team: Russian <gnome-cyr@lists.gnome.org>\n"
@@ -38,7 +38,7 @@ msgstr "Горячие клавиши в Minder"
 msgid "Flatpak Runtime: %s"
 msgstr ""
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2019
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2020
 msgid "Minder"
 msgstr "Minder"
 
@@ -139,11 +139,11 @@ msgstr "Ошибка: не удалось открыть файл '%s'\n"
 msgid "ERROR:  Unable to load Minder input file %s"
 msgstr "Ошибка: не удалось загрузить файл Minder, %s"
 
-#: src/Braindump.vala:57
+#: src/Braindump.vala:58
 msgid "Enter Idea"
 msgstr "Введите идею"
 
-#: src/Braindump.vala:103
+#: src/Braindump.vala:104
 msgid "Clear Idea List"
 msgstr "Очистить список идей"
 
@@ -300,13 +300,13 @@ msgid ""
 "Note: Upgraded files cannot be viewed/edited with older versions of Minder."
 msgstr ""
 
-#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1713
+#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1714
 #: src/QuickEntry.vala:167 src/StickerSet.vala:75 src/TableEditor.vala:504
 #: src/TemplateEditor.vala:100 src/ThemeEditor.vala:168 src/UrlEditor.vala:63
 msgid "Cancel"
 msgstr "Отмена"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2464
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2465
 #: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "Применить"
@@ -315,7 +315,7 @@ msgstr "Применить"
 msgid "Don't show this dialog again"
 msgstr "Больше не показывать этот диалог"
 
-#: src/Document.vala:722 src/MainWindow.vala:2501
+#: src/Document.vala:722 src/MainWindow.vala:2502
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>Это можно поменять в настройках программы</small>"
 
@@ -358,7 +358,7 @@ msgstr "смену конечной точки соединения"
 msgid "connection drag"
 msgstr "перетаскивание соединения"
 
-#: src/DrawArea.vala:2322 src/MapModel.vala:1904 src/MapModel.vala:1919
+#: src/DrawArea.vala:2338 src/MapModel.vala:1904 src/MapModel.vala:1919
 msgid "Another Idea"
 msgstr "Ещё одна идея"
 
@@ -405,7 +405,7 @@ msgstr "Параметры экспорта"
 msgid "Export As %s"
 msgstr "Экспортировать как %s"
 
-#: src/Exporter.vala:131 src/MainWindow.vala:1319 src/StickerSet.vala:352
+#: src/Exporter.vala:131 src/MainWindow.vala:1320 src/StickerSet.vala:352
 msgid "Export"
 msgstr "Экспортировать"
 
@@ -1577,345 +1577,345 @@ msgstr "Выбрать цвет группы"
 msgid "Manual"
 msgstr "Вручную"
 
-#: src/MainWindow.vala:310
+#: src/MainWindow.vala:311
 msgid "New File"
 msgstr "Создать документ"
 
-#: src/MainWindow.vala:315 src/MainWindow.vala:1803
+#: src/MainWindow.vala:316 src/MainWindow.vala:1804
 msgid "Open File"
 msgstr "Открыть файл"
 
-#: src/MainWindow.vala:320
+#: src/MainWindow.vala:321
 msgid "Save File As"
 msgstr "Сохранить файл как"
 
-#: src/MainWindow.vala:327 src/StickerSet.vala:307 src/UndoBuffer.vala:91
+#: src/MainWindow.vala:328 src/StickerSet.vala:307 src/UndoBuffer.vala:91
 msgid "Undo"
 msgstr "Отменить"
 
-#: src/MainWindow.vala:334 src/StickerSet.vala:308 src/UndoBuffer.vala:98
+#: src/MainWindow.vala:335 src/StickerSet.vala:308 src/UndoBuffer.vala:98
 msgid "Redo"
 msgstr "Вернуть"
 
-#: src/MainWindow.vala:802
+#: src/MainWindow.vala:803
 msgid "Tag Highlight Mode"
 msgstr ""
 
-#: src/MainWindow.vala:804 src/MainWindow.vala:1389
+#: src/MainWindow.vala:805 src/MainWindow.vala:1390
 msgid "Focus Mode"
 msgstr "Режим фокусировки"
 
-#: src/MainWindow.vala:807
+#: src/MainWindow.vala:808
 msgid "Unnamed Document"
 msgstr "Безымянный документ"
 
-#: src/MainWindow.vala:810
+#: src/MainWindow.vala:811
 msgid "Read-Only"
 msgstr "Только чтение"
 
-#: src/MainWindow.vala:829
+#: src/MainWindow.vala:830
 msgid "Zoom to Fit"
 msgstr "Уместить всё"
 
-#: src/MainWindow.vala:830
+#: src/MainWindow.vala:831
 msgid "Zoom to Fit Selected Node Tree"
 msgstr "Уместить выбранное дерево узлов"
 
-#: src/MainWindow.vala:831
+#: src/MainWindow.vala:832
 msgid "Zoom to Actual Size"
 msgstr "Настоящий размер"
 
-#: src/MainWindow.vala:839
+#: src/MainWindow.vala:840
 msgid "Zoom to Percent"
 msgstr "Масштаб в процентах"
 
-#: src/MainWindow.vala:854 src/ZoomWidget.vala:105
+#: src/MainWindow.vala:855 src/ZoomWidget.vala:105
 msgid "Zoom In"
 msgstr "Приблизить"
 
-#: src/MainWindow.vala:861 src/ZoomWidget.vala:93
+#: src/MainWindow.vala:862 src/ZoomWidget.vala:93
 msgid "Zoom Out"
 msgstr "Отдалить"
 
-#: src/MainWindow.vala:879 src/MainWindow.vala:2085
+#: src/MainWindow.vala:880 src/MainWindow.vala:2086
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "Масштаб (%d%%)"
 
-#: src/MainWindow.vala:908
+#: src/MainWindow.vala:909
 msgid "Where"
 msgstr ""
 
-#: src/MainWindow.vala:940
+#: src/MainWindow.vala:941
 msgid "Matched Content"
 msgstr ""
 
-#: src/MainWindow.vala:970 src/QuickEntry.vala:89
+#: src/MainWindow.vala:971 src/QuickEntry.vala:89
 msgid "Tab"
 msgstr "Tab"
 
-#: src/MainWindow.vala:987
+#: src/MainWindow.vala:988
 msgid "Search Nodes, Callouts and Connections"
 msgstr "Искать по узлам, выноскам и соединениям"
 
-#: src/MainWindow.vala:1053
+#: src/MainWindow.vala:1054
 msgid "Search Criteria"
 msgstr "Критерии поиска"
 
-#: src/MainWindow.vala:1057
+#: src/MainWindow.vala:1058
 msgid "Search all tabs"
 msgstr "Искать во всех вкладках"
 
-#: src/MainWindow.vala:1098 src/StickerSet.vala:114
+#: src/MainWindow.vala:1099 src/StickerSet.vala:114
 msgid "Search"
 msgstr "Искать"
 
-#: src/MainWindow.vala:1107
+#: src/MainWindow.vala:1108
 msgid "Nodes"
 msgstr "Узлы"
 
-#: src/MainWindow.vala:1108
+#: src/MainWindow.vala:1109
 msgid "Connections"
 msgstr "Соединения"
 
-#: src/MainWindow.vala:1109
+#: src/MainWindow.vala:1110
 msgid "Callouts"
 msgstr "Выноски"
 
-#: src/MainWindow.vala:1110
+#: src/MainWindow.vala:1111
 msgid "Groups"
 msgstr "Группы"
 
-#: src/MainWindow.vala:1111
+#: src/MainWindow.vala:1112
 msgid "Titles"
 msgstr "Заголовки"
 
-#: src/MainWindow.vala:1112
+#: src/MainWindow.vala:1113
 msgid "Notes"
 msgstr "Примечания"
 
-#: src/MainWindow.vala:1113
+#: src/MainWindow.vala:1114
 msgid "Tables"
 msgstr ""
 
-#: src/MainWindow.vala:1114
+#: src/MainWindow.vala:1115
 msgid "Folded"
 msgstr "Свёрнутые"
 
-#: src/MainWindow.vala:1115
+#: src/MainWindow.vala:1116
 msgid "Unfolded"
 msgstr "Развёрнутые"
 
-#: src/MainWindow.vala:1116
+#: src/MainWindow.vala:1117
 msgid "Tasks"
 msgstr "Задачи"
 
-#: src/MainWindow.vala:1117
+#: src/MainWindow.vala:1118
 msgid "Non-tasks"
 msgstr "Не задачи"
 
-#: src/MainWindow.vala:1118
+#: src/MainWindow.vala:1119
 #, fuzzy
 msgid "No priority"
 msgstr "Низкий приоритет"
 
-#: src/MainWindow.vala:1119 src/NodeMenu.vala:44 src/NodesMenu.vala:38
+#: src/MainWindow.vala:1120 src/NodeMenu.vala:44 src/NodesMenu.vala:38
 #, fuzzy
 msgid "Priority 1"
 msgstr "Низкий приоритет"
 
-#: src/MainWindow.vala:1120 src/NodeMenu.vala:45 src/NodesMenu.vala:39
+#: src/MainWindow.vala:1121 src/NodeMenu.vala:45 src/NodesMenu.vala:39
 #, fuzzy
 msgid "Priority 2"
 msgstr "Низкий приоритет"
 
-#: src/MainWindow.vala:1121 src/NodeMenu.vala:46 src/NodesMenu.vala:40
+#: src/MainWindow.vala:1122 src/NodeMenu.vala:46 src/NodesMenu.vala:40
 #, fuzzy
 msgid "Priority 3"
 msgstr "Низкий приоритет"
 
-#: src/MainWindow.vala:1122 src/NodeMenu.vala:47 src/NodesMenu.vala:41
+#: src/MainWindow.vala:1123 src/NodeMenu.vala:47 src/NodesMenu.vala:41
 #, fuzzy
 msgid "Priority 4"
 msgstr "Низкий приоритет"
 
-#: src/MainWindow.vala:1123 src/NodeMenu.vala:48 src/NodesMenu.vala:42
+#: src/MainWindow.vala:1124 src/NodeMenu.vala:48 src/NodesMenu.vala:42
 #, fuzzy
 msgid "Priority 5"
 msgstr "Низкий приоритет"
 
-#: src/MainWindow.vala:1294
+#: src/MainWindow.vala:1295
 msgid "Print…"
 msgstr "Печать…"
 
-#: src/MainWindow.vala:1333
+#: src/MainWindow.vala:1334
 msgid "Brain Dump"
 msgstr "Разгрузка памяти"
 
-#: src/MainWindow.vala:1409 src/Preferences.vala:50
+#: src/MainWindow.vala:1410 src/Preferences.vala:50
 msgid "Preferences"
 msgstr "Параметры"
 
-#: src/MainWindow.vala:1412
+#: src/MainWindow.vala:1413
 msgid "Shortcuts Cheatsheet"
 msgstr "Справка по горячим клавишам"
 
-#: src/MainWindow.vala:1413
+#: src/MainWindow.vala:1414
 #, fuzzy
 msgid "Documentation"
 msgstr "Документ"
 
-#: src/MainWindow.vala:1414 src/ReleaseNotes.vala:37
+#: src/MainWindow.vala:1415 src/ReleaseNotes.vala:37
 #, fuzzy
 msgid "Release Notes"
 msgstr "Заменить узлы"
 
-#: src/MainWindow.vala:1417
+#: src/MainWindow.vala:1418
 msgid "About Minder"
 msgstr "О программе"
 
-#: src/MainWindow.vala:1441 src/TextMenu.vala:52
+#: src/MainWindow.vala:1442 src/TextMenu.vala:52
 #, fuzzy
 msgid "# Header1"
 msgstr "Гарнитура"
 
-#: src/MainWindow.vala:1442 src/TextMenu.vala:53
+#: src/MainWindow.vala:1443 src/TextMenu.vala:53
 msgid "## Header2"
 msgstr ""
 
-#: src/MainWindow.vala:1443 src/TextMenu.vala:54
+#: src/MainWindow.vala:1444 src/TextMenu.vala:54
 msgid "### Header3"
 msgstr ""
 
-#: src/MainWindow.vala:1444 src/TextMenu.vala:55
+#: src/MainWindow.vala:1445 src/TextMenu.vala:55
 msgid "#### Header4"
 msgstr ""
 
-#: src/MainWindow.vala:1445 src/TextMenu.vala:56
+#: src/MainWindow.vala:1446 src/TextMenu.vala:56
 msgid "##### Header5"
 msgstr ""
 
-#: src/MainWindow.vala:1446 src/TextMenu.vala:57
+#: src/MainWindow.vala:1447 src/TextMenu.vala:57
 msgid "###### Header6"
 msgstr ""
 
-#: src/MainWindow.vala:1447 src/TextMenu.vala:58
+#: src/MainWindow.vala:1448 src/TextMenu.vala:58
 msgid "**Bold**"
 msgstr ""
 
-#: src/MainWindow.vala:1448 src/TextMenu.vala:59
+#: src/MainWindow.vala:1449 src/TextMenu.vala:59
 msgid "__Italicize_"
 msgstr ""
 
-#: src/MainWindow.vala:1449 src/TextMenu.vala:60
+#: src/MainWindow.vala:1450 src/TextMenu.vala:60
 msgid "~~Strikeout~~"
 msgstr ""
 
-#: src/MainWindow.vala:1450 src/TextMenu.vala:61
+#: src/MainWindow.vala:1451 src/TextMenu.vala:61
 msgid "`Code`"
 msgstr ""
 
-#: src/MainWindow.vala:1451 src/TextMenu.vala:62
+#: src/MainWindow.vala:1452 src/TextMenu.vala:62
 #, fuzzy
 msgid "==Highlight=="
 msgstr "Выровнять по правой стороне"
 
-#: src/MainWindow.vala:1452 src/TextMenu.vala:63
+#: src/MainWindow.vala:1453 src/TextMenu.vala:63
 msgid "<sup>Superscript</sup>"
 msgstr ""
 
-#: src/MainWindow.vala:1453 src/TextMenu.vala:64
+#: src/MainWindow.vala:1454 src/TextMenu.vala:64
 msgid "<sub>Subscript</sub>"
 msgstr ""
 
-#: src/MainWindow.vala:1454 src/TextMenu.vala:65
+#: src/MainWindow.vala:1455 src/TextMenu.vala:65
 msgid "[Link text](URL)"
 msgstr ""
 
-#: src/MainWindow.vala:1517 src/MainWindow.vala:2210
+#: src/MainWindow.vala:1518 src/MainWindow.vala:2211
 msgid "Show Property Sidebar"
 msgstr "Показать панель свойств"
 
-#: src/MainWindow.vala:1552 src/MainWindow.vala:1610
+#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
 msgid "Current"
 msgstr "Выбранное"
 
-#: src/MainWindow.vala:1553 src/MainWindow.vala:1611
+#: src/MainWindow.vala:1554 src/MainWindow.vala:1612
 #: src/StyleInspector.vala:362
 msgid "Style"
 msgstr "Стиль"
 
-#: src/MainWindow.vala:1554 src/MainWindow.vala:1612 src/Preferences.vala:68
+#: src/MainWindow.vala:1555 src/MainWindow.vala:1613 src/Preferences.vala:68
 msgid "Tags"
 msgstr "Метки"
 
-#: src/MainWindow.vala:1555 src/MainWindow.vala:1613
+#: src/MainWindow.vala:1556 src/MainWindow.vala:1614
 msgid "Stickers"
 msgstr "Стикеры"
 
-#: src/MainWindow.vala:1556 src/MainWindow.vala:1614
+#: src/MainWindow.vala:1557 src/MainWindow.vala:1615
 msgid "Map"
 msgstr "Макет"
 
-#: src/MainWindow.vala:1704
+#: src/MainWindow.vala:1705
 msgid "Save current unnamed document?"
 msgstr "Сохранить текущий безымянный документ?"
 
-#: src/MainWindow.vala:1705
+#: src/MainWindow.vala:1706
 msgid "Changes will be permanently lost if not saved."
 msgstr "Без сохранения изменения будут утеряны навсегда."
 
-#: src/MainWindow.vala:1710
+#: src/MainWindow.vala:1711
 msgid "Discard Changes"
 msgstr "Отказаться от изменений"
 
-#: src/MainWindow.vala:1716 src/MainWindow.vala:2015 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1717 src/MainWindow.vala:2016 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "Сохранить"
 
-#: src/MainWindow.vala:1748
+#: src/MainWindow.vala:1749
 #, c-format
 msgid "The file %s was modified outside of the application."
 msgstr "Файл %s был изменён другим приложением."
 
-#: src/MainWindow.vala:1749
+#: src/MainWindow.vala:1750
 msgid "What do you want to do?"
 msgstr "Как вы хотите поступить?"
 
-#: src/MainWindow.vala:1754
+#: src/MainWindow.vala:1755
 msgid "Discard Changes and reload"
 msgstr "Отказаться от изменений и перезагрузить"
 
-#: src/MainWindow.vala:1757
+#: src/MainWindow.vala:1758
 msgid "Save local version and overwrite"
 msgstr "Сохранить локальную версию и перезаписать"
 
-#: src/MainWindow.vala:1803
+#: src/MainWindow.vala:1804
 msgid "Open Directory"
 msgstr "Открыть папку"
 
-#: src/MainWindow.vala:1803
+#: src/MainWindow.vala:1804
 msgid "Open"
 msgstr "Открыть"
 
-#: src/MainWindow.vala:2015
+#: src/MainWindow.vala:2016
 msgid "Save File"
 msgstr "Сохранить файл"
 
-#: src/MainWindow.vala:2115
+#: src/MainWindow.vala:2116
 #, fuzzy
 msgid "Keep Property Sidebar Shown"
 msgstr "Скрыть панель свойств"
 
-#: src/MainWindow.vala:2130 src/MainWindow.vala:2139
+#: src/MainWindow.vala:2131 src/MainWindow.vala:2140
 msgid "Hide Property Sidebar"
 msgstr "Скрыть панель свойств"
 
-#: src/MainWindow.vala:2455
+#: src/MainWindow.vala:2456
 msgid "File upgrades needed"
 msgstr "Необходимо обновить файлы"
 
-#: src/MainWindow.vala:2456
+#: src/MainWindow.vala:2457
 msgid ""
 "All previously opened tabs contain Minder files that need to be upgraded to "
 "be edited by this version of Minder.\n"
@@ -1927,16 +1927,16 @@ msgstr ""
 "\n"
 "Выберите способ обновления."
 
-#: src/MainWindow.vala:2461
+#: src/MainWindow.vala:2462
 msgid "Quit Minder"
 msgstr "Выйти из Minder"
 
-#: src/MainWindow.vala:2481
+#: src/MainWindow.vala:2482
 #, fuzzy
 msgid "Detail"
 msgstr "Открепить"
 
-#: src/MainWindow.vala:2489
+#: src/MainWindow.vala:2490
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session.  This action is irreversible as older versions of Minder "
@@ -1946,7 +1946,7 @@ msgstr ""
 "необратимо, более старые версии программы не смогут прочитать обновленные "
 "файлы.</small>"
 
-#: src/MainWindow.vala:2490
+#: src/MainWindow.vala:2491
 msgid ""
 "<small>Upgrades each Minder file which had a tab opened for it in the last "
 "Minder session, but saves a copy of the older, original file in its original "
@@ -1955,7 +1955,7 @@ msgstr ""
 "<small>Обновит каждый открытый в прошлом сеансе файл Minder, но сохранит "
 "копию старого, оригинального файла в то же каталоге.</small>"
 
-#: src/MainWindow.vala:2491
+#: src/MainWindow.vala:2492
 msgid ""
 "<small>Leaves each Minder file in the original format, but opens each tab as "
 "read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
@@ -1967,11 +1967,11 @@ msgstr ""
 "его в новом формате кнопкой «Сохранить как» на панели, чтобы получить "
 "возможность изменять.</small>"
 
-#: src/MainWindow.vala:2498
+#: src/MainWindow.vala:2499
 msgid "Use the selected option when future older Minder files are opened"
 msgstr "Использовать этот выбор при открытии других старых файлов"
 
-#: src/MainWindow.vala:2523
+#: src/MainWindow.vala:2524
 msgid "Upgrades Needed"
 msgstr "Необходимо обновление"
 
@@ -2062,11 +2062,11 @@ msgstr "Развернуть все узлы"
 msgid "Unfold All Nodes"
 msgstr "Развернуть все узлы"
 
-#: src/MindMap.vala:428
+#: src/MindMap.vala:423
 msgid "Main Idea"
 msgstr "Главная идея"
 
-#: src/MindMap.vala:1089
+#: src/MindMap.vala:1084
 msgid "Select a link color"
 msgstr "Выбрать цвет связи"
 
@@ -4860,6 +4860,24 @@ msgstr "Ошибка при разборе регулярного выражен
 msgid "Root"
 msgstr "Корень"
 
+#: src/undo_actions/UndoBraindumpAdd.vala:32
+#, fuzzy
+msgid "braindump add"
+msgstr "добавление форматирующего тега"
+
+#: src/undo_actions/UndoBraindumpClear.vala:31
+msgid "braindump clear"
+msgstr ""
+
+#: src/undo_actions/UndoBraindumpRemove.vala:35
+#, fuzzy
+msgid "braindump deletion"
+msgstr "Создание/Удаление"
+
+#: src/undo_actions/UndoBraindumpRemove.vala:35
+msgid "braindump apply"
+msgstr ""
+
 #: src/undo_actions/UndoCalloutResize.vala:33
 msgid "callout resize"
 msgstr "смена размера выноски"
@@ -5297,9 +5315,6 @@ msgstr "Настоящий размер"
 
 #~ msgid "Quit Application"
 #~ msgstr "Выйти из приложения"
-
-#~ msgid "Creation/Deletion"
-#~ msgstr "Создание/Удаление"
 
 #~ msgid "New Sibling Node"
 #~ msgstr "Создать узел-сиблинг"

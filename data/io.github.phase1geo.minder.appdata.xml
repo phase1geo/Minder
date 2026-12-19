@@ -135,6 +135,12 @@
   <releases>
     <release version="3.1.1" date="2026-12-31">
       <description>
+        <p>New</p>
+        <p xml:lang="pt">Novo</p>
+        <p xml:lang="fr">Nouveau</p>
+        <ul>
+          <li>Added undo/redo support for brainstorm operations (add, remove, move to map, clear all).</li>
+        </ul>
         <p>Changes</p>
         <p xml:lang="ru">Изменения</p>
         <p xml:lang="pt">Alterações</p>
@@ -150,7 +156,7 @@
         <p xml:lang="pt">Correções</p>
         <p xml:lang="fr">Corrections de bugs</p>
         <ul>
-          <li/>
+          <li>Fixed issue with attachment node when dragging a brainstorm idea to a node.</li>
         </ul>
       </description>
     </release>
