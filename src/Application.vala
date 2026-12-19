@@ -27,7 +27,7 @@ using Gee;
 public class Minder : Gtk.Application {
 
   private const string INTERFACE_SCHEMA    = "org.gnome.desktop.interface";
-  public  const string static_version      = "3.1.0";
+  public  const string static_version      = "3.1.1";
   public  const bool   force_startup_notes = false;
 
   private MainWindow    appwin;

@@ -2643,25 +2643,27 @@ public class MainWindow : Gtk.ApplicationWindow {
   private void set_action_for_command( KeyCommand command, bool key_only ) {
 
     // Create action to execute
-    if( !key_only ) {
+    //if( !key_only ) {
       var action = new SimpleAction( command.to_string(), null );
       action.activate.connect((v) => {
         var func = command.get_func();
         func( get_current_map(), false );
       });
       _actions.add_action( action );
-    }
+    //}
 
+    /*
     var action = new SimpleAction( (command.to_string() + "_key"), null );
     action.activate.connect((v) => {
       var func = command.get_func();
       func( get_current_map(), true );
     });
     _actions.add_action( action );
+    */
 
     var shortcut = shortcuts.get_shortcut( command );
     if( shortcut != null ) {
-      application.set_accels_for_action( "win.%s_key".printf( command.to_string() ), { shortcut.get_accelerator() } );
+      application.set_accels_for_action( "win.%s".printf( command.to_string() ), { shortcut.get_accelerator() } );
     }
 
   }
