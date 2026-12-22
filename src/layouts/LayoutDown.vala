@@ -24,7 +24,8 @@ public class LayoutDown : Layout {
   //-------------------------------------------------------------
   // Default constructor
   public LayoutDown() {
-    name        = _( "Downwards" );
+    name        = "down";
+    label       = _( "Downwards" );
     icon        = "minder-layout-down-symbolic";
     balanceable = false;
   }

@@ -24,7 +24,8 @@ public class LayoutUp : Layout {
   //-------------------------------------------------------------
   // Default constructor
   public LayoutUp() {
-    name        = _( "Upwards" );
+    name        = "up";
+    label       = _( "Upwards" );
     icon        = "minder-layout-up-symbolic";
     balanceable = false;
   }

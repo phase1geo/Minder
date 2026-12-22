@@ -61,6 +61,14 @@ public class Layouts : Object {
   }
 
   //-------------------------------------------------------------
+  // Populates the given array with a list of layout labels
+  public void get_labels( ref Array<string> labels ) {
+    for( int i=0; i<_layouts.length; i++ ) {
+      labels.append_val( _layouts.index( i ).label );
+    }
+  }
+
+  //-------------------------------------------------------------
   // Populates the given array with a list of layout icon filenames
   public void get_icons( ref Array<string> icons ) {
     for( int i=0; i<_layouts.length; i++ ) {
@@ -72,7 +80,9 @@ public class Layouts : Object {
   // Display the available layouts
   public Layout get_layout( string name ) {
     for( int i=0; i<_layouts.length; i++ ) {
-      if( name == _layouts.index( i ).name ) {
+      // Since there was a time that the layout label and name were both the same, the given
+      // layout name could be the layout as well, so match on either.
+      if( (name == _layouts.index( i ).name) || (name == _layouts.index( i ).label) ) {
         return( _layouts.index( i ) );
       }
     }

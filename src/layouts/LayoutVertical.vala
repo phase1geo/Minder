@@ -24,7 +24,8 @@ public class LayoutVertical : Layout {
   //-------------------------------------------------------------
   // Default constructor
   public LayoutVertical() {
-    name        = _( "Vertical" );
+    name        = "vertical";
+    label       = _( "Vertical" );
     icon        = "minder-layout-vertical-symbolic";
     balanceable = true;
   }

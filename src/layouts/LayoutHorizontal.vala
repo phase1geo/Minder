@@ -24,7 +24,8 @@ public class LayoutHorizontal : Layout {
   //-------------------------------------------------------------
   // Default constructor
   public LayoutHorizontal() {
-    name        = _( "Horizontal" );
+    name        = "horizontal";
+    label       = _( "Horizontal" );
     icon        = "minder-layout-horizontal-symbolic";
     balanceable = true;
   }

@@ -24,7 +24,8 @@ public class LayoutManual : Layout {
   //-------------------------------------------------------------
   // Default constructor
   public LayoutManual() {
-    name        = _( "Manual" );
+    name        = "manual";
+    label       = _( "Manual" );
     icon        = "minder-layout-manual-symbolic";
     balanceable = false;
   }

@@ -2389,7 +2389,7 @@ public class MapModel {
     if( nodes.length < 2 ) return( false );
     for( int i=0; i<nodes.length; i++ ) {
       var node = nodes.index( i );
-      if( !node.is_root() && (node.layout.name != _( "Manual" )) ) {
+      if( !node.is_root() && !node.layout.is_manual() ) {
         return( false );
       }
     }

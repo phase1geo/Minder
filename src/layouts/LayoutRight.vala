@@ -24,7 +24,8 @@ public class LayoutRight : Layout {
   //-------------------------------------------------------------
   // Default constructor
   public LayoutRight() {
-    name        = _( "To right" );
+    name        = "right";
+    label       = _( "To right" );
     icon        = "minder-layout-right-symbolic";
     balanceable = false;
   }

@@ -218,9 +218,9 @@ public class MapInspector : Box {
 
     var layouts = new Layouts();
     var icons   = new Array<string>();
-    var names   = new Array<string>();
+    var labels  = new Array<string>();
     layouts.get_icons( ref icons );
-    layouts.get_names( ref names );
+    layouts.get_labels( ref labels );
 
     // Create the modebutton to select the current layout
     var lbl = new Label( _( "Node Layouts" ) ) {
@@ -235,8 +235,8 @@ public class MapInspector : Box {
     };
     _layout.changed.connect( set_layout );
     
-    for( int i=0; i<names.length; i++ ) {
-      _layout.add_button( icons.index( i ), null, names.index( i ) );
+    for( int i=0; i<labels.length; i++ ) {
+      _layout.add_button( icons.index( i ), null, labels.index( i ) );
     }
 
     var box = new Box( Orientation.HORIZONTAL, 5 ) {
@@ -262,7 +262,7 @@ public class MapInspector : Box {
       var node   = _map.get_current_node();
       _map.model.set_layout( name, ((node == null) ? null : node.get_root()) );
       _balance.set_sensitive( layout.balanceable );
-      _alignment_revealer.reveal_child = (name == _( "Manual" ));
+      _alignment_revealer.reveal_child = layout.is_manual();
     }
 
   }
@@ -504,11 +504,13 @@ public class MapInspector : Box {
       }
     }
 
+    var layout = _map.layouts.get_layout( name );
+
     // Set the sensitivity of the Balance Nodes button
-    _balance.set_sensitive( _map.layouts.get_layout( name ).balanceable && _map.editable );
+    _balance.set_sensitive( layout.balanceable && _map.editable );
 
     // Make sure that alignment tools are shown when manual layout is selected
-    _alignment_revealer.reveal_child = (name == _( "Manual" ));
+    _alignment_revealer.reveal_child = layout.is_manual();
 
   }
 
