@@ -766,6 +766,7 @@ public class DrawArea : Gtk.DrawingArea {
         if( component == MapItemComponent.DRAG_HANDLE ) {
           _map.model.set_connection_mode( match_conn, ConnMode.ADJUSTING );
         } else {
+          stdout.printf( "Copying last connection\n" );
           _last_connection = new Connection.from_connection( _map, match_conn );
           match_conn.disconnect_from_node( component == MapItemComponent.FROM_HANDLE );
         }
@@ -1756,15 +1757,14 @@ public class DrawArea : Gtk.DrawingArea {
     // If a connection is selected, deal with the possibilities
     if( current_conn != null ) {
 
+      stdout.printf( "current_conn.mode: %s\n", current_conn.mode.to_string() );
+
       // If the connection end is released on an attachable node, attach the connection to the node
       if( _map.model.attach_node != null ) {
         if( current_conn.mode == ConnMode.LINKING ) {
           _map.model.end_link( _map.model.attach_node );
         } else {
           _map.model.end_connection( _map.model.attach_node );
-          if( _last_connection != null ) {
-            _map.add_undo( new UndoConnectionChange( _( "connection endpoint change" ), _last_connection, current_conn ) );
-          }
         }
         _last_connection = null;
 

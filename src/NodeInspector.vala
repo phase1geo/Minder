@@ -215,6 +215,7 @@ public class NodeInspector : Box {
     };
 
     _link_color.notify["rgba"].connect(() => {
+      if( _ignore ) return;
       _map.model.change_current_link_color( _link_color.get_rgba() );
     });
 
@@ -268,6 +269,7 @@ public class NodeInspector : Box {
     };
 
     _root_color.notify["rgba"].connect(() => {
+      if( _ignore ) return;
       _map.model.change_current_link_color( _root_color.get_rgba() );
     });
 

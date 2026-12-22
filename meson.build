@@ -102,6 +102,7 @@ e = executable('io.github.phase1geo.minder',
         join_paths(meson.project_source_root(), 'vapi', 'libwebp.vapi'),
         join_paths(meson.project_source_root(), 'vapi', 'lasem-0.6.vapi'),
     ],
+    export_dynamic: true,
     install : true
 )
 

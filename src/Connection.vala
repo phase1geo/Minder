@@ -1109,4 +1109,21 @@ public class Connection : Object {
 
   }
 
+  public string to_string() {
+
+    var str = "";
+
+    if( _title != null ) {
+      str = _title.text.text + ", ";
+    }
+
+    str += "from: %s, to: %s".printf(
+      ((_from_node == null) ? "null" : _from_node.name.text.text),
+      ((_to_node   == null) ? "null" : _to_node.name.text.text)
+    );
+
+    return( str );
+
+  }
+
 }

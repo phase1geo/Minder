@@ -32,6 +32,7 @@ public class ConnectionInspector : Box {
   private MindMap?          _map        = null;
   private string            _orig_note  = "";
   private Connection?       _connection = null;
+  private bool              _ignore     = false;
 
   public signal void editable_changed();
 
@@ -111,7 +112,9 @@ public class ConnectionInspector : Box {
     };
 
     _color.notify["rgba"].connect(() => {
-      _map.model.change_current_connection_color( _color.get_rgba() );
+      if( !_ignore ) {
+        _map.model.change_current_connection_color( _color.get_rgba() );
+      }
     });
 
     _reset = new Button.from_icon_name( "edit-undo-symbolic" ) {
@@ -274,11 +277,13 @@ public class ConnectionInspector : Box {
 
     if( current != null ) {
       var note = current.note;
+      _ignore           = true;
       _color.rgba       = (current.color != null) ? current.color : _map.get_theme().get_color( "connection_background" );
       _color.sensitive  = _map.editable;
       _note.buffer.text = note;
       _note.sensitive   = _map.editable;
       _reset.set_sensitive( (current.color != null) && _map.editable );
+      _ignore           = false;
     }
 
   }

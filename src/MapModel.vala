@@ -1221,6 +1221,7 @@ public class MapModel {
     var orig_color = conn.color;
     if( orig_color != color ) {
       conn.color = color;
+      Utils.print_stack_trace();
       _map.add_undo( new UndoConnectionColor( conn, orig_color ) );
       queue_draw();
       auto_save();
@@ -2934,12 +2935,15 @@ public class MapModel {
     var current = _map.selected.current_connection();
     if( current == null ) return;
     current.connect_to( n );
-    _connections.add_connection( current );
-    _map.add_undo( new UndoConnectionAdd( current ) );
-    _map.set_current_connection( current );
-    handle_connection_edit_on_creation( current );
-    _map.canvas.last_connection = null;
-    _last_node          = null;
+    if( _connections.add_connection( current ) ) {
+      _map.add_undo( new UndoConnectionAdd( current ) );
+      _map.set_current_connection( current );
+      handle_connection_edit_on_creation( current );
+      _map.canvas.last_connection = null;
+    } else if( _map.canvas.last_connection != null ) {
+      _map.add_undo( new UndoConnectionChange( _( "connection endpoint change" ), _map.canvas.last_connection, current ) );
+    }
+    _last_node = null;
     set_attach_node( null );
     auto_save();
     queue_draw();
