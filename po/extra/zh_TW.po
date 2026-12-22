@@ -1,0 +1,182 @@
+# Traditional Chinese (Taiwan) current launcher and AppStream metadata for Minder.
+# This file is distributed under the same license as the Minder package.
+# OpenAI-assisted draft; human review pending.
+# Scope: current description and screenshots; historical release notes excluded.
+msgid ""
+msgstr ""
+"Project-Id-Version: extra\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 00:47-0600\n"
+"PO-Revision-Date: 2026-12-22 01:55+0800\n"
+"Last-Translator: OpenAI-assisted draft; human review pending\n"
+"Language-Team: Traditional Chinese (Taiwan)\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Human-review draft with OpenAI assistance\n"
+
+#: data/io.github.phase1geo.minder.desktop.in:3
+#: data/io.github.phase1geo.minder.appdata.xml.in:7
+msgid "Minder"
+msgstr "Minder"
+
+#: data/io.github.phase1geo.minder.desktop.in:4
+msgid "Mind-mapper"
+msgstr "心智圖工具"
+
+#: data/io.github.phase1geo.minder.desktop.in:5
+#: data/io.github.phase1geo.minder.appdata.xml.in:8
+msgid "Create, develop and visualize your ideas"
+msgstr "建立、發展想法，讓創意具體呈現"
+
+#: data/io.github.phase1geo.minder.desktop.in:14
+msgid "Mind;Mapping;"
+msgstr "心智圖;心智;繪圖;Mind;Mapping;"
+
+#: data/io.github.phase1geo.minder.desktop.in:18
+msgid "New Document"
+msgstr "新增文件"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:10
+msgid ""
+"Use the power of mind-mapping to make your ideas come to life. Minder "
+"provides a mindmap creation and exploration environment that focuses on a "
+"clean interface with smooth animations and rich, expressive elements to help "
+"capture and organize your ideas quickly and stay in the your flow."
+msgstr ""
+"運用心智圖的力量，讓想法成形。Minder "
+"提供建立及探索心智圖的環境，結合簡潔的介面、流暢的動畫與豐富而有表現力的元素，協助您快速記錄、整理想法，讓思緒不受打斷。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:16
+msgid ""
+"Quickly create visual mind-maps using the keyboard and automatic layout."
+msgstr "使用鍵盤與自動配置，快速建立視覺化心智圖。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:17
+msgid "Choose from many tree layout choices."
+msgstr "提供多種樹狀配置供您選擇。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:18
+msgid "Support for Markdown formatting."
+msgstr "支援 Markdown 格式。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:19
+msgid "Support for insertion of Unicode characters."
+msgstr "支援插入 Unicode 字元。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:20
+msgid "Add notes, tasks, images, formulas and tables to your nodes."
+msgstr "在節點內加入備註、工作、圖片、公式和表格。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:21
+msgid "Add node-to-node connections with optional text and notes."
+msgstr "在節點之間新增連接線，並可加上文字及備註。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:22
+msgid ""
+"Stylize nodes, callouts, links and connections to add more meaning and "
+"improve readability."
+msgstr "設定節點、註解框、分支線與連接線的樣式，豐富表達內容，讓心智圖更容易閱讀。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:23
+msgid "Save and reuse style settings within and across open mindmaps."
+msgstr "儲存樣式設定，並在同一張或其他開啟的心智圖中重複使用。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:24
+msgid ""
+"Add stickers, tags, callouts and node groups to call out and visibly "
+"organize information."
+msgstr "新增貼圖、標籤、註解框與節點群組，標示重點，清楚整理資訊。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:25
+msgid ""
+"Quick search of node and connection titles and notes, including filtering "
+"options."
+msgstr "快速搜尋節點與連接線的標題及備註，並提供篩選選項。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:26
+msgid ""
+"Zoom in or enable focus mode to focus on certain ideas or zoom out to see "
+"the bigger picture."
+msgstr "放大或啟用專注模式，聚焦特定想法；也可縮小以掌握全貌。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:27
+msgid "Enter focus mode to better view and understand portions of the map."
+msgstr "進入專注模式，更清楚地檢視及理解心智圖的局部內容。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:28
+msgid ""
+"Quickly brainstorm ideas with the brainstorming interface and worry about "
+"where those ideas belong in the mindmap later."
+msgstr "使用腦力激盪介面快速記錄想法，稍後再決定如何放入心智圖。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:30
+msgid "Unlimited undo/redo of any change."
+msgstr "所有變更均可不限次數復原或重做。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:31
+msgid "Automatically and manual saving supported."
+msgstr "支援自動及手動儲存。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:32
+msgid "Colorized node branches."
+msgstr "以不同顏色呈現節點分支。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:33
+msgid "Open multiple mindmaps with the use of tabs."
+msgstr "使用分頁開啟多張心智圖。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:34
+msgid "Built-in and customizable theming."
+msgstr "提供內建佈景主題，也可自行調整。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:35
+msgid "Gorgeous animations."
+msgstr "精美的動畫效果。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:36
+msgid ""
+"Import from OPML, FreeMind, Freeplane, PlainText/Markdown (formatted), "
+"Outliner, Portable Minder, filesystem and XMind formats."
+msgstr ""
+"可匯入 OPML、FreeMind、Freeplane、純文字／Markdown（已格式化）、Outliner、可攜式 Minder、檔案系統及 "
+"XMind 格式。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:38
+msgid ""
+"Export to CSV, FreeMind, Freeplane, JPEG, BMP, SVG, WebP, Markdown, Mermaid, "
+"Mermaid Mindmap, OPML, Org-Mode, Outliner, PDF, PNG, PlainText, filesystem, "
+"XMind and yEd formats."
+msgstr ""
+"可匯出為 CSV、FreeMind、Freeplane、JPEG、BMP、SVG、WebP、Markdown、Mermaid、Mermaid "
+"心智圖、OPML、Org-Mode、Outliner、PDF、PNG、純文字、檔案系統、XMind 及 yEd 格式。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:40
+msgid "Printer support."
+msgstr "支援列印。"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:49
+msgid "Node/Connection/Group Property Sidebar"
+msgstr "節點／連接線／群組屬性側邊欄"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:53
+msgid "Style Property Sidebar"
+msgstr "樣式屬性側邊欄"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:57
+msgid "Tags Property Sidebar"
+msgstr "標籤屬性側邊欄"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:61
+msgid "Sticker Property Sidebar"
+msgstr "貼圖屬性側邊欄"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:65
+msgid "Map Property Sidebar"
+msgstr "心智圖屬性側邊欄"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:70
+msgid "Trevor Williams"
+msgstr "Trevor Williams"
