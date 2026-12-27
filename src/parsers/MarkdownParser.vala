@@ -30,6 +30,11 @@ public class MarkdownParser : TextParser {
 
     _map = map;
 
+    // Links
+    add_regex( "(\\[)(.+?)(\\]\\s*\\((\\S+?)\\))", highlight_url1 );
+    add_regex( "(<)((mailto:)?[a-z0-9.-]+@[-a-z0-9]+(\\.[-a-z0-9]+)*\\.[a-z]+)(>)", highlight_url2 );
+    add_regex( "(<)((https?|ftp):[^'\">\\s]+)(>)", highlight_url3 );
+
     // Header
     add_regex( "^(#{1,6})[^#].*$", highlight_header );
 
@@ -70,11 +75,6 @@ public class MarkdownParser : TextParser {
     // Highlight
     add_regex( "(==)([^= \t].*?(?<!\\\\|=| |\\t))(==)", highlight_highlight );
 
-    // Links
-    add_regex( "(\\[)(.+?)(\\]\\s*\\((\\S+?)\\))", highlight_url1 );
-    add_regex( "(<)((mailto:)?[a-z0-9.-]+@[-a-z0-9]+(\\.[-a-z0-9]+)*\\.[a-z]+)(>)", highlight_url2 );
-    add_regex( "(<)((https?|ftp):[^'\">\\s]+)(>)", highlight_url3 );
-
     // Subscript/Superscript
     add_regex( "(<sub>)(.*?)(</sub>)", highlight_subscript );
     add_regex( "(<sup>)(.*?)(</sup>)", highlight_superscript );
@@ -91,45 +91,66 @@ public class MarkdownParser : TextParser {
     return( LatexSpanParser.is_latex_at( text.text, start ) );
   }
 
+  private bool allow_match( FormattedText text, MatchInfo match ) {
+    return(
+      !within_latex( text, match, 1 ) &&
+      !within_tag( text, match, 1, FormatTag.SYNTAX ) &&
+      !within_tag( text, match, 1, FormatTag.URL ) &&
+      !within_tag( text, match, 1, FormatTag.CODE )
+    ); 
+  }
+
   private void highlight_header( FormattedText text, MatchInfo match ) {
     make_grey( text, match, 1 );
     add_tag( "header", text, match, 0, FormatTag.HEADER, get_text( match, 1 ).length.to_string() );
   }
 
   private void highlight_bold( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
-      make_grey( text, match, 1 );
-      add_tag( "bold", text, match, 2, FormatTag.BOLD );
-      make_grey( text, match, 3 );
-    }
+    Idle.add(() => {
+      if( allow_match( text, match ) ) {
+        make_grey( text, match, 1 );
+        add_tag( "bold", text, match, 2, FormatTag.BOLD );
+        make_grey( text, match, 3 );
+      }
+      return( false );
+    });
   }
 
   private void highlight_italics( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
-      make_grey( text, match, 1 );
-      add_tag( "italic", text, match, 2, FormatTag.ITALICS );
-      make_grey( text, match, 3 );
-    }
+    Idle.add(() => {
+      if( allow_match( text, match ) ) {
+        make_grey( text, match, 1 );
+        add_tag( "italic", text, match, 2, FormatTag.ITALICS );
+        make_grey( text, match, 3 );
+      }
+      return( false );
+    });
   }
 
   private void highlight_strikethrough( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
-      make_grey( text, match, 1 );
-      add_tag( "strike", text, match, 2, FormatTag.STRIKETHRU );
-      make_grey( text, match, 3 );
-    }
+    Idle.add(() => {
+      if( allow_match( text, match ) ) {
+        make_grey( text, match, 1 );
+        add_tag( "strike", text, match, 2, FormatTag.STRIKETHRU );
+        make_grey( text, match, 3 );
+      }
+      return( false );
+    });
   }
 
   private void highlight_highlight( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
-      make_grey( text, match, 1 );
-      add_tag( "hilite", text, match, 2, FormatTag.HILITE, "#A98400" );
-      make_grey( text, match, 3 );
-    }
+    Idle.add(() => {
+      if( allow_match( text, match ) ) {
+        make_grey( text, match, 1 );
+        add_tag( "hilite", text, match, 2, FormatTag.HILITE, "#A98400" );
+        make_grey( text, match, 3 );
+      }
+      return( false );
+    });
   }
 
   private void highlight_url1( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
+    if( allow_match( text, match ) ) {
       make_grey( text, match, 1 );
       add_tag( "url1", text, match, 2, FormatTag.URL, get_text( match, 4 ) );
       make_grey( text, match, 3 );
@@ -137,7 +158,7 @@ public class MarkdownParser : TextParser {
   }
 
   private void highlight_url2( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
+    if( allow_match( text, match ) ) {
       make_grey( text, match, 1 );
       add_tag( "url2", text, match, 2, FormatTag.URL, get_text( match, 2 ) );
       make_grey( text, match, 5 );
@@ -145,7 +166,7 @@ public class MarkdownParser : TextParser {
   }
 
   private void highlight_url3( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
+    if( allow_match( text, match ) ) {
       make_grey( text, match, 1 );
       add_tag( "url3", text, match, 2, FormatTag.URL, get_text( match, 2 ) );
       make_grey( text, match, 4 );
@@ -153,19 +174,25 @@ public class MarkdownParser : TextParser {
   }
 
   private void highlight_subscript( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
-      make_grey( text, match, 1 );
-      add_tag( "sub", text, match, 2, FormatTag.SUB, get_text( match, 2 ) );
-      make_grey( text, match, 3 );
-    }
+    Idle.add(() => {
+      if( allow_match( text, match ) ) {
+        make_grey( text, match, 1 );
+        add_tag( "sub", text, match, 2, FormatTag.SUB, get_text( match, 2 ) );
+        make_grey( text, match, 3 );
+      }
+      return( false );
+    });
   }
 
   private void highlight_superscript( FormattedText text, MatchInfo match ) {
-    if( !within_latex( text, match, 1 ) && !within_tag( text, match, 1, FormatTag.CODE ) ) {
-      make_grey( text, match, 1 );
-      add_tag( "sup", text, match, 2, FormatTag.SUPER, get_text( match, 2 ) );
-      make_grey( text, match, 3 );
-    }
+    Idle.add(() => {
+      if( allow_match( text, match ) ) {
+        make_grey( text, match, 1 );
+        add_tag( "sup", text, match, 2, FormatTag.SUPER, get_text( match, 2 ) );
+        make_grey( text, match, 3 );
+      }
+      return( false );
+    });
   }
 
   //-------------------------------------------------------------
