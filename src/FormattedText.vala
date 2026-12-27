@@ -829,10 +829,19 @@ public class FormattedText {
     for( int i=0; i<FormatTag.LENGTH-3; i++ ) {
       _formats[i].copy( other._formats[i] );
     }
-    var ranges = other._formats[FormatTag.SYNTAX].info;
-    for( int i=(int)(ranges.length - 1); i>=0; i-- ) {
+    // The ranges are sorted but can overlap (the underscores in the address of a
+    // link are within the hidden address), so remove each character only once.
+    var ranges  = other._formats[FormatTag.SYNTAX].info;
+    var last    = 0;
+    var removed = 0;
+    for( int i=0; i<ranges.length; i++ ) {
       var range = ranges.index( i );
-      remove_text( range.start, (range.end - range.start) );
+      var start = int.max( range.start, last );
+      if( start < range.end ) {
+        remove_text( (start - removed), (range.end - start) );
+        removed += (range.end - start);
+        last     = range.end;
+      }
     }
   }
 
