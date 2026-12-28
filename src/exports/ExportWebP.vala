@@ -26,12 +26,12 @@ using Gtk;
 public class ExportWebP : Export {
 
   public ExportWebP() {
-    base( "webp", _( "WebP" ), { ".webp" }, true, true, false, false );
+    base( "webp", _( "WebP" ), { ".webp" }, true, false, false, false );
   }
 
   //-------------------------------------------------------------
   // Default constructor
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
 
     // Get the rectangle holding the entire document
     double x, y, w, h;
@@ -54,9 +54,10 @@ public class ExportWebP : Export {
     size_t buffer_size   = 0;
 
     buffer_size = WebPEncodeLosslessRGBA( pixbuf.get_pixels(), pixbuf.get_width(), pixbuf.get_height(), pixbuf.get_rowstride(), out output_buffer );
+    error_msg   = "";
 
     if( buffer_size == 0 ) {
-      stdout.printf( "Failed to encode WebP image.\n" );
+      error_msg = _( "Failed to encode WebP image" );
       return( false );
     }
 
@@ -70,9 +71,8 @@ public class ExportWebP : Export {
       var output_stream = file.replace( null, false, FileCreateFlags.NONE, null );
       output_stream.write( obuf );
       output_stream.close();
-      stdout.printf( "Successfully exported %s\n", fname );
     } catch( Error e ) {
-      stdout.printf( "Error saving WebP file: %s", e.message );
+      error_msg = e.message;
       return( false );
     }
 

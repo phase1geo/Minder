@@ -229,7 +229,7 @@ public class Minder : Gtk.Application {
           retval = 1;
         }
         if( cl_import != null ) {
-          appwin.close_current_tab();
+          appwin.close_current_tab( true );
           FileUtils.unlink( open_file );  // Delete the file if we were just doing a conversion
         }
       } else {
@@ -277,7 +277,8 @@ public class Minder : Gtk.Application {
         map.doc.load_filename( infile, false );
         map.doc.load( UpgradeAction.READ_ONLY, (loaded) => {
           if( loaded ) {
-            export.export( outfile, map );
+            var error_msg = "";
+            export.export( outfile, map, out error_msg );
           } else {
             stderr.printf( _( "ERROR:  Unable to load Minder input file %s" ).printf( infile ) + "\n" );
           }

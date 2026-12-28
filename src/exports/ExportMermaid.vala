@@ -44,9 +44,10 @@ public class ExportMermaid : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
     var retval = true;
     var text   = "";
+    error_msg = "";
     if( get_bool( "mindmap" ) ) {
       text = export_top_nodes_mindmap( map );
     } else {
@@ -60,6 +61,7 @@ public class ExportMermaid : Export {
         var os = file.replace( null, false, FileCreateFlags.NONE );
         os.write( text.data );
       } catch( Error e ) {
+        error_msg = e.message;
         retval = false;
       }
     }
@@ -286,7 +288,7 @@ public class ExportMermaid : Export {
   //-------------------------------------------------------------
   // Main import method.  Takes the name of a Mermaid file, parses
   // it, and populates the given mindmap.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
 
     try {
 
@@ -298,7 +300,7 @@ public class ExportMermaid : Export {
       var str = dis.read_upto( "\0", 1, out len ) + "\0";
 
       // Import the text
-      if( import_text( str, map ) ) {
+      if( import_text( str, map, out error_msg ) ) {
         map.queue_draw();
         map.auto_save();
       } else {
@@ -306,8 +308,10 @@ public class ExportMermaid : Export {
       }
 
     } catch( IOError err ) {
+      error_msg = err.message;
       return( false );
     } catch( Error err ) {
+      error_msg = err.message;
       return( false );
     }
 
@@ -318,9 +322,10 @@ public class ExportMermaid : Export {
   //-------------------------------------------------------------
   // Imports the contents of the Mermaid file and populates the
   // given mindmap.  We only parse Mermaid mindmap data.
-  private bool import_text( string txt, MindMap map ) {
+  private bool import_text( string txt, MindMap map, out string error_msg ) {
 
     var stack = new Array<NodeHier>();
+    error_msg = "";
 
     try {
 
@@ -346,6 +351,7 @@ public class ExportMermaid : Export {
             if( stripped == "---" ) {
               in_header = true;
             } else if( stripped != "mindmap" ) {
+              error_msg = _( "Mermaid file must be a mindmap type" );
               return( false );
             }
             first = false;
@@ -428,6 +434,7 @@ public class ExportMermaid : Export {
       }
 
     } catch( GLib.RegexError e ) {
+      error_msg = e.message;
       return( false );
     } 
 

@@ -54,8 +54,9 @@ public class ExportOrgMode : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name.
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
     bool retval = true;
+    error_msg = "";
     if( send_to_clipboard() ) {
       MinderClipboard.copy_text( export_top_nodes( map ) );
     } else {
@@ -64,6 +65,7 @@ public class ExportOrgMode : Export {
         var os = file.replace( null, false, FileCreateFlags.NONE );
         os.write( export_top_nodes( map ).data );
       } catch( Error e ) {
+        error_msg = e.message;
         retval = false;
       }
     }

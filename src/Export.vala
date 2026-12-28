@@ -51,13 +51,15 @@ public class Export {
 
   //-------------------------------------------------------------
   // Performs export to the given filename.  If the filename
-  public virtual bool export( string fname, MindMap map ) {
+  public virtual bool export( string fname, MindMap map, out string error_msg ) {
+    error_msg = "";
     return( false );
   }
 
   //-------------------------------------------------------------
   // Imports given filename into drawing area
-  public virtual bool import( string fname, MindMap map ) {
+  public virtual bool import( string fname, MindMap map, out string error_msg ) {
+    error_msg = "";
     return( false );
   }
 

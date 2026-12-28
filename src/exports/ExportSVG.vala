@@ -31,7 +31,7 @@ public class ExportSVG : Export {
 
   //-------------------------------------------------------------
   // Exports the given mindmap in SVG format. 
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
 
     // Get the rectangle holding the entire document
     double x, y, w, h;
@@ -51,6 +51,8 @@ public class ExportSVG : Export {
 
     // Draw the page to the PDF file
     context.show_page();
+
+    error_msg = "";
 
     return( true );
 

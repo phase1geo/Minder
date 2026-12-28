@@ -33,7 +33,7 @@ public class ExportImage : Export {
 
   //-------------------------------------------------------------
   // Exports the mindmap as an export. 
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
 
     var scale = get_zoom( "zoom" ) / 100.0;
 
@@ -67,6 +67,8 @@ public class ExportImage : Export {
         break;
     }
 
+    error_msg = "";
+
     try {
       if( get_bool( "clipboard" ) ) {
         uint8[] img_data;
@@ -76,7 +78,7 @@ public class ExportImage : Export {
         pixbuf.savev( fname, name, option_keys, option_values );
       }
     } catch( Error e ) {
-      stdout.printf( "Error writing %s: %s\n", name, e.message );
+      error_msg = e.message;
       return( false );
     }
 

@@ -1488,7 +1488,7 @@ public enum KeyCommand {
   }
 
   public static void tab_close_current( MindMap map ) {
-    map.win.close_current_tab();
+    map.win.close_current_tab( false );
   }
 
   public static void undo_action( MindMap map ) {

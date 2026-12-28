@@ -29,12 +29,13 @@ public class ExportCSV : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
     var retval = true;
     var text   = "";
     var levels = levels( map );
     text += export_levels( levels );
     text += export_top_nodes( map, levels );
+    error_msg = "";
     if( send_to_clipboard() ) {
       MinderClipboard.copy_text( text );
     } else {
@@ -43,6 +44,7 @@ public class ExportCSV : Export {
         var os = file.replace( null, false, FileCreateFlags.NONE );
         os.write( text.data );
       } catch( Error e ) {
+        error_msg = e.message;
         retval = false;
       }
     }

@@ -33,7 +33,7 @@ public class ExportPNG : Export {
 
   //-------------------------------------------------------------
   // Exports the given mindmap in PNG format.
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
 
     var transparent = get_bool( "transparent" );
     var scale       = get_zoom( "zoom" ) / 100.0;
@@ -72,6 +72,8 @@ public class ExportPNG : Export {
     var value = get_scale( "compression" );
     option_keys += "compression";  option_values += value.to_string();
 
+    error_msg = "";
+
     try {
       if( send_to_clipboard() ) {
         uint8[] img_data;
@@ -81,7 +83,7 @@ public class ExportPNG : Export {
         pixbuf.savev( fname, "png", option_keys, option_values );
       }
     } catch( Error e ) {
-      stdout.printf( "Error writing %s: %s\n", name, e.message );
+      error_msg = e.message;
       return( false );
     }
 

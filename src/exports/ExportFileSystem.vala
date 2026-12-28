@@ -32,12 +32,14 @@ public class ExportFileSystem : Export {
 
   //-------------------------------------------------------------
   // Performs export to the given filename
-  public override bool export( string dname, MindMap map ) {
+  public override bool export( string dname, MindMap map, out string error_msg ) {
+    error_msg = "";
     if( DirUtils.create( dname, 0775 ) == -1 ) {
+      error_msg = _( "There was an issue creating directory %s" ).printf( dname );
       return( false );
     }
     for( int i=0; i<map.get_nodes().length; i++ ) {
-      if( !export_node( dname, map.get_nodes().index( i ) ) ) {
+      if( !export_node( dname, map.get_nodes().index( i ), out error_msg ) ) {
         return( false );
       }
     }
@@ -46,20 +48,23 @@ public class ExportFileSystem : Export {
 
   //-------------------------------------------------------------
   // Exports the given node contents to the given directory path
-  private bool export_node( string dname, Node node ) {
+  private bool export_node( string dname, Node node, out string error_msg ) {
     var path = Path.build_filename( dname, node.name.text.text );
+    error_msg = "";
     if( node.is_leaf() ) {
       try {
         FileUtils.set_contents( path, node.note );
       } catch( FileError e ) {
+        error_msg = e.message;
         return( false );
       }
     } else {
       if( DirUtils.create( path, 0775 ) == -1 ) {
+        error_msg = _( "There was an issue creating directory %s" ).printf( path );
         return( false );
       }
       for( int i=0; i<node.children().length; i++ ) {
-        if( !export_node( path, node.children().index( i ) ) ) {
+        if( !export_node( path, node.children().index( i ), out error_msg ) ) {
           return( false );
         }
       }
@@ -69,14 +74,15 @@ public class ExportFileSystem : Export {
 
   //-------------------------------------------------------------
   // Imports given filename into drawing area
-  public override bool import( string dname, MindMap map ) {
+  public override bool import( string dname, MindMap map, out string error_msg ) {
     var node = map.model.create_root_node( Path.get_basename( dname ) );
-    return( import_node( dname, node, map ) );
+    return( import_node( dname, node, map, out error_msg ) );
   }
 
   //-------------------------------------------------------------
   // Imports the given directory as a node tree of the given parent
-  private bool import_node( string dname, Node parent, MindMap map ) {
+  private bool import_node( string dname, Node parent, MindMap map, out string error_msg ) {
+    error_msg = "";
     if( FileUtils.test( dname, FileTest.IS_DIR ) ) {
       try {
         var dir = Dir.open( dname, 0 );
@@ -84,11 +90,12 @@ public class ExportFileSystem : Export {
         while( (name = dir.read_name()) != null ) {
           var node = map.model.create_child_node( parent, name );
           var path = Path.build_filename( dname, name );
-          if( !import_node( path, node, map ) ) {
+          if( !import_node( path, node, map, out error_msg ) ) {
             return( false );
           }
         }
       } catch( FileError e ) {
+        error_msg = e.message;
         return( false );
       }
     }

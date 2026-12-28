@@ -29,7 +29,7 @@ public class ExportYed : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
     Xml.Doc*  doc  = new Xml.Doc( "1.0" );
     Xml.Node* root = new Xml.Node( null, "graphml" );
     root->new_prop( "xmlns", "http://graphml.graphdrawing.org/xmlns" );
@@ -53,6 +53,7 @@ public class ExportYed : Export {
       doc->save_format_file( fname, 1 );
     }
     delete doc;
+    error_msg = "";
     return( true );
   }
 

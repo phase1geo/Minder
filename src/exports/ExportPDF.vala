@@ -31,7 +31,7 @@ public class ExportPDF : Export {
 
   //-------------------------------------------------------------
   // Exports the given mindmap in PDF format.
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
 
     // Get the width and height of the page
     double page_width  = 8.5 * 72;
@@ -63,6 +63,8 @@ public class ExportPDF : Export {
 
     // Draw the page to the PDF file
     context.show_page();
+
+    error_msg = "";
 
     return( true );
 

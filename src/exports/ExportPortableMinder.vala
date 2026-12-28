@@ -32,7 +32,9 @@ public class ExportPortableMinder : Export {
   //-------------------------------------------------------------
   // Exports the current mindmap along with all images to a single
   // file that can be imported in a different computer/location.
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
+
+    var retval = true;
 
     // Create the tar.gz archive named according the the first argument
     Archive.Write archive = new Archive.Write ();
@@ -41,27 +43,35 @@ public class ExportPortableMinder : Export {
     archive.open_filename( fname );
 
     // Add the Minder file to the archive
-    archive_file( archive, map.doc.filename );
+    if( !archive_file( archive, map.doc.filename, null, out error_msg ) ) {
+      retval = false;
+    }
 
     // Add the images
     var image_ids = map.image_manager.get_ids();
     for( int i=0; i<image_ids.length; i++ ) {
       var id = image_ids.index( i );
-      archive_file( archive, map.image_manager.get_file( id ), id );
+      if( !archive_file( archive, map.image_manager.get_file( id ), id, out error_msg ) ) {
+        retval = false;
+        break;
+      }
     }
 
     // Close the archive
     if( archive.close() != Archive.Result.OK ) {
-      error( "Error : %s (%d)", archive.error_string(), archive.errno() );
+      error_msg = _( "%s (%d)" ).printf( archive.error_string(), archive.errno() );
+      return( false );
     }
 
-    return( true );
+    return( retval );
 
   }
 
   //-------------------------------------------------------------
   // Adds the given file to the archive
-  public bool archive_file( Archive.Write archive, string fname, int? image_id = null ) {
+  public bool archive_file( Archive.Write archive, string fname, int? image_id, out string error_msg ) {
+
+    error_msg = "";
 
     try {
 
@@ -97,7 +107,7 @@ public class ExportPortableMinder : Export {
       }
 
     } catch( Error e ) {
-      critical( e.message );
+      error_msg = e.message;
       return( false );
     }
 
@@ -111,7 +121,9 @@ public class ExportPortableMinder : Export {
   // Converts the portable Minder file into the Minder document
   // and moves all stored images to the ImageManager on the local
   // computer.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
+
+    error_msg = "";
 
     Archive.Read archive = new Archive.Read();
     archive.support_filter_gzip();
@@ -132,12 +144,14 @@ public class ExportPortableMinder : Export {
     try {
       img_dir = DirUtils.make_tmp( "minder-images-XXXXXX" );
     } catch( Error e ) {
-      critical( e.message );
+      error_msg = e.message;
+      return( false );
     }
 
     // Open the portable Minder file for reading
     if( archive.open_filename( fname, 16384 ) != Archive.Result.OK ) {
-      error( "Error: %s (%d)", archive.error_string(), archive.errno() );
+      error_msg = _( "%s (%d)" ).printf( archive.error_string(), archive.errno() );
+      return( false );
     }
 
     unowned Archive.Entry entry;
@@ -182,7 +196,8 @@ public class ExportPortableMinder : Export {
 
     // Close the archive
     if( archive.close () != Archive.Result.OK) {
-      error( "Error: %s (%d)", archive.error_string(), archive.errno() );
+      error_msg = _( "%s (%d)" ).printf( archive.error_string(), archive.errno() );
+      return( false );
     }
 
     // Delete the image directory

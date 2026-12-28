@@ -34,12 +34,13 @@ public class ExportFreeplane : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name
-  public override bool export( string fname, MindMap map ) {
-    Xml.Doc*  doc  = new Xml.Doc( "1.0" );
+  public override bool export( string fname, MindMap map, out string error_msg ) {
+    error_msg = "";
+    Xml.Doc* doc = new Xml.Doc( "1.0" );
     doc->set_root_element( export_map( map ) );
     doc->save_format_file( fname, 1 );
     delete doc;
-    return( false );
+    return( true );
   }
 
   //-------------------------------------------------------------
@@ -255,13 +256,14 @@ public class ExportFreeplane : Export {
   //-------------------------------------------------------------
   // Reads the contents of an OPML file and creates a new document
   // based on the stored information.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
 
     var ifile = File.new_for_path( Path.get_dirname( fname ) );
 
     // Read in the contents of the Freemind file
     var doc = Xml.Parser.read_file( fname, null, (Xml.ParserOption.HUGE | Xml.ParserOption.RECOVER) );
     if( doc == null ) {
+      error_msg = _( "There was an issue reading the file" );
       return( false );
     }
 
@@ -273,6 +275,8 @@ public class ExportFreeplane : Export {
 
     // Delete the OPML document
     delete doc;
+
+    error_msg = "";
 
     return( true );
 

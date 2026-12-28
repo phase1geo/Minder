@@ -150,10 +150,16 @@ public class Exporter : Box {
         var file = dialog.save.end( res );
         if( file != null ) {
           var fname = file.get_path();
-          export.export( fname = win.repair_filename( fname, export.extensions ), win.get_current_map() );
-          win.notification( _( "Minder Export Completed" ), fname );
+          var error_msg = "";
+          if( export.export( fname = win.repair_filename( fname, export.extensions ), win.get_current_map(), out error_msg ) ) {
+            win.notification( _( "Minder Export Completed" ), fname );
+          } else {
+            Utils.create_error_dialog( win, _( "Export failed" ), error_msg );
+          }
         }
-      } catch( Error e ) {}
+      } catch( Error e ) {
+        Utils.create_error_dialog( win, _( "Export failed" ), e.message );
+      }
     });
 
   }
@@ -162,8 +168,13 @@ public class Exporter : Box {
   // Perform the export to the clipboard.
   public void do_export_to_clipboard( MainWindow win, Export export ) {
 
-    export.export( Utils.rootname( win.get_current_map().doc.filename ), win.get_current_map() );
-    win.notification( _( "Minder Export Completed" ), _( "Copied to clipboard" ) );
+    var error_msg = "";
+
+    if( export.export( Utils.rootname( win.get_current_map().doc.filename ), win.get_current_map(), out error_msg ) ) {
+      win.notification( _( "Minder Export Completed" ), _( "Copied to clipboard" ) );
+    } else {
+      Utils.create_error_dialog( win, _( "Export failed" ), error_msg );
+    }
 
   }
 

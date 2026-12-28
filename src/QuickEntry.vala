@@ -246,7 +246,8 @@ public class QuickEntry : Gtk.Window {
 
     if( _node_stack == null ) {
       _node_stack = new Array<NodeHier>();
-      if( !_export.parse_text( _map, _entry.buffer.text, _map.settings.get_int( "quick-entry-spaces-per-tab" ), _node_stack ) ) {
+      var error_msg = "";
+      if( !_export.parse_text( _map, _entry.buffer.text, _map.settings.get_int( "quick-entry-spaces-per-tab" ), _node_stack, out error_msg ) ) {
         _node_stack = null;
       }
     }

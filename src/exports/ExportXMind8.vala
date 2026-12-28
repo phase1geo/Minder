@@ -83,7 +83,7 @@ public class ExportXMind8 : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name.
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
 
     // Create temporary directory to place contents in
     var dir = DirUtils.mkdtemp( "minderXXXXXX" );
@@ -106,6 +106,8 @@ public class ExportXMind8 : Export {
 
     // Archive the contents
     archive_contents( dir, fname, file_list );
+
+    error_msg = "";
 
     return( true );
 
@@ -613,7 +615,7 @@ public class ExportXMind8 : Export {
 
   //-------------------------------------------------------------
   // Main method used to import an XMind mind-map into Minder.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
 
     // Create temporary directory to place contents in
     var dir = DirUtils.mkdtemp( "minderXXXXXX" );
@@ -623,8 +625,11 @@ public class ExportXMind8 : Export {
 
     var id_map = new HashMap<string,IdObject>();
 
+    error_msg = "";
+
     // If this .xmind file should be handled by XMind 2021, return false
     if( FileUtils.test( Path.build_filename( dir, "content.json" ), FileTest.EXISTS ) ) {
+      error_msg = _( "Attempted to import XMind 2021 file with XMind 8" );
       return( false );
     }
 

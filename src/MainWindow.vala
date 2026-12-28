@@ -566,15 +566,15 @@ public class MainWindow : Gtk.ApplicationWindow {
 
   //-------------------------------------------------------------
   // Closes the current tab
-  public void close_current_tab() {
-    close_tab( _nb.page );
+  public void close_current_tab( bool force ) {
+    close_tab( _nb.page, force );
   }
 
   //-------------------------------------------------------------
   // Closes the tab associated with the given drawing area
-  private void close_tab( int page_num ) {
+  private void close_tab( int page_num, bool force ) {
     var map = get_map( page_num );
-    if( map.doc.is_saved() ) {
+    if( map.doc.is_saved() || force ) {
       map.close();
       remove_tab( page_num );
     } else {
@@ -699,7 +699,7 @@ public class MainWindow : Gtk.ApplicationWindow {
     });
 
     tab_close.clicked.connect(() => {
-      close_tab( _nb.page_num( overlay ) );
+      close_tab( _nb.page_num( overlay ), false );
     });
 
     // Update the titlebar
@@ -1867,7 +1867,8 @@ public class MainWindow : Gtk.ApplicationWindow {
         if( valid ) {
           save_tab_state( _nb.page );
         } else {
-          close_current_tab();
+          close_current_tab( true );
+          Utils.create_error_dialog( this, _( "Unable to open file" ), msg );
         }
       });
       return( true );
@@ -1878,13 +1879,15 @@ public class MainWindow : Gtk.ApplicationWindow {
           if( exports.index( i ).filename_matches( fname, out new_fname ) ) {
             var map = add_tab_conditionally( null, TabAddReason.IMPORT );
             update_title( map );
-            if( exports.index( i ).import( fname, map ) ) {
+            var error_detail = "";
+            if( exports.index( i ).import( fname, map, out error_detail ) ) {
               map.doc.save_xml();
               map.doc.save();
               save_tab_state( _nb.page );
               return( true );
             }
-            close_current_tab();
+            close_current_tab( true );
+            Utils.create_error_dialog( this, _( "Unable to import file" ), error_detail );
           }
         }
       }
@@ -1900,14 +1903,15 @@ public class MainWindow : Gtk.ApplicationWindow {
       if( exports.index( i ).importable && (exports.index( i ).name == export_name) ) {
         var map = add_tab_conditionally( null, TabAddReason.IMPORT );
         update_title( map );
-        if( exports.index( i ).import( fname, map ) ) {
+        var error_detail = "";
+        if( exports.index( i ).import( fname, map, out error_detail ) ) {
           map.doc.save_xml();
           map.doc.save();
           save_tab_state( _nb.page );
           new_fname = map.doc.filename;
           return( true );
         }
-        close_current_tab();
+        close_current_tab( true );
         return( false );
       }
     }

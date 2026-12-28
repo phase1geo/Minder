@@ -47,10 +47,12 @@ public class ExportText : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
 
     var  file   = File.new_for_path( fname );
     bool retval = true;
+
+    error_msg = "";
 
     try {
       var os  = file.replace( null, false, FileCreateFlags.NONE );
@@ -58,6 +60,7 @@ public class ExportText : Export {
       os.write( str.data );
       os.close();
     } catch( Error e ) {
+      error_msg = e.message;
       retval = false;
     }
 
@@ -138,7 +141,9 @@ public class ExportText : Export {
 
   //-------------------------------------------------------------
   // Imports a text file into the given mindmap.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
+
+    error_msg = "";
 
     try {
 
@@ -156,8 +161,10 @@ public class ExportText : Export {
       map.auto_save();
 
     } catch( IOError err ) {
+      error_msg = err.message;
       return( false );
     } catch( Error err ) {
+      error_msg = err.message;
       return( false );
     }
 
@@ -219,7 +226,9 @@ public class ExportText : Export {
     rows.remove_range( 0, rows.length );
   }
 
-  public bool parse_text( MindMap map, string txt, int tab_spaces, Array<NodeHier?> stack ) {
+  public bool parse_text( MindMap map, string txt, int tab_spaces, Array<NodeHier?> stack, out string error_msg ) {
+
+    error_msg = "";
 
     try {
 
@@ -292,6 +301,7 @@ public class ExportText : Export {
       apply_table_rows( map, table_node, table_rows );
 
     } catch( GLib.RegexError err ) {
+      error_msg = err.message;
       return( false );
     }
 
@@ -306,7 +316,8 @@ public class ExportText : Export {
   public void import_text( string txt, int tab_spaces, MindMap map, bool replace, Array<Node>? nodes = null ) {
 
     var stack = new Array<NodeHier>();
-    if( !parse_text( map, txt, tab_spaces, stack ) ) {
+    var error_msg = "";
+    if( !parse_text( map, txt, tab_spaces, stack, out error_msg ) ) {
       return;
     }
 

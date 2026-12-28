@@ -31,7 +31,7 @@ public class ExportOutliner : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
     Xml.Doc*  doc      = new Xml.Doc( "1.0" );
     Xml.Node* outliner = new Xml.Node( null, "outliner" );
 
@@ -49,6 +49,7 @@ public class ExportOutliner : Export {
     doc->set_root_element( outliner );
     doc->save_format_file( fname, 1 );
     delete doc;
+    error_msg = "";
     return( true );
   }
 
@@ -154,11 +155,12 @@ public class ExportOutliner : Export {
   //-------------------------------------------------------------
   // Reads the contents of an Outliner file and creates a new
   // document based on the stored information.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
 
     // Read in the contents of the OPML file
     var doc = Xml.Parser.read_file( fname, null, Xml.ParserOption.HUGE );
     if( doc == null ) {
+      error_msg = _( "There was an issue reading the file" );
       return( false );
     }
 
@@ -188,6 +190,8 @@ public class ExportOutliner : Export {
 
     // Delete the OPML document
     delete doc;
+
+    error_msg = "";
 
     return( true );
 

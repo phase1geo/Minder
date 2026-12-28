@@ -527,6 +527,23 @@ public class Utils {
   }
 
   //-------------------------------------------------------------
+  // Creates an error dialog window.
+  public static void create_error_dialog( Gtk.Window win, string message, string detail ) {
+
+    var dialog = new Granite.MessageDialog.with_image_from_icon_name( message, detail, "dialog-error" ) {
+      modal = true,
+      transient_for = win
+    };
+
+    dialog.response.connect((id) => {
+      dialog.close();
+    });
+
+    dialog.present();
+
+  }
+
+  //-------------------------------------------------------------
   // Compares to version strings.  Returns 0 if they match, returns
   // -1 if version A is less than version B, or returns 1 if version A
   // is greater than version B.

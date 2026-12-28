@@ -58,9 +58,10 @@ public class ExportMarkdown : Export {
 
   //-------------------------------------------------------------
   // Imports the given file to the drawing area.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
     var file        = File.new_for_path( fname );
     var current_dir = Path.get_dirname( fname );
+    error_msg = "";
     try {
 
       DataInputStream dis = new DataInputStream( file.read() );
@@ -76,8 +77,10 @@ public class ExportMarkdown : Export {
       map.changed();
 
     } catch( IOError err ) {
+      error_msg = err.message;
       return( false );
     } catch( Error err ) {
+      error_msg = err.message;
       return( false );
     }
     return( true );
@@ -318,8 +321,9 @@ public class ExportMarkdown : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name.
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
     bool retval = true;
+    error_msg = "";
     if( send_to_clipboard() ) {
       MinderClipboard.copy_text( export_top_nodes( map, null ) );
     } else {
@@ -330,6 +334,7 @@ public class ExportMarkdown : Export {
         var os = file.replace( null, false, FileCreateFlags.NONE );
         os.write( export_top_nodes( map, imgdir ).data );
       } catch( Error e ) {
+        error_msg = e.message;
         retval = false;
       }
     }

@@ -29,7 +29,7 @@ public class ExportOPML : Export {
 
   //-------------------------------------------------------------
   // Exports the given drawing area to the file of the given name.
-  public override bool export( string fname, MindMap map ) {
+  public override bool export( string fname, MindMap map, out string error_msg ) {
     Xml.Doc*  doc  = new Xml.Doc( "1.0" );
     Xml.Node* opml = new Xml.Node( null, "opml" );
     string    expand_state;
@@ -46,6 +46,7 @@ public class ExportOPML : Export {
     } else {
       doc->save_format_file( fname, 1 );
     }
+    error_msg = "";
     delete doc;
     return( true );
   }
@@ -121,11 +122,12 @@ public class ExportOPML : Export {
   //-------------------------------------------------------------
   // Reads the contents of an OPML file and creates a new document
   // based on the stored information.
-  public override bool import( string fname, MindMap map ) {
+  public override bool import( string fname, MindMap map, out string error_msg ) {
 
     // Read in the contents of the OPML file
     var doc = Xml.Parser.read_file( fname, null, Xml.ParserOption.HUGE );
     if( doc == null ) {
+      error_msg = _( "There was an issue reading the file" );
       return( false );
     }
 
@@ -149,6 +151,8 @@ public class ExportOPML : Export {
 
     // Delete the OPML document
     delete doc;
+
+    error_msg = "";
 
     return( true );
 
