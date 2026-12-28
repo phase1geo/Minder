@@ -86,16 +86,30 @@
         <p>New</p>
         <ul>
           <li>Added undo/redo support for brainstorm operations (add, remove, move to map, clear all).</li>
+          <li>Added Traditional Chinese (Taiwan) translation (thanks to @PeterDaveHello).</li>
+          <li>Added support for handling OPML tags in import and export.</li>
         </ul>
         <p>Changes</p>
         <ul>
           <li>Removed webkit dependency from meson.build.</li>
           <li>Updated Italian translation (thanks to @albanobattistella).</li>
+          <li>Added message dialogs to UI for import, open, save and export errors.</li>
         </ul>
         <p>Bug Fixes</p>
         <ul>
           <li>Fixed issue with attachment node when dragging a brainstorm idea to a node.</li>
           <li>Fixed issues with displaying keyboard shortcuts in menus.</li>
+          <li>Fixed issues with changing a connection.</li>
+          <li>Fixed issue where selecting a connection could cause an unnecessary undo item to be added.</li>
+          <li>Fixed translation issue where translated string was incorrectly being used in a .minder file.</li>
+          <li>Fixed potential application crash issue caused by Markdown URLs containing Markdown markup characters.</li>
+          <li>Fixed issues with importing OPML and Outliner files.</li>
+          <li>Fixed issues with properly handling OPML expansionState header values in import and export.</li>
+          <li>Fixed an issue with exporting to the clipboard.</li>
+          <li>Fixed issue with importing and exporting files via command-line options that could cause a file to be deleted (thanks to @Claniel).</li>
+          <li>Fixed issues with automatically closing tab on import error.</li>
+          <li>Fixed issues where an export failed but still showed a success notification.</li>
+          <li>Fixed issue with importing Mermaid file that is not in mindmap format.</li>
         </ul>
       </description>
     </release>

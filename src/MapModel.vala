@@ -1221,7 +1221,6 @@ public class MapModel {
     var orig_color = conn.color;
     if( orig_color != color ) {
       conn.color = color;
-      Utils.print_stack_trace();
       _map.add_undo( new UndoConnectionColor( conn, orig_color ) );
       queue_draw();
       auto_save();

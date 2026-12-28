@@ -92,10 +92,6 @@ public class Connections {
     }
   }
 
-  public void replace_connection( Connection old_conn, Connection new_conn ) {
-
-  }
-
   //-------------------------------------------------------------
   // Complete the stored connections.
   public void complete_connection( int index, Node to_node ) {
