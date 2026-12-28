@@ -205,6 +205,7 @@
           <li>Added undo/redo support for brainstorm operations (add, remove, move to map, clear all).</li>
           <li xml:lang="tr_TR">Beyin fırtınası işlemleri için geri al/yinele desteği eklendi (ekle, kaldır, haritaya taşı, tümünü temizle).</li>
           <li>Added Traditional Chinese (Taiwan) translation (thanks to @PeterDaveHello).</li>
+          <li>Added Turkish translation (thanks to @umitsolmz).</li>
           <li>Added support for handling OPML tags in import and export.</li>
         </ul>
         <p>Changes</p>
