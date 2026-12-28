@@ -36,12 +36,14 @@ public class ExportOutliner : Export {
     Xml.Node* outliner = new Xml.Node( null, "outliner" );
 
     outliner->new_prop( "condensed",   "false" );
+    outliner->new_prop( "listtype",    "none" );
     outliner->new_prop( "show-tasks",  show_tasks( map ).to_string() );
     outliner->new_prop( "show-depth",  "false" );
     outliner->new_prop( "markdown",    map.markdown_parser.enable.to_string() );
     outliner->new_prop( "blank-rows",  "false" );
     outliner->new_prop( "auto-sizing", "false" );
 
+    outliner->add_child( export_title( map ) );
     outliner->add_child( export_theme( map ) );
     outliner->add_child( export_top_nodes( map ) );
     doc->set_root_element( outliner );
@@ -63,6 +65,17 @@ public class ExportOutliner : Export {
   }
 
   //-------------------------------------------------------------
+  // Exports the title.
+  private Xml.Node* export_title( MindMap map ) {
+    Xml.Node* n = new Xml.Node( null, "title" );
+    Xml.Node* t = new Xml.Node( null, "text" );
+    t->set_prop( "data",     ((map.model.get_nodes().length > 1) ? Utils.rootname( map.doc.filename ) : map.model.get_nodes().index( 0 ).name.text.text ) );
+    t->set_prop( "parse-as", "html" );
+    n->add_child( t );
+    return( n );
+  }
+
+  //-------------------------------------------------------------
   // Outputs the theme to use
   private Xml.Node* export_theme( MindMap map ) {
     Xml.Node* node = new Xml.Node( null, "theme" );
@@ -74,12 +87,16 @@ public class ExportOutliner : Export {
   //-------------------------------------------------------------
   // Outputs the top-level nodes
   private Xml.Node* export_top_nodes( MindMap map ) {
-    Xml.Node* n = new Xml.Node( null, "nodes" );
     var nodes = map.get_nodes();
-    for( int i=0; i<nodes.length; i++ ) {
-      n->add_child( export_node( nodes.index( i ) ) );
+    if( nodes.length == 1 ) {
+      return( export_nodes( nodes.index( 0 ) ) );
+    } else {
+      Xml.Node* n = new Xml.Node( null, "nodes" );
+      for( int i=0; i<nodes.length; i++ ) {
+        n->add_child( export_node( nodes.index( i ) ) );
+      }
+      return( n );
     }
-    return( n );
   }
 
   //-------------------------------------------------------------
@@ -162,6 +179,7 @@ public class ExportOutliner : Export {
     for( Xml.Node* it = doc->get_root_element()->children; it != null; it = it->next ) {
       if( it->type == Xml.ElementType.ELEMENT_NODE ) {
         switch( it->name ) {
+          case "title" :  import_title( it, root );       break;
           case "theme" :  import_theme( it, map );        break;
           case "nodes" :  import_nodes( it, map, root );  break;
         }
@@ -173,6 +191,10 @@ public class ExportOutliner : Export {
 
     return( true );
 
+  }
+
+  private void import_title( Xml.Node* n, Node root ) {
+    root.name.load( n );
   }
 
   private void import_theme( Xml.Node* n, MindMap map ) {
