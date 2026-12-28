@@ -1904,6 +1904,7 @@ public class MainWindow : Gtk.ApplicationWindow {
           map.doc.save_xml();
           map.doc.save();
           save_tab_state( _nb.page );
+          new_fname = map.doc.filename;
           return( true );
         }
         close_current_tab();
