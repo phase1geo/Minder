@@ -2941,7 +2941,8 @@ public class MapModel {
       handle_connection_edit_on_creation( current );
       _map.canvas.last_connection = null;
     } else if( _map.canvas.last_connection != null ) {
-      _map.add_undo( new UndoConnectionChange( _( "connection endpoint change" ), _map.canvas.last_connection, current ) );
+      current.mode = ConnMode.SELECTED;
+      _map.add_undo( new UndoConnectionChange( _map, _( "connection endpoint change" ), _map.canvas.last_connection, current ) );
     }
     _last_node = null;
     set_attach_node( null );

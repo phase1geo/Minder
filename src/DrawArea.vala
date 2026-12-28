@@ -763,11 +763,10 @@ public class DrawArea : Gtk.DrawingArea {
     var match_conn = _map.model.get_connection_at_position( scaled_x, scaled_y, out component );
     if( (match_conn != null) && component.is_connection_handle() && (match_conn.mode == ConnMode.SELECTED) ) {
       if( _map.editable ) {
+        _last_connection = new Connection.from_connection( _map, match_conn );
         if( component == MapItemComponent.DRAG_HANDLE ) {
           _map.model.set_connection_mode( match_conn, ConnMode.ADJUSTING );
         } else {
-          stdout.printf( "Copying last connection\n" );
-          _last_connection = new Connection.from_connection( _map, match_conn );
           match_conn.disconnect_from_node( component == MapItemComponent.FROM_HANDLE );
         }
       }
@@ -1757,8 +1756,6 @@ public class DrawArea : Gtk.DrawingArea {
     // If a connection is selected, deal with the possibilities
     if( current_conn != null ) {
 
-      stdout.printf( "current_conn.mode: %s\n", current_conn.mode.to_string() );
-
       // If the connection end is released on an attachable node, attach the connection to the node
       if( _map.model.attach_node != null ) {
         if( current_conn.mode == ConnMode.LINKING ) {
@@ -1770,13 +1767,13 @@ public class DrawArea : Gtk.DrawingArea {
 
       // If we were dragging the connection midpoint, change the connection mode to SELECTED
       } else if( current_conn.mode == ConnMode.ADJUSTING ) {
-        _map.add_undo( new UndoConnectionChange( _( "connection drag" ), _last_connection, current_conn ) );
+        _map.add_undo( new UndoConnectionChange( _map, _( "connection drag" ), _last_connection, current_conn ) );
         _map.selected.set_current_connection( current_conn );
         _map.auto_save();
 
       // If we were dragging a connection end and failed to attach it to a node, return the connection to where it was prior to the drag
       } else if( _last_connection != null ) {
-        current_conn.copy( _map, _last_connection );
+        current_conn.restore( _map, _last_connection );
         _last_connection = null;
       }
 

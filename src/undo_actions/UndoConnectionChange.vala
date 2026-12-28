@@ -23,37 +23,38 @@ using Gtk;
 
 public class UndoConnectionChange : UndoItem {
 
-  Connection? _old_connection;
-  Connection? _new_connection;
+  Connection _connection;
+  Connection _old_state;
+  Connection _new_state;
 
   //-------------------------------------------------------------
   // Constructor for adding/removing/changing a connection
-  public UndoConnectionChange( string name, Connection? old_connection, Connection? new_connection ) {
+  public UndoConnectionChange( MindMap map, string name, Connection old_state, Connection connection ) {
     base( name );
-    _old_connection = old_connection;
-    _new_connection = new_connection;
+    _connection = connection;
+    _old_state  = old_state;
+    _new_state  = new Connection.from_connection( map, connection );
+  }
+
+  //-------------------------------------------------------------
+  // Restores the connection to the given state
+  private void restore_state( MindMap map, Connection state ) {
+    _connection.restore( map, state );
+    map.set_current_connection( _connection );
+    map.queue_draw();
+    map.auto_save();
   }
 
   //-------------------------------------------------------------
   // Undoes a connection change
   public override void undo( MindMap map ) {
-    if( _old_connection == null ) {
-      map.connections.remove_connection( _new_connection, true );
-    }
-    map.set_current_connection( _old_connection );
-    map.queue_draw();
-    map.auto_save();
+    restore_state( map, _old_state );
   }
 
   //-------------------------------------------------------------
   // Redoes a connection change
   public override void redo( MindMap map ) {
-    if( _new_connection == null ) {
-      map.connections.remove_connection( _old_connection, true );
-    }
-    map.set_current_connection( _new_connection );
-    map.queue_draw();
-    map.auto_save();
+    restore_state( map, _new_state );
   }
 
 }
