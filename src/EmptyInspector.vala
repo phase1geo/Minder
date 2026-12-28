@@ -29,7 +29,7 @@ public class EmptyInspector : Box {
   // Default constructor
   public EmptyInspector( MainWindow win ) {
 
-    var empty_lbl = new Label( "<big>" + _( "Select a node, connection or group\nto view/edit information" ) + "</big>" ) {
+    var empty_lbl = new Label( "<big>" + _( "Select a node, connection or group to view/edit information" ) + "</big>" ) {
       halign     = Align.FILL,
       hexpand    = true,
       valign     = Align.CENTER,
