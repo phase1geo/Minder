@@ -157,9 +157,7 @@ public class Exporter : Box {
             Utils.create_error_dialog( win, _( "Export failed" ), error_msg );
           }
         }
-      } catch( Error e ) {
-        // Utils.create_error_dialog( win, _( "Export failed" ), e.message );
-      }
+      } catch( Error e ) {}
     });
 
   }
