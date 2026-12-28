@@ -90,6 +90,17 @@ public class Tag : Object {
   }
 
   //-------------------------------------------------------------
+  // Constructor which generates a random tag color.
+  public Tag.random_color( string name ) {
+    var rand   = new Rand();
+    var red    = rand.int_range( 0, 255 );
+    var green  = rand.int_range( 0, 255 );
+    var blue   = rand.int_range( 0, 255 );
+    this.name  = name;
+    this.color = Utils.color_from_string( "#%02x%02x%02x".printf( red, green, blue ) );
+  }
+
+  //-------------------------------------------------------------
   // Constructor from Xml format
   public Tag.from_xml( Xml.Node* node ) {
     load( node );

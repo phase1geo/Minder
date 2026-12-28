@@ -66,11 +66,11 @@ public class ExportOPML : Export {
   //-------------------------------------------------------------
   // Generates the body for the document.
   private Xml.Node* export_body( MindMap map, out string expand_state ) {
-    Xml.Node*  body    = new Xml.Node( null, "body" );
-    Array<int> estate  = new Array<int>();
-    int        node_id = 1;
+    Xml.Node*  body   = new Xml.Node( null, "body" );
+    Array<int> estate = new Array<int>();
+    int        exp_id = 1;
     for( int i=0; i<map.get_nodes().length; i++ ) {
-      export_node( map.get_nodes().index( i ), body, ref node_id, ref estate );
+      export_node( map.get_nodes().index( i ), body, true, ref exp_id, ref estate );
     }
     expand_state = "";
     for( int i=0; i<estate.length; i++ ) {
@@ -86,7 +86,7 @@ public class ExportOPML : Export {
   //-------------------------------------------------------------
   // Generates the node for the document and adds it to the parent
   // XML node.
-  private void export_node( Node node, Xml.Node* parent, ref int node_id, ref Array<int> expand_state ) {
+  private void export_node( Node node, Xml.Node* parent, bool shown, ref int exp_id, ref Array<int> expand_state ) {
     Xml.Node* outline = new Xml.Node( null, "outline" );
     outline->new_prop( "text", node.name.text.text );
     if( node.is_task() ) {
@@ -96,12 +96,22 @@ public class ExportOPML : Export {
     if( node.note != "" ) {
       outline->new_prop( "note", node.note );
     }
-    if( (node.children().length > 1) && !node.folded ) {
-      expand_state.append_val( node_id );
+    if( node.tags.size() > 0 ) {
+      string[] tags = {};
+      for( int i=0; i<node.tags.size(); i++ ) {
+        tags += node.tags.get_tag( i ).name.strip();
+      }
+      outline->new_prop( "category", string.joinv( ",", tags ) );
     }
-    node_id++;
+    outline->new_prop( "folded", node.folded.to_string() );
+    if( shown ) {
+      if( (node.children().length > 0) && !node.folded ) {
+        expand_state.append_val( exp_id );
+      }
+      exp_id++;
+    }
     for( int i=0; i<node.children().length; i++ ) {
-      export_node( node.children().index( i ), outline, ref node_id, ref expand_state );
+      export_node( node.children().index( i ), outline, (shown && !node.folded), ref exp_id, ref expand_state );
     }
     parent->add_child( outline );
   }
@@ -120,9 +130,9 @@ public class ExportOPML : Export {
     }
 
     // Load the contents of the file
+    Array<int>? expand_state = null;
     for( Xml.Node* it = doc->get_root_element()->children; it != null; it = it->next ) {
       if( it->type == Xml.ElementType.ELEMENT_NODE ) {
-        Array<int>? expand_state = null;
         switch( it->name ) {
           case "head" :
             import_header( it, ref expand_state );
@@ -133,6 +143,9 @@ public class ExportOPML : Export {
         }
       }
     }
+
+    // Update the tags in the UI tag list
+    map.reload_tags();
 
     // Delete the OPML document
     delete doc;
@@ -150,8 +163,8 @@ public class ExportOPML : Export {
           case "expansionState" :
             if( (it->children != null) && (it->children->type == Xml.ElementType.TEXT_NODE) ) {
               expand_state = new Array<int>();
-              string[] values = n->children->get_content().split( "," );
-              foreach (string val in values) {
+              var values = it->get_content().split( "," );
+              foreach( var val in values ) {
                 int intval = int.parse( val );
                 expand_state.append_val( intval );
               }
@@ -164,7 +177,7 @@ public class ExportOPML : Export {
 
   private void import_body( MindMap map, Xml.Node* n, ref Array<int>? expand_state ) {
 
-    int node_id = 1;
+    int exp_id = 1;
 
     // Clear the existing nodes
     map.get_nodes().remove_range( 0, map.get_nodes().length );
@@ -174,7 +187,7 @@ public class ExportOPML : Export {
       if( it->type == Xml.ElementType.ELEMENT_NODE ) {
         if( it->name == "outline") {
           var root = new Node( map, map.layouts.get_default() );
-          import_node( map, root, it, node_id, ref expand_state, map.get_theme() );
+          import_node( map, root, it, true, ref exp_id, expand_state, map.get_theme() );
           if (map.get_nodes().length == 0) {
             root.posx = (map.canvas.get_width()  / 2) - 30;
             root.posy = (map.canvas.get_height() / 2) - 10;
@@ -188,7 +201,7 @@ public class ExportOPML : Export {
 
   }
 
-  private void import_node( MindMap map, Node node, Xml.Node* parent, int node_id, ref Array<int> expand_state, Theme theme ) {
+  private void import_node( MindMap map, Node node, Xml.Node* parent, bool shown, ref int exp_id, Array<int>? expand_state, Theme theme ) {
 
     // Get the node name
     string? n = parent->get_prop( "text" );
@@ -211,6 +224,18 @@ public class ExportOPML : Export {
       node.note = o;
     }
 
+    string? c = parent->get_prop( "category" );
+    if( c != null ) {
+      var tag_strs = c.split( "," );
+      foreach( var tag_str in tag_strs ) {
+        if( !tag_str.contains( "/" ) ) {
+          var tag = new Tag.random_color( tag_str );
+          map.model.tags.add_tag( tag );
+          node.tags.add_tag( tag );
+        }
+      }
+    }
+
     // Load the style
     node.style = map.global_style;
 
@@ -218,21 +243,22 @@ public class ExportOPML : Export {
     if( expand_state != null ) {
       node.folded = true;
       for( int i=0; i<expand_state.length; i++ ) {
-        if( expand_state.index( i ) == node_id ) {
+        if( expand_state.index( i ) == exp_id ) {
           node.folded = false;
-          expand_state.remove_index( i );
           break;
         }
       }
     }
 
-    node_id++;
+    if( shown ) {
+      exp_id++;
+    }
 
     // Parse the child nodes
     for( Xml.Node* it2 = parent->children; it2 != null; it2 = it2->next ) {
       if( (it2->type == Xml.ElementType.ELEMENT_NODE) && (it2->name == "outline") ) {
         var child = new Node( map, node.layout );
-        import_node( map, child, it2, node_id, ref expand_state, theme );
+        import_node( map, child, it2, (shown && !node.folded), ref exp_id, expand_state, theme );
         child.attach( node, -1, theme );
       }
     }

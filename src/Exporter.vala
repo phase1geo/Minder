@@ -162,7 +162,7 @@ public class Exporter : Box {
   // Perform the export to the clipboard.
   public void do_export_to_clipboard( MainWindow win, Export export ) {
 
-    export.export( "", win.get_current_map() );
+    export.export( Utils.rootname( win.get_current_map().doc.filename ), win.get_current_map() );
     win.notification( _( "Minder Export Completed" ), _( "Copied to clipboard" ) );
 
   }
