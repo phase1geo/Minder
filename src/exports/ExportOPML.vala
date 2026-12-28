@@ -104,7 +104,6 @@ public class ExportOPML : Export {
       }
       outline->new_prop( "category", string.joinv( ",", tags ) );
     }
-    outline->new_prop( "folded", node.folded.to_string() );
     if( shown ) {
       if( (node.children().length > 0) && !node.folded ) {
         expand_state.append_val( exp_id );
