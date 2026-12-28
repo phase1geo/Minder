@@ -34,7 +34,8 @@ public class EmptyInspector : Box {
       hexpand    = true,
       valign     = Align.CENTER,
       use_markup = true,
-      justify    = Justification.CENTER
+      justify    = Justification.CENTER,
+      wrap       = true
     };
 
     append( empty_lbl );
