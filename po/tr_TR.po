@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 00:47-0600\n"
+"POT-Creation-Date: 2026-12-28 16:38-0600\n"
 "PO-Revision-Date: 2026-12-28 21:02+0300\n"
 "Last-Translator: \n"
 "Language-Team: Ümit Solmaz\n"
@@ -35,7 +35,7 @@ msgstr "GitHub'da Minder"
 msgid "Flatpak Runtime: %s"
 msgstr "Flatpak Çalışma Zamanı: %s"
 
-#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2020
+#: src/Application.vala:56 src/MainWindow.vala:251 src/MainWindow.vala:2025
 msgid "Minder"
 msgstr "Minder"
 
@@ -62,8 +62,11 @@ msgid "Starts Minder with a new file"
 msgstr "Minder'ı yeni bir dosyayla başlatır"
 
 #: src/Application.vala:164
-msgid "Enables a transparent background for PNG images.  Default is no transparency."
-msgstr "PNG görüntüleri için saydam arka planı etkinleştirir.  Varsayılan saydamlık yoktur."
+msgid ""
+"Enables a transparent background for PNG images.  Default is no transparency."
+msgstr ""
+"PNG görüntüleri için saydam arka planı etkinleştirir.  Varsayılan saydamlık "
+"yoktur."
 
 #: src/Application.vala:165
 msgid "PNG compression value (0-9). Default is 0."
@@ -92,8 +95,12 @@ msgstr "Dışa Aktarma Örneği:\n"
 
 #: src/Application.vala:176
 #, c-format
-msgid "  %sio.github.phase1geo.minder --export=png --png-transparent file.minder file.png\n"
-msgstr "  %sio.github.phase1geo.minder --export=png --png-transparent file.minder file.png\n"
+msgid ""
+"  %sio.github.phase1geo.minder --export=png --png-transparent file.minder "
+"file.png\n"
+msgstr ""
+"  %sio.github.phase1geo.minder --export=png --png-transparent file.minder "
+"file.png\n"
 
 #: src/Application.vala:185
 #, c-format
@@ -122,7 +129,7 @@ msgstr "HATA: Dışa aktarma için giriş dosyası ve/veya çıkış dosyası ek
 msgid "ERROR:  Unable to open file '%s'\n"
 msgstr "HATA:  '%s' dosyası açılamıyor\n"
 
-#: src/Application.vala:282
+#: src/Application.vala:283
 #, c-format
 msgid "ERROR:  Unable to load Minder input file %s"
 msgstr "HATA:  Minder giriş dosyası %s yüklenemiyor"
@@ -135,7 +142,9 @@ msgstr "Fikir Girin"
 msgid "Clear Idea List"
 msgstr "Fikir Listesini Temizle"
 
-#: src/CalloutMenu.vala:33 src/ConnectionMenu.vala:34 src/ConnectionsMenu.vala:33 src/GroupsMenu.vala:33 src/NodeMenu.vala:40 src/NodesMenu.vala:35 src/TemplateEditor.vala:110 src/ThemeEditor.vala:156
+#: src/CalloutMenu.vala:33 src/ConnectionMenu.vala:34
+#: src/ConnectionsMenu.vala:33 src/GroupsMenu.vala:33 src/NodeMenu.vala:40
+#: src/NodesMenu.vala:35 src/TemplateEditor.vala:110 src/ThemeEditor.vala:156
 msgid "Delete"
 msgstr "Sil"
 
@@ -157,7 +166,8 @@ msgstr "Formül tanınıyor"
 
 #: src/Clipboard.vala:123
 msgid "Converting the pasted image to editable LaTeX locally"
-msgstr "Yapıştırılan görüntü yerel olarak düzenlenebilir LaTeX'e dönüştürülüyor"
+msgstr ""
+"Yapıştırılan görüntü yerel olarak düzenlenebilir LaTeX'e dönüştürülüyor"
 
 #: src/Clipboard.vala:130
 msgid "Formula recognized"
@@ -176,27 +186,29 @@ msgstr "Görüntü olarak yapıştırıldı"
 msgid "Formula recognition was skipped: %s"
 msgstr "Formül tanıma atlandı: %s"
 
-#: src/ConnectionInspector.vala:84 src/KeyCommands.vala:836 src/NodeMenu.vala:112
+#: src/ConnectionInspector.vala:85 src/KeyCommands.vala:836
+#: src/NodeMenu.vala:112
 msgid "Connection"
 msgstr "Bağlantı"
 
-#: src/ConnectionInspector.vala:97 src/NodeInspector.vala:200
+#: src/ConnectionInspector.vala:98 src/NodeInspector.vala:200
 msgid "Color"
 msgstr "Renk"
 
-#: src/ConnectionInspector.vala:105
+#: src/ConnectionInspector.vala:106
 msgid "Select Connection Color"
 msgstr "Bağlantı Rengini Seç"
 
-#: src/ConnectionInspector.vala:118
+#: src/ConnectionInspector.vala:121
 msgid "Use Theme Default Color"
 msgstr "Tema Varsayılan Rengini Kullan"
 
-#: src/ConnectionInspector.vala:144 src/GroupInspector.vala:92 src/NodeInspector.vala:299
+#: src/ConnectionInspector.vala:147 src/GroupInspector.vala:92
+#: src/NodeInspector.vala:301
 msgid "Note"
 msgstr "Not"
 
-#: src/ConnectionInspector.vala:200
+#: src/ConnectionInspector.vala:203
 msgid "Delete Connection"
 msgstr "Bağlantıyı Sil"
 
@@ -228,15 +240,16 @@ msgstr "Sonraki Bağlantı"
 msgid "Previous Connection"
 msgstr "Önceki Bağlantı"
 
-#: src/ConnectionMenu.vala:54 src/GroupsMenu.vala:45 src/ImageManager.vala:431 src/NodeMenu.vala:120 src/NodesMenu.vala:74
+#: src/ConnectionMenu.vala:54 src/GroupsMenu.vala:45 src/ImageManager.vala:431
+#: src/NodeMenu.vala:120 src/NodesMenu.vala:74
 msgid "Select"
 msgstr "Seç"
 
-#: src/Connection.vala:807
+#: src/Connection.vala:850
 msgid "Connection Title"
 msgstr "Bağlantı Başlığı"
 
-#: src/Connection.vala:813
+#: src/Connection.vala:856
 msgid "Connection Note"
 msgstr "Bağlantı Notu"
 
@@ -257,12 +270,17 @@ msgid "Upgrade Minder files to new version"
 msgstr "Minder dosyalarını yeni sürüme yükselt"
 
 #: src/Document.vala:48
-msgid "Upgrade Minder files to new version but keep a copy of the original if previously saved"
-msgstr "Minder dosyalarını yeni sürüme yükselt ancak daha önce kaydedildiyse orijinalin bir kopyasını sakla"
+msgid ""
+"Upgrade Minder files to new version but keep a copy of the original if "
+"previously saved"
+msgstr ""
+"Minder dosyalarını yeni sürüme yükselt ancak daha önce kaydedildiyse "
+"orijinalin bir kopyasını sakla"
 
 #: src/Document.vala:49
 msgid "Do not upgrade Minder files but view them as read-only"
-msgstr "Minder dosyalarını yükseltme ancak bunları salt okunur olarak görüntüle"
+msgstr ""
+"Minder dosyalarını yükseltme ancak bunları salt okunur olarak görüntüle"
 
 #: src/Document.vala:160
 msgid "unnamed"
@@ -278,15 +296,20 @@ msgid ""
 "\n"
 "Note: Upgraded files cannot be viewed/edited with older versions of Minder."
 msgstr ""
-"Bu dosya Minder'ın eski bir sürümündendir ve düzenlemek için yükseltilmesi gerekir.\n"
+"Bu dosya Minder'ın eski bir sürümündendir ve düzenlemek için yükseltilmesi "
+"gerekir.\n"
 "\n"
-"Not: Yükseltilen dosyalar Minder'ın eski sürümleriyle görüntülenemez/düzenlenemez."
+"Not: Yükseltilen dosyalar Minder'ın eski sürümleriyle görüntülenemez/"
+"düzenlenemez."
 
-#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1714 src/QuickEntry.vala:167 src/StickerSet.vala:75 src/TableEditor.vala:504 src/TemplateEditor.vala:100 src/ThemeEditor.vala:168 src/UrlEditor.vala:63
+#: src/Document.vala:705 src/ImageEditor.vala:572 src/MainWindow.vala:1714
+#: src/QuickEntry.vala:167 src/StickerSet.vala:75 src/TableEditor.vala:504
+#: src/TemplateEditor.vala:100 src/ThemeEditor.vala:168 src/UrlEditor.vala:63
 msgid "Cancel"
 msgstr "İptal"
 
-#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2465 src/TableEditor.vala:505 src/UrlEditor.vala:53
+#: src/Document.vala:708 src/ImageEditor.vala:575 src/MainWindow.vala:2470
+#: src/TableEditor.vala:505 src/UrlEditor.vala:53
 msgid "Apply"
 msgstr "Uygula"
 
@@ -294,7 +317,7 @@ msgstr "Uygula"
 msgid "Don't show this dialog again"
 msgstr "Bu iletiyi bir daha gösterme"
 
-#: src/Document.vala:722 src/MainWindow.vala:2502
+#: src/Document.vala:722 src/MainWindow.vala:2507
 msgid "<small>This can be changed in preferences</small>"
 msgstr "<small>Bu, tercihlerden değiştirilebilir</small>"
 
@@ -329,25 +352,22 @@ msgstr "Alt öğeler: %u\n"
 msgid "Total: %d"
 msgstr "Toplam: %d"
 
-#: src/DrawArea.vala:1766
-msgid "connection endpoint change"
-msgstr "bağlantı uç noktası değişimi"
-
-#: src/DrawArea.vala:1773
+#: src/DrawArea.vala:1770
 msgid "connection drag"
 msgstr "bağlantı sürükleme"
 
-#: src/DrawArea.vala:2338 src/MapModel.vala:1904 src/MapModel.vala:1919
+#: src/DrawArea.vala:2335 src/MapModel.vala:1904 src/MapModel.vala:1919
 msgid "Another Idea"
 msgstr "Başka Bir Fikir"
 
 #: src/EmptyInspector.vala:32
-msgid ""
-"Select a node, connection or group\n"
-"to view/edit information"
-msgstr "Bilgileri görüntülemek/düzenlemek için bir düğüm, bağlantı veya grup seçin"
+#, fuzzy
+msgid "Select a node, connection or group to view/edit information"
+msgstr ""
+"Bilgileri görüntülemek/düzenlemek için bir düğüm, bağlantı veya grup seçin"
 
-#: src/EmptyMenu.vala:33 src/NodeMenu.vala:38 src/NodeMenu.vala:284 src/TextMenu.vala:38
+#: src/EmptyMenu.vala:33 src/NodeMenu.vala:38 src/NodeMenu.vala:284
+#: src/TextMenu.vala:38
 msgid "Paste"
 msgstr "Yapıştır"
 
@@ -384,11 +404,16 @@ msgstr "%s Olarak Dışa Aktar"
 msgid "Export"
 msgstr "Dışa Aktar"
 
-#: src/Exporter.vala:154 src/Exporter.vala:166
+#: src/Exporter.vala:155 src/Exporter.vala:172
 msgid "Minder Export Completed"
 msgstr "Minder Dışa Aktarma Tamamlandı"
 
-#: src/Exporter.vala:166
+#: src/Exporter.vala:157 src/Exporter.vala:174
+#, fuzzy
+msgid "Export failed"
+msgstr "Dışa Aktarma Örneği:\n"
+
+#: src/Exporter.vala:172
 msgid "Copied to clipboard"
 msgstr "Panoya kopyalandı"
 
@@ -400,51 +425,65 @@ msgstr "CSV"
 msgid "File System"
 msgstr "Dosya Sistemi"
 
+#: src/exports/ExportFileSystem.vala:38 src/exports/ExportFileSystem.vala:63
+#, c-format
+msgid "There was an issue creating directory %s"
+msgstr ""
+
 #: src/exports/ExportFreemind.vala:31
 msgid "Freemind"
 msgstr "Freemind"
 
-#: src/exports/ExportFreemind.vala:49 src/exports/ExportFreeplane.vala:50 src/exports/ExportOPML.vala:38 src/exports/ExportYed.vala:43
+#: src/exports/ExportFreemind.vala:50 src/exports/ExportFreeplane.vala:51
+#: src/exports/ExportOPML.vala:38 src/exports/ExportYed.vala:43
 msgid "Generated by Minder"
 msgstr "Minder tarafından oluşturuldu"
+
+#: src/exports/ExportFreemind.vala:184 src/exports/ExportFreeplane.vala:266
+#: src/exports/ExportOPML.vala:129 src/exports/ExportOutliner.vala:163
+msgid "There was an issue reading the file"
+msgstr ""
 
 #: src/exports/ExportFreeplane.vala:32
 msgid "Freeplane"
 msgstr "Freeplane"
 
-#: src/exports/ExportImage.vala:90 src/exports/ExportPNG.vala:95
+#: src/exports/ExportImage.vala:92 src/exports/ExportPNG.vala:97
 msgid "Zoom %"
 msgstr "Yakınlaştırma %"
 
-#: src/exports/ExportImage.vala:99
+#: src/exports/ExportImage.vala:101
 msgid "Quality"
 msgstr "Kalite"
 
-#: src/exports/ExportMarkdown.vala:35 src/NoteView.vala:328 src/TextMenu.vala:68
+#: src/exports/ExportMarkdown.vala:35 src/NoteView.vala:328
+#: src/TextMenu.vala:68
 msgid "Markdown"
 msgstr "Markdown"
 
-#: src/exports/ExportMarkdown.vala:464
+#: src/exports/ExportMarkdown.vala:469
 msgid "Use Markdown headers to node depth"
 msgstr "Düğüm derinliğine kadar Markdown başlıklarını kullan"
 
-#: src/exports/ExportMarkdown.vala:465
+#: src/exports/ExportMarkdown.vala:470
 msgid "Uses Markdown header syntax for all nodes to a given depth in the tree"
-msgstr "Ağaçta belirli bir derinliğe kadar tüm düğümler için Markdown başlık sözdizimini kullanır"
+msgstr ""
+"Ağaçta belirli bir derinliğe kadar tüm düğümler için Markdown başlık "
+"sözdizimini kullanır"
 
-#: src/exports/ExportMarkdown.vala:467
+#: src/exports/ExportMarkdown.vala:472
 msgid "Indentation spaces"
 msgstr "Girinti boşlukları"
 
-#: src/exports/ExportMarkdown.vala:468
+#: src/exports/ExportMarkdown.vala:473
 msgid "Number of spaces to use when indenting"
 msgstr "Girinti yaparken kullanılacak boşluk sayısı"
 
-#: src/exports/ExportMarkdown.vala:470
+#: src/exports/ExportMarkdown.vala:475
 msgid "Include image links"
 msgstr "Görüntü bağlantılarını dahil et"
 
-#: src/exports/ExportMarkdown.vala:471
+#: src/exports/ExportMarkdown.vala:476
 msgid "Creates a directory containing the Markdown and embedded images"
 msgstr "Markdown ve gömülü görüntüleri içeren bir dizin oluşturur"
 
@@ -452,23 +491,27 @@ msgstr "Markdown ve gömülü görüntüleri içeren bir dizin oluşturur"
 msgid "Mermaid"
 msgstr "Mermaid"
 
-#: src/exports/ExportMermaid.vala:75 src/layouts/LayoutVertical.vala:27
+#: src/exports/ExportMermaid.vala:77 src/layouts/LayoutVertical.vala:28
 msgid "Vertical"
 msgstr "Dikey"
 
-#: src/exports/ExportMermaid.vala:75 src/layouts/LayoutDown.vala:27
+#: src/exports/ExportMermaid.vala:77 src/layouts/LayoutDown.vala:28
 msgid "Downwards"
 msgstr "Aşağı doğru"
 
-#: src/exports/ExportMermaid.vala:77 src/layouts/LayoutLeft.vala:27
+#: src/exports/ExportMermaid.vala:79 src/layouts/LayoutLeft.vala:28
 msgid "To left"
 msgstr "Sola doğru"
 
-#: src/exports/ExportMermaid.vala:79 src/layouts/LayoutUp.vala:27
+#: src/exports/ExportMermaid.vala:81 src/layouts/LayoutUp.vala:28
 msgid "Upwards"
 msgstr "Yukarı doğru"
 
-#: src/exports/ExportMermaid.vala:452
+#: src/exports/ExportMermaid.vala:354
+msgid "Mermaid file must be a mindmap type"
+msgstr ""
+
+#: src/exports/ExportMermaid.vala:459
 msgid "Use Mermaid Mindmap Format"
 msgstr "Mermaid Zihin Haritası Biçimini Kullan"
 
@@ -504,17 +547,24 @@ msgstr "PlantUML"
 msgid "PNG"
 msgstr "PNG"
 
-#: src/exports/ExportPNG.vala:96
+#: src/exports/ExportPNG.vala:98
 msgid "Enable Transparent Background"
 msgstr "Saydam Arka Planı Etkinleştir"
 
-#: src/exports/ExportPNG.vala:97
+#: src/exports/ExportPNG.vala:99
 msgid "Compression"
 msgstr "Sıkıştırma"
 
 #: src/exports/ExportPortableMinder.vala:29
 msgid "Portable Minder"
 msgstr "Taşınabilir Minder"
+
+#: src/exports/ExportPortableMinder.vala:62
+#: src/exports/ExportPortableMinder.vala:153
+#: src/exports/ExportPortableMinder.vala:199
+#, c-format
+msgid "%s (%d)"
+msgstr ""
 
 #: src/exports/ExportSVG.vala:29
 msgid "SVG"
@@ -528,21 +578,35 @@ msgstr "Düz Metin"
 msgid "WebP"
 msgstr "WebP"
 
+#: src/exports/ExportWebP.vala:60
+msgid "Failed to encode WebP image"
+msgstr ""
+
 #: src/exports/ExportXMind2021.vala:80
 msgid "XMind 2021"
 msgstr "XMind 2021"
 
-#: src/exports/ExportXMind2021.vala:689 src/exports/ExportXMind8.vala:698 src/layouts/LayoutHorizontal.vala:27
+#: src/exports/ExportXMind2021.vala:592
+msgid "Attempting to import XMind 8 with XMind 2021"
+msgstr ""
+
+#: src/exports/ExportXMind2021.vala:688 src/exports/ExportXMind8.vala:703
+#: src/layouts/LayoutHorizontal.vala:28
 msgid "Horizontal"
 msgstr "Yatay"
 
-#: src/exports/ExportXMind2021.vala:691 src/exports/ExportXMind8.vala:700 src/layouts/LayoutRight.vala:27
+#: src/exports/ExportXMind2021.vala:690 src/exports/ExportXMind8.vala:705
+#: src/layouts/LayoutRight.vala:28
 msgid "To right"
 msgstr "Sağa doğru"
 
 #: src/exports/ExportXMind8.vala:81
 msgid "XMind 8"
 msgstr "XMind 8"
+
+#: src/exports/ExportXMind8.vala:632
+msgid "Attempted to import XMind 2021 file with XMind 8"
+msgstr ""
 
 #: src/exports/ExportYed.vala:27
 msgid "Yed"
@@ -552,7 +616,7 @@ msgstr "Yed"
 msgid "JPEG"
 msgstr "JPEG"
 
-#: src/Export.vala:80
+#: src/Export.vala:82
 msgid "Export to clipboard"
 msgstr "Panoya dışa aktar"
 
@@ -618,7 +682,7 @@ msgstr "Görüntüyü Değiştir"
 msgid "Paste Image from Clipboard"
 msgstr "Panodan Görüntü Yapıştır"
 
-#: src/ImageEditor.vala:560 src/NodeInspector.vala:401 src/NodeMenu.vala:263
+#: src/ImageEditor.vala:560 src/NodeInspector.vala:403 src/NodeMenu.vala:263
 msgid "Remove Image"
 msgstr "Görüntüyü Kaldır"
 
@@ -978,7 +1042,8 @@ msgstr "Düğüm önceliğini 5 olarak ayarla"
 msgid "Clear node priority"
 msgstr "Düğüm önceliğini temizle"
 
-#: src/KeyCommands.vala:795 src/KeyCommands.vala:834 src/KeyCommands.vala:837 src/KeyCommands.vala:846 src/KeyCommands.vala:906
+#: src/KeyCommands.vala:795 src/KeyCommands.vala:834 src/KeyCommands.vala:837
+#: src/KeyCommands.vala:846 src/KeyCommands.vala:906
 msgid "Selection Commands"
 msgstr "Seçim Komutları"
 
@@ -1450,7 +1515,7 @@ msgstr "Tüm metin seçimini kaldır"
 msgid "Select a group color"
 msgstr "Bir grup rengi seç"
 
-#: src/layouts/LayoutManual.vala:27 src/MapInspector.vala:265 src/MapInspector.vala:511 src/MapModel.vala:2392
+#: src/layouts/LayoutManual.vala:28
 msgid "Manual"
 msgstr "El ile"
 
@@ -1514,7 +1579,7 @@ msgstr "Yakınlaştır"
 msgid "Zoom Out"
 msgstr "Uzaklaştır"
 
-#: src/MainWindow.vala:880 src/MainWindow.vala:2086
+#: src/MainWindow.vala:880 src/MainWindow.vala:2091
 #, c-format
 msgid "Zoom (%d%%)"
 msgstr "Yakınlaştırma (%d%%)"
@@ -1699,7 +1764,7 @@ msgstr "<sub>Alt Simge</sub>"
 msgid "[Link text](URL)"
 msgstr "[Bağlantı metni](URL)"
 
-#: src/MainWindow.vala:1518 src/MainWindow.vala:2211
+#: src/MainWindow.vala:1518 src/MainWindow.vala:2216
 msgid "Show Property Sidebar"
 msgstr "Özellik Kenar Çubuğunu Göster"
 
@@ -1707,7 +1772,8 @@ msgstr "Özellik Kenar Çubuğunu Göster"
 msgid "Current"
 msgstr "Geçerli"
 
-#: src/MainWindow.vala:1554 src/MainWindow.vala:1612 src/StyleInspector.vala:362
+#: src/MainWindow.vala:1554 src/MainWindow.vala:1612
+#: src/StyleInspector.vala:362
 msgid "Style"
 msgstr "Stil"
 
@@ -1735,7 +1801,7 @@ msgstr "Kaydedilmezse değişiklikler kalıcı olarak kaybolur."
 msgid "Discard Changes"
 msgstr "Değişiklikleri At"
 
-#: src/MainWindow.vala:1717 src/MainWindow.vala:2016 src/ThemeEditor.vala:173
+#: src/MainWindow.vala:1717 src/MainWindow.vala:2021 src/ThemeEditor.vala:173
 msgid "Save"
 msgstr "Kaydet"
 
@@ -1764,58 +1830,89 @@ msgstr "Dizin Aç"
 msgid "Open"
 msgstr "Aç"
 
-#: src/MainWindow.vala:2016
+#: src/MainWindow.vala:1871
+#, fuzzy
+msgid "Unable to open file"
+msgstr "HATA:  '%s' dosyası açılamıyor\n"
+
+#: src/MainWindow.vala:1890
+#, fuzzy
+msgid "Unable to import file"
+msgstr "HATA: Dosya içe aktarılamıyor"
+
+#: src/MainWindow.vala:2021
 msgid "Save File"
 msgstr "Dosyayı Kaydet"
 
-#: src/MainWindow.vala:2116
+#: src/MainWindow.vala:2121
 msgid "Keep Property Sidebar Shown"
 msgstr "Özellik Kenar Çubuğunu Gösterik Tut"
 
-#: src/MainWindow.vala:2131 src/MainWindow.vala:2140
+#: src/MainWindow.vala:2136 src/MainWindow.vala:2145
 msgid "Hide Property Sidebar"
 msgstr "Özellik Kenar Çubuğunu Gizle"
 
-#: src/MainWindow.vala:2456
+#: src/MainWindow.vala:2461
 msgid "File upgrades needed"
 msgstr "Dosya yükseltmeleri gerekli"
 
-#: src/MainWindow.vala:2457
+#: src/MainWindow.vala:2462
 msgid ""
-"All previously opened tabs contain Minder files that need to be upgraded to be edited by this version of Minder.\n"
+"All previously opened tabs contain Minder files that need to be upgraded to "
+"be edited by this version of Minder.\n"
 "\n"
 "Select an upgrade option below."
 msgstr ""
-"Daha önce açılan tüm sekmeler, bu Minder sürümüyle düzenlenebilmeleri için yükseltilmesi gereken Minder dosyaları içeriyor.\n"
+"Daha önce açılan tüm sekmeler, bu Minder sürümüyle düzenlenebilmeleri için "
+"yükseltilmesi gereken Minder dosyaları içeriyor.\n"
 "\n"
 "Aşağıdan bir yükseltme seçeneği seçin."
 
-#: src/MainWindow.vala:2462
+#: src/MainWindow.vala:2467
 msgid "Quit Minder"
 msgstr "Minder'dan Çık"
 
-#: src/MainWindow.vala:2482
+#: src/MainWindow.vala:2487
 msgid "Detail"
 msgstr "Ayrıntı"
 
-#: src/MainWindow.vala:2490
-msgid "<small>Upgrades each Minder file which had a tab opened for it in the last Minder session.  This action is irreversible as older versions of Minder cannot read the upgraded format.</small>"
-msgstr "<small>Son Minder oturumunda sekmesi açılmış her Minder dosyasını yükseltir.  Minder'ın eski sürümleri yükseltilmiş biçimi okuyamadığından bu işlem geri alınamaz.</small>"
-
-#: src/MainWindow.vala:2491
-msgid "<small>Upgrades each Minder file which had a tab opened for it in the last Minder session, but saves a copy of the older, original file in its original directory.</small>"
-msgstr "<small>Son Minder oturumunda sekmesi açılmış her Minder dosyasını yükseltir, ancak eski orijinal dosyanın bir kopyasını özgün dizininde saklar.</small>"
-
-#: src/MainWindow.vala:2492
-msgid "<small>Leaves each Minder file in the original format, but opens each tab as read-only.  Read-only mindmaps can be viewed but cannot be changed.  To change a read-only mindmap, you can use the 'Save As' button in the header bar to write it to the newer format.</small>"
+#: src/MainWindow.vala:2495
+msgid ""
+"<small>Upgrades each Minder file which had a tab opened for it in the last "
+"Minder session.  This action is irreversible as older versions of Minder "
+"cannot read the upgraded format.</small>"
 msgstr ""
-"<small>Her Minder dosyasını özgün biçiminde bırakır, ancak her sekmeyi salt okunur olarak açar.  Salt okunur zihin haritaları görüntülenebilir ancak değiştirilemez.  Salt okunur bir zihin haritasını değiştirmek için üst çubuktaki 'Farklı Kaydet' düğmesini kullanarak daha yeni biçime yazabilirsiniz.</small>"
+"<small>Son Minder oturumunda sekmesi açılmış her Minder dosyasını "
+"yükseltir.  Minder'ın eski sürümleri yükseltilmiş biçimi okuyamadığından bu "
+"işlem geri alınamaz.</small>"
 
-#: src/MainWindow.vala:2499
+#: src/MainWindow.vala:2496
+msgid ""
+"<small>Upgrades each Minder file which had a tab opened for it in the last "
+"Minder session, but saves a copy of the older, original file in its original "
+"directory.</small>"
+msgstr ""
+"<small>Son Minder oturumunda sekmesi açılmış her Minder dosyasını yükseltir, "
+"ancak eski orijinal dosyanın bir kopyasını özgün dizininde saklar.</small>"
+
+#: src/MainWindow.vala:2497
+msgid ""
+"<small>Leaves each Minder file in the original format, but opens each tab as "
+"read-only.  Read-only mindmaps can be viewed but cannot be changed.  To "
+"change a read-only mindmap, you can use the 'Save As' button in the header "
+"bar to write it to the newer format.</small>"
+msgstr ""
+"<small>Her Minder dosyasını özgün biçiminde bırakır, ancak her sekmeyi salt "
+"okunur olarak açar.  Salt okunur zihin haritaları görüntülenebilir ancak "
+"değiştirilemez.  Salt okunur bir zihin haritasını değiştirmek için üst "
+"çubuktaki 'Farklı Kaydet' düğmesini kullanarak daha yeni biçime "
+"yazabilirsiniz.</small>"
+
+#: src/MainWindow.vala:2504
 msgid "Use the selected option when future older Minder files are opened"
 msgstr "Gelecekte eski Minder dosyaları açıldığında seçili seçeneği kullan"
 
-#: src/MainWindow.vala:2524
+#: src/MainWindow.vala:2529
 msgid "Upgrades Needed"
 msgstr "Yükseltmeler Gerekli"
 
@@ -1899,6 +1996,10 @@ msgstr "Tüm düğümleri aç"
 msgid "Unfold All Nodes"
 msgstr "Tüm Düğümleri Aç"
 
+#: src/MapModel.vala:2944
+msgid "connection endpoint change"
+msgstr "bağlantı uç noktası değişimi"
+
 #: src/MindMap.vala:423
 msgid "Main Idea"
 msgstr "Ana Fikir"
@@ -1924,50 +2025,53 @@ msgid "Sequence"
 msgstr "Sıra"
 
 #: src/NodeInspector.vala:176
-msgid "When set, automatically numbers child nodes and displays them as a sequence."
-msgstr "Ayarlandığında alt düğümleri otomatik olarak numaralandırır ve sıra olarak gösterir."
+msgid ""
+"When set, automatically numbers child nodes and displays them as a sequence."
+msgstr ""
+"Ayarlandığında alt düğümleri otomatik olarak numaralandırır ve sıra olarak "
+"gösterir."
 
 #: src/NodeInspector.vala:209
 msgid "Select Link Color"
 msgstr "Bağlantı Rengini Seç"
 
-#: src/NodeInspector.vala:238
+#: src/NodeInspector.vala:239
 msgid "Override Color"
 msgstr "Rengi Geçersiz Kıl"
 
-#: src/NodeInspector.vala:262
+#: src/NodeInspector.vala:263
 msgid "Select Root Color"
 msgstr "Kök Rengini Seç"
 
-#: src/NodeInspector.vala:360 src/NodeInspector.vala:384
+#: src/NodeInspector.vala:362 src/NodeInspector.vala:386
 msgid "Image"
 msgstr "Görüntü"
 
-#: src/NodeInspector.vala:366 src/NodeMenu.vala:71
+#: src/NodeInspector.vala:368 src/NodeMenu.vala:71
 msgid "Add Image…"
 msgstr "Görüntü Ekle…"
 
-#: src/NodeInspector.vala:393 src/Shortcuts.vala:831
+#: src/NodeInspector.vala:395 src/Shortcuts.vala:831
 msgid "Edit Image"
 msgstr "Görüntüyü Düzenle"
 
-#: src/NodeInspector.vala:410
+#: src/NodeInspector.vala:412
 msgid "Resizable"
 msgstr "Yeniden Boyutlandırılabilir"
 
-#: src/NodeInspector.vala:500
+#: src/NodeInspector.vala:502
 msgid "Copy Node To Clipboard"
 msgstr "Düğümü Panoya Kopyala"
 
-#: src/NodeInspector.vala:505
+#: src/NodeInspector.vala:507
 msgid "Cut Node To Clipboard"
 msgstr "Düğümü Panoya Kes"
 
-#: src/NodeInspector.vala:511
+#: src/NodeInspector.vala:513
 msgid "Detach Node"
 msgstr "Düğümü Ayır"
 
-#: src/NodeInspector.vala:517
+#: src/NodeInspector.vala:519
 msgid "Delete Node"
 msgstr "Düğümü Sil"
 
@@ -2317,24 +2421,36 @@ msgid "Create new node from edit mode"
 msgstr "Düzenleme modundan yeni düğüm oluştur"
 
 #: src/Preferences.vala:122
-msgid "Specifies if we should create a new node directly from edit mode if Return or Tab is pressed."
-msgstr "Return veya Tab'a basıldığında düzenleme modundan doğrudan yeni düğüm oluşturulup oluşturulmayacağını belirtir."
+msgid ""
+"Specifies if we should create a new node directly from edit mode if Return "
+"or Tab is pressed."
+msgstr ""
+"Return veya Tab'a basıldığında düzenleme modundan doğrudan yeni düğüm "
+"oluşturulup oluşturulmayacağını belirtir."
 
 #: src/Preferences.vala:125
 msgid "Newly attached nodes get style from parent"
 msgstr "Yeni bağlanan düğümler stili üst öğeden alır"
 
 #: src/Preferences.vala:127
-msgid "Specifies if a node is attached to a new parent, whether its style should come from the new parent or its new siblings"
-msgstr "Bir düğüm yeni bir üst öğeye bağlandığında stilinin yeni üst öğeden mi yoksa yeni kardeşlerinden mi geleceğini belirtir"
+msgid ""
+"Specifies if a node is attached to a new parent, whether its style should "
+"come from the new parent or its new siblings"
+msgstr ""
+"Bir düğüm yeni bir üst öğeye bağlandığında stilinin yeni üst öğeden mi yoksa "
+"yeni kardeşlerinden mi geleceğini belirtir"
 
 #: src/Preferences.vala:130
 msgid "Automatically make embedded URLs into links"
 msgstr "Gömülü URL'leri otomatik olarak bağlantıya dönüştür"
 
 #: src/Preferences.vala:132
-msgid "Specifies if embedded URLs found in node titles should be automatically highlighted."
-msgstr "Düğüm başlıklarında bulunan gömülü URL'lerin otomatik olarak vurgulanıp vurgulanmayacağını belirtir."
+msgid ""
+"Specifies if embedded URLs found in node titles should be automatically "
+"highlighted."
+msgstr ""
+"Düğüm başlıklarında bulunan gömülü URL'lerin otomatik olarak vurgulanıp "
+"vurgulanmayacağını belirtir."
 
 #: src/Preferences.vala:135
 msgid "Enable Markdown"
@@ -2345,16 +2461,24 @@ msgid "Enable Unicode input"
 msgstr "Unicode girişini etkinleştir"
 
 #: src/Preferences.vala:141
-msgid "Specifies if Unicode characters can be input using backslash prefixed descriptors (ex. \\pi)"
-msgstr "Unicode karakterlerinin ters eğik çizgi önekli tanımlayıcılarla (ör. \\pi) girilip girilemeyeceğini belirtir"
+msgid ""
+"Specifies if Unicode characters can be input using backslash prefixed "
+"descriptors (ex. \\pi)"
+msgstr ""
+"Unicode karakterlerinin ters eğik çizgi önekli tanımlayıcılarla (ör. \\pi) "
+"girilip girilemeyeceğini belirtir"
 
 #: src/Preferences.vala:144
 msgid "Create connection title on creation"
 msgstr "Oluştururken bağlantı başlığı oluştur"
 
 #: src/Preferences.vala:146
-msgid "Specifies if the connection title will be added and put into edit mode immediately after the connection is made."
-msgstr "Bağlantı yapıldıktan hemen sonra bağlantı başlığının eklenip düzenleme moduna alınıp alınmayacağını belirtir."
+msgid ""
+"Specifies if the connection title will be added and put into edit mode "
+"immediately after the connection is made."
+msgstr ""
+"Bağlantı yapıldıktan hemen sonra bağlantı başlığının eklenip düzenleme "
+"moduna alınıp alınmayacağını belirtir."
 
 #: src/Preferences.vala:149
 msgid "Select items on mouse hover"
@@ -2369,8 +2493,11 @@ msgid "Rotate main branch link colors"
 msgstr "Ana dal bağlantı renklerini döndür"
 
 #: src/Preferences.vala:156
-msgid "If enabled, causes a new color to be used whenever a main branch is created"
-msgstr "Etkinleştirilirse, her ana dal oluşturulduğunda yeni bir renk kullanılmasını sağlar"
+msgid ""
+"If enabled, causes a new color to be used whenever a main branch is created"
+msgstr ""
+"Etkinleştirilirse, her ana dal oluşturulduğunda yeni bir renk kullanılmasını "
+"sağlar"
 
 #: src/Preferences.vala:159
 msgid "Keep backup files after saving"
@@ -2378,9 +2505,16 @@ msgstr "Kaydettikten sonra yedek dosyaları sakla"
 
 #: src/Preferences.vala:161
 msgid ""
-"Backup files are created prior to saving.  If enabled, the backup file is retained but is not used when re-opening the file.  If disabled, the backup file is removed after save and used on re-opening file if it exists.  Backup files are hidden in the same directory as the original with a .bak extension."
+"Backup files are created prior to saving.  If enabled, the backup file is "
+"retained but is not used when re-opening the file.  If disabled, the backup "
+"file is removed after save and used on re-opening file if it exists.  Backup "
+"files are hidden in the same directory as the original with a .bak extension."
 msgstr ""
-"Yedek dosyalar kaydetmeden önce oluşturulur.  Etkinleştirilirse yedek dosya saklanır ancak dosya yeniden açılırken kullanılmaz.  Devre dışı bırakılırsa yedek dosya kaydettikten sonra kaldırılır ve varsa dosya yeniden açılırken kullanılır.  Yedek dosyalar orijinalle aynı dizinde .bak uzantısıyla gizlenir."
+"Yedek dosyalar kaydetmeden önce oluşturulur.  Etkinleştirilirse yedek dosya "
+"saklanır ancak dosya yeniden açılırken kullanılmaz.  Devre dışı bırakılırsa "
+"yedek dosya kaydettikten sonra kaldırılır ve varsa dosya yeniden açılırken "
+"kullanılır.  Yedek dosyalar orijinalle aynı dizinde .bak uzantısıyla "
+"gizlenir."
 
 #: src/Preferences.vala:164
 msgid "Show release notes on application startup after upgrading"
@@ -2391,8 +2525,13 @@ msgid "Default theme"
 msgstr "Varsayılan tema"
 
 #: src/Preferences.vala:193
-msgid "Sets the default theme to use for newly created mindmaps (use Map sidebar panel to make immediate changes)."
-msgstr "Yeni oluşturulan zihin haritaları için kullanılacak varsayılan temayı ayarlar (anında değişiklik yapmak için Harita kenar çubuğu panelini kullanın)."
+msgid ""
+"Sets the default theme to use for newly created mindmaps (use Map sidebar "
+"panel to make immediate changes)."
+msgstr ""
+"Yeni oluşturulan zihin haritaları için kullanılacak varsayılan temayı "
+"ayarlar (anında değişiklik yapmak için Harita kenar çubuğu panelini "
+"kullanın)."
 
 #: src/Preferences.vala:196
 msgid "Enable mindmap animations"
@@ -2407,8 +2546,12 @@ msgid "Text field font size"
 msgstr "Metin alanı yazı tipi boyutu"
 
 #: src/Preferences.vala:207
-msgid "Specifies the custom font size to use in text editing fields (i.e, quick entry or notes field)."
-msgstr "Metin düzenleme alanlarında (ör. hızlı giriş veya notlar alanı) kullanılacak özel yazı tipi boyutunu belirtir."
+msgid ""
+"Specifies the custom font size to use in text editing fields (i.e, quick "
+"entry or notes field)."
+msgstr ""
+"Metin düzenleme alanlarında (ör. hızlı giriş veya notlar alanı) kullanılacak "
+"özel yazı tipi boyutunu belirtir."
 
 #: src/Preferences.vala:210
 msgid "Colorize note fields"
@@ -2420,15 +2563,19 @@ msgstr "Varsayılan genel stil"
 
 #: src/Preferences.vala:216
 msgid "Specifies the global style to use for newly created mindmaps."
-msgstr "Yeni oluşturulan zihin haritaları için kullanılacak genel stili belirtir."
+msgstr ""
+"Yeni oluşturulan zihin haritaları için kullanılacak genel stili belirtir."
 
 #: src/Preferences.vala:239
 msgid "Tags in this list will be the starting list of tags for new mindmaps."
-msgstr "Bu listedeki etiketler yeni zihin haritaları için başlangıç etiket listesi olacaktır."
+msgstr ""
+"Bu listedeki etiketler yeni zihin haritaları için başlangıç etiket listesi "
+"olacaktır."
 
 #: src/Preferences.vala:340
 msgid "Double-click to edit shortcut.  Select + Delete to remove shortcut."
-msgstr "Kısayolu düzenlemek için çift tıklayın.  Kısayolu kaldırmak için Seç + Sil."
+msgstr ""
+"Kısayolu düzenlemek için çift tıklayın.  Kısayolu kaldırmak için Seç + Sil."
 
 #: src/Preferences.vala:341
 msgid "Escape to cancel.  Press key combination to set."
@@ -2456,7 +2603,8 @@ msgstr "Dosya yükseltmesi gerektiğinde yükseltme iletişim kutusunu göster"
 
 #: src/Preferences.vala:484
 msgid "Show temporary directory containing current mindmap in map sidebar"
-msgstr "Geçerli zihin haritasını içeren geçici dizini harita kenar çubuğunda göster"
+msgstr ""
+"Geçerli zihin haritasını içeren geçici dizini harita kenar çubuğunda göster"
 
 #: src/Preferences.vala:494
 msgid "Default file upgrade action"
@@ -2509,32 +2657,52 @@ msgid "Help for inputting node information:"
 msgstr "Düğüm bilgisi girme yardımı:"
 
 #: src/QuickEntry.vala:88
-msgid "Each line of text describes either the title of a node or note information for a node."
-msgstr "Her metin satırı bir düğümün başlığını veya bir düğüm için not bilgisini açıklar."
+msgid ""
+"Each line of text describes either the title of a node or note information "
+"for a node."
+msgstr ""
+"Her metin satırı bir düğümün başlığını veya bir düğüm için not bilgisini "
+"açıklar."
 
 #: src/QuickEntry.vala:90
 msgid "Creates a child node of the previous node."
 msgstr "Önceki düğümün bir alt düğümünü oluşturur."
 
 #: src/QuickEntry.vala:92
-msgid "If this character is the first non-whitespace character, makes a new root node from the title that follows."
-msgstr "Bu karakter ilk boşluk olmayan karakterse, ardından gelen başlıktan yeni bir kök düğüm oluşturur."
+msgid ""
+"If this character is the first non-whitespace character, makes a new root "
+"node from the title that follows."
+msgstr ""
+"Bu karakter ilk boşluk olmayan karakterse, ardından gelen başlıktan yeni bir "
+"kök düğüm oluşturur."
 
 #: src/QuickEntry.vala:94
-msgid "If this character is the first non-whitespace character, make a new node from the title that follows."
-msgstr "Bu karakter ilk boşluk olmayan karakterse, ardından gelen başlıktan yeni bir düğüm oluşturur."
+msgid ""
+"If this character is the first non-whitespace character, make a new node "
+"from the title that follows."
+msgstr ""
+"Bu karakter ilk boşluk olmayan karakterse, ardından gelen başlıktan yeni bir "
+"düğüm oluşturur."
 
 #: src/QuickEntry.vala:96
-msgid "If this character is the first non-whitespace character, the following line is appended to the previous node's note."
-msgstr "Bu karakter ilk boşluk olmayan karakterse, sonraki satır önceki düğümün notuna eklenir."
+msgid ""
+"If this character is the first non-whitespace character, the following line "
+"is appended to the previous node's note."
+msgstr ""
+"Bu karakter ilk boşluk olmayan karakterse, sonraki satır önceki düğümün "
+"notuna eklenir."
 
 #: src/QuickEntry.vala:97
 msgid "URI"
 msgstr "URI"
 
 #: src/QuickEntry.vala:98
-msgid "If this character is the first non-whitespace character, adds an image from the URI to the previous node"
-msgstr "Bu karakter ilk boşluk olmayan karakterse, URI'deki görüntüyü önceki düğüme ekler"
+msgid ""
+"If this character is the first non-whitespace character, adds an image from "
+"the URI to the previous node"
+msgstr ""
+"Bu karakter ilk boşluk olmayan karakterse, URI'deki görüntüyü önceki düğüme "
+"ekler"
 
 #: src/QuickEntry.vala:100
 msgid "If this follows *, + or -, the node is made an uncompleted task."
@@ -2722,8 +2890,12 @@ msgid "Remove Custom Sticker"
 msgstr "Özel Çıkartmayı Kaldır"
 
 #: src/StickerInspector.vala:77
-msgid "Drag and drop sticker onto a node or anywhere else in the map to add a sticker."
-msgstr "Çıkartma eklemek için çıkartmayı bir düğümün veya haritanın herhangi bir yerinin üzerine sürükleyip bırakın."
+msgid ""
+"Drag and drop sticker onto a node or anywhere else in the map to add a "
+"sticker."
+msgstr ""
+"Çıkartma eklemek için çıkartmayı bir düğümün veya haritanın herhangi bir "
+"yerinin üzerine sürükleyip bırakın."
 
 #: src/StickerInspector.vala:84
 msgid "Search Stickers"
@@ -3749,11 +3921,13 @@ msgstr "Yukarı"
 msgid "Right up"
 msgstr "Sağ yukarı"
 
-#: src/StickerSet.vala:290 src/StyleInspector.vala:1043 src/StyleInspector.vala:1475 src/StyleInspector.vala:1640
+#: src/StickerSet.vala:290 src/StyleInspector.vala:1043
+#: src/StyleInspector.vala:1475 src/StyleInspector.vala:1640
 msgid "Left"
 msgstr "Sol"
 
-#: src/StickerSet.vala:291 src/StyleInspector.vala:1045 src/StyleInspector.vala:1477 src/StyleInspector.vala:1642
+#: src/StickerSet.vala:291 src/StyleInspector.vala:1045
+#: src/StyleInspector.vala:1477 src/StyleInspector.vala:1642
 msgid "Right"
 msgstr "Sağ"
 
@@ -4019,8 +4193,12 @@ msgstr "Tercihlerdeki varsayılan genel stil silindi"
 
 #: src/StyleInspector.vala:244
 #, c-format
-msgid "The default global style '%s' was deleted.  Setting default global style in preferences to use the default Minder global style."
-msgstr "Varsayılan genel stil '%s' silindi.  Tercihlerdeki varsayılan genel stil, varsayılan Minder genel stilini kullanacak şekilde ayarlanıyor."
+msgid ""
+"The default global style '%s' was deleted.  Setting default global style in "
+"preferences to use the default Minder global style."
+msgstr ""
+"Varsayılan genel stil '%s' silindi.  Tercihlerdeki varsayılan genel stil, "
+"varsayılan Minder genel stilini kullanacak şekilde ayarlanıyor."
 
 #: src/StyleInspector.vala:270
 msgid "Changes affect:"
@@ -4094,7 +4272,8 @@ msgstr ""
 "Düğüm kenarlığı kare, yuvarlatılmış veya hap şeklindeyken\n"
 "düğümü renkle doldurur"
 
-#: src/StyleInspector.vala:941 src/StyleInspector.vala:1372 src/StyleInspector.vala:1671
+#: src/StyleInspector.vala:941 src/StyleInspector.vala:1372
+#: src/StyleInspector.vala:1671
 msgid "Padding"
 msgstr "İç Boşluk"
 
@@ -4102,11 +4281,13 @@ msgstr "İç Boşluk"
 msgid "Font"
 msgstr "Yazı Tipi"
 
-#: src/StyleInspector.vala:1032 src/StyleInspector.vala:1464 src/StyleInspector.vala:1629
+#: src/StyleInspector.vala:1032 src/StyleInspector.vala:1464
+#: src/StyleInspector.vala:1629
 msgid "Text Alignment"
 msgstr "Metin Hizalama"
 
-#: src/StyleInspector.vala:1044 src/StyleInspector.vala:1476 src/StyleInspector.vala:1641
+#: src/StyleInspector.vala:1044 src/StyleInspector.vala:1476
+#: src/StyleInspector.vala:1641
 msgid "Center"
 msgstr "Ortala"
 
@@ -4311,12 +4492,20 @@ msgid "Click to change tag color"
 msgstr "Etiket rengini değiştirmek için tıklayın"
 
 #: src/TagEditor.vala:76
-msgid "Click to add/remove tag to selected node(s).  Click + Delete to remove node from tag list.  Double-click to rename tag."
-msgstr "Seçili düğüm(ler)e etiket eklemek/kaldırmak için tıklayın.  Düğümü etiket listesinden kaldırmak için Tıkla + Sil.  Etiketi yeniden adlandırmak için çift tıklayın."
+msgid ""
+"Click to add/remove tag to selected node(s).  Click + Delete to remove node "
+"from tag list.  Double-click to rename tag."
+msgstr ""
+"Seçili düğüm(ler)e etiket eklemek/kaldırmak için tıklayın.  Düğümü etiket "
+"listesinden kaldırmak için Tıkla + Sil.  Etiketi yeniden adlandırmak için "
+"çift tıklayın."
 
 #: src/TagEditor.vala:77
-msgid "Click + Delete to remove node from tag list.  Double-click to rename tag."
-msgstr "Düğümü etiket listesinden kaldırmak için Tıkla + Sil.  Etiketi yeniden adlandırmak için çift tıklayın."
+msgid ""
+"Click + Delete to remove node from tag list.  Double-click to rename tag."
+msgstr ""
+"Düğümü etiket listesinden kaldırmak için Tıkla + Sil.  Etiketi yeniden "
+"adlandırmak için çift tıklayın."
 
 #: src/TagEditor.vala:85
 msgid "Enter tag name"
@@ -4344,8 +4533,12 @@ msgid "Add Tag"
 msgstr "Etiket Ekle"
 
 #: src/TagInspector.vala:40
-msgid "Create, delete, edit mindmap tags.  Add or remove tags in selected node(s).  Highlight tagged nodes in map."
-msgstr "Zihin haritası etiketleri oluşturun, silin, düzenleyin.  Seçili düğüm(ler)de etiket ekleyin veya kaldırın.  Etiketli düğümleri haritada vurgulayın."
+msgid ""
+"Create, delete, edit mindmap tags.  Add or remove tags in selected node(s).  "
+"Highlight tagged nodes in map."
+msgstr ""
+"Zihin haritası etiketleri oluşturun, silin, düzenleyin.  Seçili düğüm(ler)de "
+"etiket ekleyin veya kaldırın.  Etiketli düğümleri haritada vurgulayın."
 
 #: src/TagInspector.vala:69
 msgid "Highlight Mode"
@@ -4542,11 +4735,11 @@ msgstr "Tema silinsin mi?"
 msgid "This operation cannot be undone."
 msgstr "Bu işlem geri alınamaz."
 
-#: src/ThemeEditor.vala:261 src/Utils.vala:507
+#: src/ThemeEditor.vala:261 src/Utils.vala:541
 msgid "No"
 msgstr "Hayır"
 
-#: src/ThemeEditor.vala:264 src/Utils.vala:510
+#: src/ThemeEditor.vala:264 src/Utils.vala:544
 msgid "Yes"
 msgstr "Evet"
 
@@ -4670,7 +4863,8 @@ msgstr "grupları kaldırma"
 msgid "add parent node"
 msgstr "üst düğüm ekleme"
 
-#: src/undo_actions/UndoNodeAttach.vala:43 src/undo_actions/UndoNodeAttach.vala:62
+#: src/undo_actions/UndoNodeAttach.vala:43
+#: src/undo_actions/UndoNodeAttach.vala:62
 msgid "attach node"
 msgstr "düğüm bağlama"
 
@@ -4694,7 +4888,8 @@ msgstr "düğüm silme"
 msgid "detach node"
 msgstr "düğüm ayırma"
 
-#: src/undo_actions/UndoNodeFolds.vala:31 src/undo_actions/UndoNodeFolds.vala:36
+#: src/undo_actions/UndoNodeFolds.vala:31
+#: src/undo_actions/UndoNodeFolds.vala:36
 msgid "node fold changes"
 msgstr "düğüm katlama değişimleri"
 
@@ -4738,7 +4933,8 @@ msgstr "düğüm notu değişimi"
 msgid "paste node"
 msgstr "düğüm yapıştırma"
 
-#: src/undo_actions/UndoNodeReparentLinkColor.vala:33 src/undo_actions/UndoNodesReparentLinkColor.vala:34
+#: src/undo_actions/UndoNodeReparentLinkColor.vala:33
+#: src/undo_actions/UndoNodesReparentLinkColor.vala:34
 msgid "node link color reparent"
 msgstr "düğüm bağlantı rengi yeniden üst öğeye bağlama"
 
@@ -4854,7 +5050,8 @@ msgstr "düğüm görevi değişimleri"
 msgid "reparent node"
 msgstr "düğümü yeniden üst öğeye bağlama"
 
-#: src/undo_actions/UndoStickerAdd.vala:31 src/undo_actions/UndoStickerMove.vala:33
+#: src/undo_actions/UndoStickerAdd.vala:31
+#: src/undo_actions/UndoStickerMove.vala:33
 msgid "add sticker"
 msgstr "çıkartma ekleme"
 
@@ -4894,7 +5091,8 @@ msgstr "biçimlendirmeyi temizleme"
 msgid "text deletion"
 msgstr "metin silme"
 
-#: src/undo_actions/UndoTextInsert.vala:30 src/undo_actions/UndoTextMultiInsert.vala:34
+#: src/undo_actions/UndoTextInsert.vala:30
+#: src/undo_actions/UndoTextMultiInsert.vala:34
 msgid "text insertion"
 msgstr "metin ekleme"
 
@@ -4922,7 +5120,7 @@ msgstr "Yinele "
 msgid "URL"
 msgstr "URL"
 
-#: src/Utils.vala:183
+#: src/Utils.vala:217
 #, c-format
 msgid "error: %s\n"
 msgstr "hata: %s\n"

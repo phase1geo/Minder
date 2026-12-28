@@ -94,6 +94,7 @@
           <li>Removed webkit dependency from meson.build.</li>
           <li>Updated Italian translation (thanks to @albanobattistella).</li>
           <li>Added message dialogs to UI for import, open, save and export errors.</li>
+          <li>Changed message in current tab to use line wrapping to allow sidebar width to be minimized.</li>
         </ul>
         <p>Bug Fixes</p>
         <ul>
