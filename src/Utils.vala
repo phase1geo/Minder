@@ -25,7 +25,41 @@ using Cairo;
 
 public delegate void ConfirmationDialogFunc();
 
+[CCode (cname = "backtrace", cheader_filename = "execinfo.h")]
+private extern int c_backtrace( void** buffer, int size );
+
+[CCode (cname = "backtrace_symbols", cheader_filename = "execinfo.h")]
+private extern char** c_backtrace_symbols( void** buffer, int size );
+
 public class Utils {
+
+  private const int MAX_FRAMES = 64;
+
+  //-------------------------------------------------------------
+  // Writes the current call stack to stderr
+  public static void print_stack_trace() {
+    void*[] buffer  = new void*[MAX_FRAMES];
+    int     count   = c_backtrace( buffer, buffer.length );
+    char**  symbols = c_backtrace_symbols( buffer, count );
+
+    if( symbols == null ) {
+      stderr.printf( "Unable to get the call stack\n" );
+      return;
+    }
+
+    stderr.printf( "Call stack:\n" );
+
+    // Start at 1 to skip this method's own frame
+    for( int i=1; i<count; i++ ) {
+      unowned string line = (string)symbols[i];
+      stderr.printf( "  #%d %s\n", (i - 1), line );
+    }
+
+    // Only the array is freed, not the individual strings
+    GLib.free( symbols );
+
+  }
+
 
   //-------------------------------------------------------------
   // Determines if we are executing this within the Pantheon desktop.

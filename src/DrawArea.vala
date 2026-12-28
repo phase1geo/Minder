@@ -763,10 +763,10 @@ public class DrawArea : Gtk.DrawingArea {
     var match_conn = _map.model.get_connection_at_position( scaled_x, scaled_y, out component );
     if( (match_conn != null) && component.is_connection_handle() && (match_conn.mode == ConnMode.SELECTED) ) {
       if( _map.editable ) {
+        _last_connection = new Connection.from_connection( _map, match_conn );
         if( component == MapItemComponent.DRAG_HANDLE ) {
           _map.model.set_connection_mode( match_conn, ConnMode.ADJUSTING );
         } else {
-          _last_connection = new Connection.from_connection( _map, match_conn );
           match_conn.disconnect_from_node( component == MapItemComponent.FROM_HANDLE );
         }
       }
@@ -1762,21 +1762,18 @@ public class DrawArea : Gtk.DrawingArea {
           _map.model.end_link( _map.model.attach_node );
         } else {
           _map.model.end_connection( _map.model.attach_node );
-          if( _last_connection != null ) {
-            _map.add_undo( new UndoConnectionChange( _( "connection endpoint change" ), _last_connection, current_conn ) );
-          }
         }
         _last_connection = null;
 
       // If we were dragging the connection midpoint, change the connection mode to SELECTED
       } else if( current_conn.mode == ConnMode.ADJUSTING ) {
-        _map.add_undo( new UndoConnectionChange( _( "connection drag" ), _last_connection, current_conn ) );
+        _map.add_undo( new UndoConnectionChange( _map, _( "connection drag" ), _last_connection, current_conn ) );
         _map.selected.set_current_connection( current_conn );
         _map.auto_save();
 
       // If we were dragging a connection end and failed to attach it to a node, return the connection to where it was prior to the drag
       } else if( _last_connection != null ) {
-        current_conn.copy( _map, _last_connection );
+        current_conn.restore( _map, _last_connection );
         _last_connection = null;
       }
 

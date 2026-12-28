@@ -229,6 +229,49 @@ public class Connection : Object {
   }
 
   //-------------------------------------------------------------
+  // Restores this connection to the given connection state.
+  public void restore( MindMap map, Connection state ) {
+
+    if( _from_node != null ) {
+      disconnect_node( _from_node );
+    }
+    if( _to_node != null ) {
+      disconnect_node( _to_node );
+    }
+
+    // Remember how far the drag handle was from the midpoint
+    double fx, fy, tx, ty, dx, dy;
+    state._curve.get_point( 0, out fx, out fy );
+    state._curve.get_point( 2, out tx, out ty );
+    state._curve.get_drag_point( out dx, out dy );
+    var offx = dx - ((fx + tx) / 2);
+    var offy = dy - ((fy + ty) / 2);
+
+    copy( map, state );
+    connect_node( _from_node );
+    connect_node( _to_node );
+
+    // Recompute the endpoints from the current node positions
+    double x, y, w, h;
+    _from_node.node_bbox( out x, out y, out w, out h );
+    fx = x + (w / 2);
+    fy = y + (h / 2);
+    _to_node.node_bbox( out x, out y, out w, out h );
+    tx = x + (w / 2);
+    ty = y + (h / 2);
+    _curve.set_point( 0, fx, fy );
+    _curve.set_point( 2, tx, ty );
+
+    // This also repositions the title
+    set_drag_handle( ((fx + tx) / 2) + offx, ((fy + ty) / 2) + offy );
+    set_connect_point( _from_node );
+    set_connect_point( _to_node );
+
+    mode = ConnMode.SELECTED;
+
+  }
+
+  //-------------------------------------------------------------
   // Returns the width of the embedded sticker (if it exists).
   private int sticker_width( bool add_padding ) {
     var padding = add_padding ? (style.connection_padding ?? 0) : 0;
@@ -1106,6 +1149,23 @@ public class Connection : Object {
     }
 
     return( snapshot.free_to_paintable( null ) );
+
+  }
+
+  public string to_string() {
+
+    var str = "";
+
+    if( _title != null ) {
+      str = _title.text.text + ", ";
+    }
+
+    str += "from: %s, to: %s".printf(
+      ((_from_node == null) ? "null" : _from_node.name.text.text),
+      ((_to_node   == null) ? "null" : _to_node.name.text.text)
+    );
+
+    return( str );
 
   }
 

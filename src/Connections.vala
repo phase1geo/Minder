@@ -48,21 +48,24 @@ public class Connections {
   //-------------------------------------------------------------
   // Adds the given connection being sure not to add a connection
   // that already exists.
-  public void add_connection( Connection conn ) {
+  public bool add_connection( Connection conn ) {
     for( int i=0; i<_connections.length; i++ ) {
       if( _connections.index( i ) == conn ) {
-        return;
+        return( false );
       }
     }
     _connections.append_val( conn );
+    return( true );
   }
 
   //-------------------------------------------------------------
   // Adds an array of connections.
-  public void add_connections( Array<Connection> conns ) {
+  public bool add_connections( Array<Connection> conns ) {
+    bool retval = false;
     for( int i=0; i<conns.length; i++ ) {
-      add_connection( conns.index( i ) );
+      retval |= add_connection( conns.index( i ) );
     }
+    return( retval );
   }
 
   //-------------------------------------------------------------
@@ -87,6 +90,10 @@ public class Connections {
     for( int i=0; i<conns.length; i++ ) {
       remove_connection( conns.index( i ), disconnect );
     }
+  }
+
+  public void replace_connection( Connection old_conn, Connection new_conn ) {
+
   }
 
   //-------------------------------------------------------------
