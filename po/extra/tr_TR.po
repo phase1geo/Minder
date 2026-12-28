@@ -1,0 +1,3155 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the extra package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: extra\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-19 00:47-0600\n"
+"PO-Revision-Date: 2026-12-28 19:21+0300\n"
+"Last-Translator: \n"
+"Language-Team: Ümit Solmaz\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 3.10\n"
+
+#: data/io.github.phase1geo.minder.desktop.in:3 data/io.github.phase1geo.minder.appdata.xml.in:7
+msgid "Minder"
+msgstr "Minder"
+
+#: data/io.github.phase1geo.minder.desktop.in:4
+msgid "Mind-mapper"
+msgstr "Zihin-haritalayıcı"
+
+#: data/io.github.phase1geo.minder.desktop.in:5 data/io.github.phase1geo.minder.appdata.xml.in:8
+msgid "Create, develop and visualize your ideas"
+msgstr "Fikirlerinizi oluşturun, geliştirin ve görselleştirin"
+
+#: data/io.github.phase1geo.minder.desktop.in:14
+msgid "Mind;Mapping;"
+msgstr "Zihin;Haritalama;"
+
+#: data/io.github.phase1geo.minder.desktop.in:18
+msgid "New Document"
+msgstr "Yeni Belge"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:10
+msgid ""
+"Use the power of mind-mapping to make your ideas come to life. Minder provides a mindmap creation and "
+"exploration environment that focuses on a clean interface with smooth animations and rich, expressive "
+"elements to help capture and organize your ideas quickly and stay in the your flow."
+msgstr ""
+"Fikirlerinizi hayata geçirmek için zihin haritalamanın gücünü kullanın. Minder, temiz bir arayüze, akıcı "
+"animasyonlara ve fikirlerinizi hızlıca yakalayıp düzenlemenize ve akışınızda kalmanıza yardımcı olacak "
+"zengin, anlamlı öğelere odaklanan bir zihin haritası oluşturma ve keşfetme ortamı sunar."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:16
+msgid "Quickly create visual mind-maps using the keyboard and automatic layout."
+msgstr "Klavye ve otomatik düzen ile hızlıca görsel zihin haritaları oluşturun."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:17
+msgid "Choose from many tree layout choices."
+msgstr "Birçok ağaç düzeni seçeneğinden birini seçin."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:18
+msgid "Support for Markdown formatting."
+msgstr "Markdown biçimlendirmesi desteği."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:19
+msgid "Support for insertion of Unicode characters."
+msgstr "Unicode karakterlerinin eklenmesi desteği."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:20
+msgid "Add notes, tasks, images, formulas and tables to your nodes."
+msgstr "Düğümlerinize notlar, görevler, resimler, formüller ve tablolar ekleyin."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:21
+msgid "Add node-to-node connections with optional text and notes."
+msgstr "İsteğe bağlı metin ve notlarla düğümden düğüme bağlantılar ekleyin."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:22
+msgid "Stylize nodes, callouts, links and connections to add more meaning and improve readability."
+msgstr ""
+"Düğümleri, çağrı balonlarını, bağlantıları ve bağlantı çizgilerini anlam katmak ve okunabilirliği "
+"artırmak için biçimlendirin."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:23
+msgid "Save and reuse style settings within and across open mindmaps."
+msgstr "Stil ayarlarını açık zihin haritaları içinde ve arasında kaydedin ve yeniden kullanın."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:24
+msgid "Add stickers, tags, callouts and node groups to call out and visibly organize information."
+msgstr ""
+"Bilgileri vurgulamak ve görünür şekilde düzenlemek için çıkartmalar, etiketler, çağrı balonları ve düğüm "
+"grupları ekleyin."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:25
+msgid "Quick search of node and connection titles and notes, including filtering options."
+msgstr "Düğüm ve bağlantı başlıkları ile notlarında hızlı arama, filtreleme seçenekleri dahil."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:26
+msgid "Zoom in or enable focus mode to focus on certain ideas or zoom out to see the bigger picture."
+msgstr ""
+"Belirli fikirlere odaklanmak için yakınlaştırın veya odak modunu etkinleştirin ya da büyük resmi görmek "
+"için uzaklaştırın."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:27
+msgid "Enter focus mode to better view and understand portions of the map."
+msgstr "Haritanın bölümlerini daha iyi görüntülemek ve anlamak için odak moduna girin."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:28
+msgid ""
+"Quickly brainstorm ideas with the brainstorming interface and worry about where those ideas belong in the "
+"mindmap later."
+msgstr ""
+"Beyin fırtınası arayüzüyle hızlıca fikir üretin; bu fikirlerin zihin haritasında nereye ait olduğunu "
+"sonra düşünün."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:30
+msgid "Unlimited undo/redo of any change."
+msgstr "Herhangi bir değişiklik için sınırsız geri al/yinele."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:31
+msgid "Automatically and manual saving supported."
+msgstr "Otomatik ve elle kaydetme desteklenir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:32
+msgid "Colorized node branches."
+msgstr "Renklendirilmiş düğüm dalları."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:33
+msgid "Open multiple mindmaps with the use of tabs."
+msgstr "Sekmeleri kullanarak birden fazla zihin haritası açın."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:34
+msgid "Built-in and customizable theming."
+msgstr "Yerleşik ve özelleştirilebilir temalar."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:35
+msgid "Gorgeous animations."
+msgstr "Muhteşem animasyonlar."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:36
+msgid ""
+"Import from OPML, FreeMind, Freeplane, PlainText/Markdown (formatted), Outliner, Portable Minder, "
+"filesystem and XMind formats."
+msgstr ""
+"OPML, FreeMind, Freeplane, PlainText/Markdown (biçimlendirilmiş), Outliner, Portable Minder, dosya "
+"sistemi ve XMind biçimlerinden içe aktarma."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:38
+msgid ""
+"Export to CSV, FreeMind, Freeplane, JPEG, BMP, SVG, WebP, Markdown, Mermaid, Mermaid Mindmap, OPML, Org-"
+"Mode, Outliner, PDF, PNG, PlainText, filesystem, XMind and yEd formats."
+msgstr ""
+"CSV, FreeMind, Freeplane, JPEG, BMP, SVG, WebP, Markdown, Mermaid, Mermaid Mindmap, OPML, Org-Mode, "
+"Outliner, PDF, PNG, PlainText, dosya sistemi, XMind ve yEd biçimlerine dışa aktarma."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:40
+msgid "Printer support."
+msgstr "Yazıcı desteği."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:49
+msgid "Node/Connection/Group Property Sidebar"
+msgstr "Düğüm/Bağlantı/Grup Özellikleri Kenar Çubuğu"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:53
+msgid "Style Property Sidebar"
+msgstr "Stil Özellikleri Kenar Çubuğu"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:57
+msgid "Tags Property Sidebar"
+msgstr "Etiket Özellikleri Kenar Çubuğu"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:61
+msgid "Sticker Property Sidebar"
+msgstr "Çıkartma Özellikleri Kenar Çubuğu"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:65
+msgid "Map Property Sidebar"
+msgstr "Harita Özellikleri Kenar Çubuğu"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:70
+msgid "Trevor Williams"
+msgstr "Trevor Williams"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:86 data/io.github.phase1geo.minder.appdata.xml.in:104
+#: data/io.github.phase1geo.minder.appdata.xml.in:140 data/io.github.phase1geo.minder.appdata.xml.in:186
+#: data/io.github.phase1geo.minder.appdata.xml.in:245 data/io.github.phase1geo.minder.appdata.xml.in:265
+#: data/io.github.phase1geo.minder.appdata.xml.in:321 data/io.github.phase1geo.minder.appdata.xml.in:390
+#: data/io.github.phase1geo.minder.appdata.xml.in:427 data/io.github.phase1geo.minder.appdata.xml.in:443
+#: data/io.github.phase1geo.minder.appdata.xml.in:461 data/io.github.phase1geo.minder.appdata.xml.in:480
+#: data/io.github.phase1geo.minder.appdata.xml.in:498 data/io.github.phase1geo.minder.appdata.xml.in:565
+#: data/io.github.phase1geo.minder.appdata.xml.in:594 data/io.github.phase1geo.minder.appdata.xml.in:626
+#: data/io.github.phase1geo.minder.appdata.xml.in:688 data/io.github.phase1geo.minder.appdata.xml.in:733
+#: data/io.github.phase1geo.minder.appdata.xml.in:802 data/io.github.phase1geo.minder.appdata.xml.in:823
+#: data/io.github.phase1geo.minder.appdata.xml.in:844 data/io.github.phase1geo.minder.appdata.xml.in:868
+#: data/io.github.phase1geo.minder.appdata.xml.in:932 data/io.github.phase1geo.minder.appdata.xml.in:952
+#: data/io.github.phase1geo.minder.appdata.xml.in:986 data/io.github.phase1geo.minder.appdata.xml.in:1050
+#: data/io.github.phase1geo.minder.appdata.xml.in:1084 data/io.github.phase1geo.minder.appdata.xml.in:1120
+#: data/io.github.phase1geo.minder.appdata.xml.in:1144 data/io.github.phase1geo.minder.appdata.xml.in:1178
+#: data/io.github.phase1geo.minder.appdata.xml.in:1215 data/io.github.phase1geo.minder.appdata.xml.in:1251
+msgid "New"
+msgstr "Yeni"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:88
+msgid "Added undo/redo support for brainstorm operations (add, remove, move to map, clear all)."
+msgstr ""
+"Beyin fırtınası işlemleri için geri al/yinele desteği eklendi (ekle, kaldır, haritaya taşı, tümünü "
+"temizle)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:90 data/io.github.phase1geo.minder.appdata.xml.in:109
+#: data/io.github.phase1geo.minder.appdata.xml.in:155 data/io.github.phase1geo.minder.appdata.xml.in:192
+#: data/io.github.phase1geo.minder.appdata.xml.in:214 data/io.github.phase1geo.minder.appdata.xml.in:232
+#: data/io.github.phase1geo.minder.appdata.xml.in:249 data/io.github.phase1geo.minder.appdata.xml.in:269
+#: data/io.github.phase1geo.minder.appdata.xml.in:284 data/io.github.phase1geo.minder.appdata.xml.in:298
+#: data/io.github.phase1geo.minder.appdata.xml.in:343 data/io.github.phase1geo.minder.appdata.xml.in:397
+#: data/io.github.phase1geo.minder.appdata.xml.in:431 data/io.github.phase1geo.minder.appdata.xml.in:447
+#: data/io.github.phase1geo.minder.appdata.xml.in:466 data/io.github.phase1geo.minder.appdata.xml.in:484
+#: data/io.github.phase1geo.minder.appdata.xml.in:506 data/io.github.phase1geo.minder.appdata.xml.in:529
+#: data/io.github.phase1geo.minder.appdata.xml.in:543 data/io.github.phase1geo.minder.appdata.xml.in:555
+#: data/io.github.phase1geo.minder.appdata.xml.in:570 data/io.github.phase1geo.minder.appdata.xml.in:598
+#: data/io.github.phase1geo.minder.appdata.xml.in:614 data/io.github.phase1geo.minder.appdata.xml.in:643
+#: data/io.github.phase1geo.minder.appdata.xml.in:700 data/io.github.phase1geo.minder.appdata.xml.in:720
+#: data/io.github.phase1geo.minder.appdata.xml.in:742 data/io.github.phase1geo.minder.appdata.xml.in:773
+#: data/io.github.phase1geo.minder.appdata.xml.in:788 data/io.github.phase1geo.minder.appdata.xml.in:807
+#: data/io.github.phase1geo.minder.appdata.xml.in:848 data/io.github.phase1geo.minder.appdata.xml.in:879
+#: data/io.github.phase1geo.minder.appdata.xml.in:917 data/io.github.phase1geo.minder.appdata.xml.in:936
+#: data/io.github.phase1geo.minder.appdata.xml.in:965 data/io.github.phase1geo.minder.appdata.xml.in:1001
+#: data/io.github.phase1geo.minder.appdata.xml.in:1037 data/io.github.phase1geo.minder.appdata.xml.in:1056
+#: data/io.github.phase1geo.minder.appdata.xml.in:1098 data/io.github.phase1geo.minder.appdata.xml.in:1125
+#: data/io.github.phase1geo.minder.appdata.xml.in:1156 data/io.github.phase1geo.minder.appdata.xml.in:1187
+#: data/io.github.phase1geo.minder.appdata.xml.in:1202 data/io.github.phase1geo.minder.appdata.xml.in:1223
+#: data/io.github.phase1geo.minder.appdata.xml.in:1263
+msgid "Changes"
+msgstr "Değişiklikler"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:92
+msgid "Removed webkit dependency from meson.build."
+msgstr "Dosyasından meson.build webkit bağımlılığı kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:93 data/io.github.phase1geo.minder.appdata.xml.in:399
+#: data/io.github.phase1geo.minder.appdata.xml.in:449 data/io.github.phase1geo.minder.appdata.xml.in:557
+#: data/io.github.phase1geo.minder.appdata.xml.in:744 data/io.github.phase1geo.minder.appdata.xml.in:938
+#: data/io.github.phase1geo.minder.appdata.xml.in:1039
+msgid "Updated Italian translation (thanks to @albanobattistella)."
+msgstr "İtalyanca çeviri güncellendi (@albanobattistella'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:95 data/io.github.phase1geo.minder.appdata.xml.in:119
+#: data/io.github.phase1geo.minder.appdata.xml.in:168 data/io.github.phase1geo.minder.appdata.xml.in:196
+#: data/io.github.phase1geo.minder.appdata.xml.in:205 data/io.github.phase1geo.minder.appdata.xml.in:220
+#: data/io.github.phase1geo.minder.appdata.xml.in:237 data/io.github.phase1geo.minder.appdata.xml.in:255
+#: data/io.github.phase1geo.minder.appdata.xml.in:274 data/io.github.phase1geo.minder.appdata.xml.in:289
+#: data/io.github.phase1geo.minder.appdata.xml.in:307 data/io.github.phase1geo.minder.appdata.xml.in:363
+#: data/io.github.phase1geo.minder.appdata.xml.in:408 data/io.github.phase1geo.minder.appdata.xml.in:435
+#: data/io.github.phase1geo.minder.appdata.xml.in:453 data/io.github.phase1geo.minder.appdata.xml.in:513
+#: data/io.github.phase1geo.minder.appdata.xml.in:533 data/io.github.phase1geo.minder.appdata.xml.in:547
+#: data/io.github.phase1geo.minder.appdata.xml.in:576 data/io.github.phase1geo.minder.appdata.xml.in:603
+#: data/io.github.phase1geo.minder.appdata.xml.in:618 data/io.github.phase1geo.minder.appdata.xml.in:666
+#: data/io.github.phase1geo.minder.appdata.xml.in:709 data/io.github.phase1geo.minder.appdata.xml.in:725
+#: data/io.github.phase1geo.minder.appdata.xml.in:757 data/io.github.phase1geo.minder.appdata.xml.in:778
+#: data/io.github.phase1geo.minder.appdata.xml.in:792 data/io.github.phase1geo.minder.appdata.xml.in:812
+#: data/io.github.phase1geo.minder.appdata.xml.in:828 data/io.github.phase1geo.minder.appdata.xml.in:857
+#: data/io.github.phase1geo.minder.appdata.xml.in:892 data/io.github.phase1geo.minder.appdata.xml.in:921
+#: data/io.github.phase1geo.minder.appdata.xml.in:942 data/io.github.phase1geo.minder.appdata.xml.in:972
+#: data/io.github.phase1geo.minder.appdata.xml.in:1010 data/io.github.phase1geo.minder.appdata.xml.in:1028
+#: data/io.github.phase1geo.minder.appdata.xml.in:1041 data/io.github.phase1geo.minder.appdata.xml.in:1064
+#: data/io.github.phase1geo.minder.appdata.xml.in:1108 data/io.github.phase1geo.minder.appdata.xml.in:1133
+#: data/io.github.phase1geo.minder.appdata.xml.in:1163 data/io.github.phase1geo.minder.appdata.xml.in:1194
+#: data/io.github.phase1geo.minder.appdata.xml.in:1206 data/io.github.phase1geo.minder.appdata.xml.in:1231
+#: data/io.github.phase1geo.minder.appdata.xml.in:1274
+msgid "Bug Fixes"
+msgstr "Hata Düzeltmeleri"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:97
+msgid "Fixed issue with attachment node when dragging a brainstorm idea to a node."
+msgstr "Bir beyin fırtınası fikri bir düğüme sürüklendiğinde ek düğümüyle ilgili sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:98
+msgid "Fixed issues with displaying keyboard shortcuts in menus."
+msgstr "Menülerde klavye kısayollarının görüntülenmesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:106
+msgid "Added ability to draw horizontal rules when rendering node with horizontal rule Markdown syntax."
+msgstr "Yatay çizgi Markdown sözdizimiyle düğüm işlenirken yatay çizgiler çizme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:107
+msgid "Added new Markdown export options."
+msgstr "Yeni Markdown dışa aktarma seçenekleri eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:111
+msgid "Updated Swedish translation (thanks to Jonatan Nyberg)."
+msgstr "İsveççe çeviri güncellendi (Jonatan Nyberg'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:112 data/io.github.phase1geo.minder.appdata.xml.in:194
+#: data/io.github.phase1geo.minder.appdata.xml.in:271 data/io.github.phase1geo.minder.appdata.xml.in:919
+msgid "Updated Italian translation (thanks to Albano Battistella)."
+msgstr "İtalyanca çeviri güncellendi (Albano Battistella'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:113
+msgid "Enhanced release notes parser and display."
+msgstr "Sürüm notları ayrıştırıcısı ve görüntülemesi geliştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:114
+msgid "Improved Markdown export formatting and import processing."
+msgstr "Markdown dışa aktarma biçimlendirmesi ve içe aktarma işlemesi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:115
+msgid "Improved the display of export option scales."
+msgstr "Dışa aktarma seçeneği ölçeklerinin görüntülenmesi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:116
+msgid "Improved export option text help display to reduce clutter."
+msgstr "Karmaşayı azaltmak için dışa aktarma seçeneği metin yardımı görüntülemesi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:117
+msgid "Improved tab display behavior when tabs are changed."
+msgstr "Sekmeler değiştirildiğinde sekme görüntüleme davranışı iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:121
+msgid "Fixed issue where URL links in PDFs were not clickable."
+msgstr "PDF'lerdeki URL bağlantılarının tıklanabilir olmaması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:122
+msgid ""
+"Fixed issue when keyboard shortcut is used to open URL that the cursor is over when the cursor is not "
+"over a URL."
+msgstr ""
+"İmleç bir URL üzerinde değilken, imlecin üzerinde olduğu URL'yi açmak için klavye kısayolu "
+"kullanıldığında oluşan sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:123
+msgid "Fixed issue with export value scales not using the displayed value in all cases."
+msgstr "Dışa aktarma değer ölçeklerinin her durumda görüntülenen değeri kullanmaması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:124
+msgid "Fixed file name collision issues when multiple files are imported."
+msgstr "Birden fazla dosya içe aktarıldığında dosya adı çakışması sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:125
+msgid "Fixed potential critical errors when tabs are removed."
+msgstr "Sekmeler kaldırıldığında oluşabilecek kritik hatalar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:126
+msgid "Fixed image output in Markdown format."
+msgstr "Markdown biçimindeki resim çıktısı düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:127
+msgid "Fixed issues with tracking link color index on a per-map basis."
+msgstr "Bağlantı rengi dizininin harita başına izlenmesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:133
+msgid ""
+"<em>Important Note</em>: This release changes Minder's application ID which effectively makes it new "
+"application according to your system. If you have previously used Minder, it is highly recommended that "
+"you save any unsaved documents in the older version of Minder to your file system; otherwise, your data "
+"could be lost. Note that any mindmaps created with 2.x versions of Minder will still be compatible with "
+"this version."
+msgstr ""
+"<em>Önemli Not</em>: Bu sürüm Minder'ın uygulama kimliğini değiştirir; bu da sisteminize göre onu fiilen "
+"yeni bir uygulama haline getirir. Minder'ı daha önce kullandıysanız, Minder'ın eski sürümündeki "
+"kaydedilmemiş belgelerinizi dosya sisteminize kaydetmeniz şiddetle önerilir; aksi halde verileriniz "
+"kaybolabilir. Minder'ın 2.x sürümleriyle oluşturulan zihin haritalarının bu sürümle uyumlu olmaya devam "
+"edeceğini unutmayın."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:142
+msgid "Added keyboard support for moving up and down search results in search entry field."
+msgstr "Arama giriş alanında arama sonuçlarında yukarı ve aşağı hareket etmek için klavye desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:143
+msgid "Added support for showing Markdown text styling in callouts and connections."
+msgstr "Çağrı balonlarında ve bağlantılarda Markdown metin stilinin gösterilmesi desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:144
+msgid "Added support for removing Markdown markup in callouts and connections."
+msgstr "Çağrı balonlarında ve bağlantılarda Markdown işaretlemesini kaldırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:145
+msgid "Added support for displaying highlighted text in note tooltips."
+msgstr "Not ipuçlarında vurgulanmış metnin gösterilmesi desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:146
+msgid "Added new default keyboard shortcuts for attaching nodes."
+msgstr "Düğüm eklemek için yeni varsayılan klavye kısayolları eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:147
+msgid "Added support for embedding LaTeX formulas in node text (thanks to @dragonleopardpig)."
+msgstr "Düğüm metnine LaTeX formülleri gömme desteği eklendi (@dragonleopardpig'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:148
+msgid "Added support for formula OCR on image paste (thanks to @dragonleopardpig)."
+msgstr "Resim yapıştırıldığında formül OCR desteği eklendi (@dragonleopardpig'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:149
+msgid "Added support for editable tables in nodes (thanks to @dragonleopardpig)."
+msgstr "Düğümlerde düzenlenebilir tablolar desteği eklendi (@dragonleopardpig'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:150
+msgid "Added support for embedding LaTeX into node text (thanks to @dragonleopardpig)."
+msgstr "Düğüm metnine LaTeX gömme desteği eklendi (@dragonleopardpig'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:151
+msgid "Added support for adding priority flags to nodes."
+msgstr "Düğümlere öncelik bayrakları ekleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:152
+msgid "Added release notes on startup after upgrade and via the miscellaneous menu."
+msgstr "Yükseltmeden sonra başlangıçta ve diğer menü üzerinden sürüm notları gösterimi eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:153
+msgid "Added Persian translation (thanks to Farooq Karimi Zadeh)."
+msgstr "Farsça çeviri eklendi (Farooq Karimi Zadeh'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:157
+msgid "Updated Swedish translation (thanks to Daniel Nylander)."
+msgstr "İsveççe çeviri güncellendi (Daniel Nylander'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:158 data/io.github.phase1geo.minder.appdata.xml.in:400
+#: data/io.github.phase1geo.minder.appdata.xml.in:510
+msgid "Updated German translation (thanks to Benjamin Weis)."
+msgstr "Almanca çeviri güncellendi (Benjamin Weis'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:159
+msgid "Changed application ID from com.github.phase1geo.minder to io.github.phase1geo.minder."
+msgstr "Uygulama kimliği com.github.phase1geo.minder'dan io.github.phase1geo.minder'a değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:160
+msgid "Updated application icon."
+msgstr "Uygulama simgesi güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:161
+msgid "Updated codebase to eliminate using obsoleted library functions."
+msgstr "Kullanımdan kalkmış kütüphane işlevlerini kullanmayı ortadan kaldırmak için kod tabanı güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:162
+msgid "Improved search results to eliminate displaying Markdown markup characters."
+msgstr ""
+"Markdown işaretleme karakterlerinin görüntülenmesini ortadan kaldırmak için arama sonuçları iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:163
+msgid "Cleaned up Minder local data directory contents."
+msgstr "Minder yerel veri dizini içeriği temizlendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:164
+msgid "Improvements to symbolic icons to improve memory footprint of application."
+msgstr "Uygulamanın bellek kullanımını iyileştirmek için sembolik simgelerde iyileştirmeler yapıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:165
+msgid "Improved shortcut searching in preferences to include section and group text."
+msgstr "Tercihlerde kısayol araması bölüm ve grup metnini içerecek şekilde iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:166
+msgid "Added support for mousing over the sidebar button to display the sidebar without stickiness."
+msgstr ""
+"Kenar çubuğu düğmesinin üzerine gelindiğinde kenar çubuğunu yapışkan olmadan gösterme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:170
+msgid "Fixed Vala compiler warnings."
+msgstr "Vala derleyici uyarıları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:171
+msgid "Fixed issue displaying note tooltips that contain strikethrough text formatting."
+msgstr "Üstü çizili metin biçimlendirmesi içeren not ipuçlarının görüntülenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:172
+msgid ""
+"Fixed issue with keyboard shortcut when pressed key is a symbol or movement key (thanks to Antoine "
+"Goulin)."
+msgstr ""
+"Basılan tuş bir sembol veya hareket tuşu olduğunda klavye kısayolu sorunu düzeltildi (Antoine Goulin'e "
+"teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:173
+msgid "Fixed displayed application name in system (thanks to Ballo Gyorgy)."
+msgstr "Sistemde görüntülenen uygulama adı düzeltildi (Ballo Gyorgy'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:174
+msgid "Fixed display issues with preferences window (thanks to Ballo Gyorgy)."
+msgstr "Tercihler penceresindeki görüntüleme sorunları düzeltildi (Ballo Gyorgy'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:175
+msgid "Fixed handling of SVG images in Minder (thanks to @dragonleopardpig)."
+msgstr "Minder'da SVG resimlerinin işlenmesi düzeltildi (@dragonleopardpig'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:176
+msgid "Fixed issue with dragging/dropping image onto nodes."
+msgstr "Resmin düğümlere sürüklenip bırakılması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:177
+msgid "Fixed issues with image handling when nodes containing images are copy-pasted."
+msgstr "Resim içeren düğümler kopyalanıp yapıştırıldığında resim işleme sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:178
+msgid "Fixed issue with insertion cursor display."
+msgstr "Ekleme imlecinin görüntülenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:179
+msgid "Fixed issue with insertion cursor color used in root nodes in certain themes."
+msgstr "Belirli temalarda kök düğümlerde kullanılan ekleme imleci rengi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:180
+msgid ""
+"Fixed issue where clicking the fold button in a mind map always folded the selected node instead of the "
+"intended node."
+msgstr ""
+"Zihin haritasında katlama düğmesine tıklandığında amaçlanan düğüm yerine her zaman seçili düğümün "
+"katlanması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:188
+msgid "Added syntax highlighting support for Markdown strikethrough and highlighting in notes."
+msgstr "Notlarda Markdown üstü çizili ve vurgulama için sözdizimi vurgulama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:189
+msgid "Added Markdown highlighting theming support."
+msgstr "Markdown vurgulama tema desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:190
+msgid "Added Markdown syntax insertion menus for canvas text and notes."
+msgstr "Tuval metni ve notlar için Markdown sözdizimi ekleme menüleri eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:198
+msgid "Fixed issues with saving custom themes."
+msgstr "Özel temaları kaydetmeyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:199
+msgid ""
+"Fixed issue where nodes with rendered Markdown text were not updated when markdown enablement was changed "
+"in settings."
+msgstr ""
+"Ayarlarda markdown etkinleştirmesi değiştirildiğinde işlenmiş Markdown metni içeren düğümlerin "
+"güncellenmemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:207
+msgid "Fixed issue with rendering node text when themes are changed."
+msgstr "Temalar değiştirildiğinde düğüm metninin işlenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:208
+msgid "Fixed Flathub linter warnings."
+msgstr "Flathub linter uyarıları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:216
+msgid "Added Georgian translation (special thanks to Ekaterine Papava)."
+msgstr "Gürcüce çeviri eklendi (Ekaterine Papava'ya özel teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:217
+msgid "Removed markup characters from nodes when nodes are not being edited to improve display."
+msgstr ""
+"Görüntülemeyi iyileştirmek için düğümler düzenlenmiyorken düğümlerden işaretleme karakterleri kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:218
+msgid "Improved coloring of URLs when node is selected."
+msgstr "Düğüm seçildiğinde URL'lerin renklendirilmesi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:222
+msgid "Fixed issue resetting application shortcuts to the Minder defaults."
+msgstr "Uygulama kısayollarını Minder varsayılanlarına sıfırlama sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:223
+msgid "Fixed issues with RTL language display."
+msgstr "Sağdan sola dillerin görüntülenmesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:224
+msgid ""
+"Fixed issue with selecting the first root node via keyboard shortcut when no other nodes are selected."
+msgstr "Başka düğüm seçili değilken klavye kısayoluyla ilk kök düğümün seçilmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:225
+msgid "Fixed issue with drag and drop of tags on nodes."
+msgstr "Etiketlerin düğümlere sürüklenip bırakılması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:226
+msgid "Fixed issue with copying nodes with tags."
+msgstr "Etiketli düğümlerin kopyalanması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:234
+msgid "Improved .minder file icon image."
+msgstr ".minder dosya simgesi görseli iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:235
+msgid "Improved connection drawing to avoid lines overlapping with other connection lines."
+msgstr ""
+"Bağlantı çizgilerinin diğer bağlantı çizgileriyle üst üste binmesini önlemek için bağlantı çizimi "
+"iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:239
+msgid "Fixed runtime string in About window."
+msgstr "Hakkında penceresindeki çalışma zamanı metni düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:247
+msgid "Use Minder file icon for .minder files."
+msgstr ".minder dosyaları için Minder dosya simgesi kullanılıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:251
+msgid "Changed importing to use an unnamed filename after import."
+msgstr "İçe aktarmadan sonra adsız dosya adı kullanılacak şekilde içe aktarma değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:252
+msgid "Minor memory optimizations for nodes."
+msgstr "Düğümler için küçük bellek iyileştirmeleri."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:253
+msgid ""
+"Changed node styling for main nodes that have siblings to use sibling styling instead of default styling."
+msgstr ""
+"Kardeşleri olan ana düğümlerin varsayılan stil yerine kardeş stilini kullanması için düğüm stili "
+"değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:257
+msgid "Fixed issue with updating font UI in style sidebar."
+msgstr "Stil kenar çubuğunda yazı tipi arayüzünün güncellenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:258
+msgid "Fixed several issues with closing sidebar with Escape key."
+msgstr "Kenar çubuğunu Escape tuşuyla kapatmayla ilgili birkaç sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:259
+msgid "Fixed issues with importing legacy portable Minder files."
+msgstr "Eski taşınabilir Minder dosyalarını içe aktarmayla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:267
+msgid "Adding support for importing Mermaid mindmap files."
+msgstr "Mermaid zihin haritası dosyalarını içe aktarma desteği ekleniyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:272
+msgid "Adding import and export examples in command-line help output."
+msgstr "Komut satırı yardım çıktısına içe ve dışa aktarma örnekleri ekleniyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:276
+msgid "Fixed issue with placing root node on application open."
+msgstr "Uygulama açıldığında kök düğümün yerleştirilmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:277
+msgid "Fixed issue with Style widgets accidentally scrolling."
+msgstr "Stil bileşenlerinin yanlışlıkla kaydırılması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:278
+msgid "Fixed various issues with command-line import/export."
+msgstr "Komut satırı içe/dışa aktarmayla ilgili çeşitli sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:286
+msgid ""
+"Changed Shift-F keyboard shortcut to toggle the node folding deeply rather than always unfold deeply."
+msgstr ""
+"Shift-F klavye kısayolu, her zaman derinlemesine açmak yerine düğüm katlamasını derinlemesine "
+"değiştirecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:287
+msgid ""
+"Changed node menu from 'Fold Children' to 'Toggle Folding' submenu where one level or all levels can be "
+"selected."
+msgstr ""
+"Düğüm menüsü 'Çocukları Katla' yerine bir seviyenin veya tüm seviyelerin seçilebildiği 'Katlamayı "
+"Değiştir' alt menüsü olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:291
+msgid "Fixed application crash caused by adding parent node between a root node and a main node."
+msgstr "Kök düğüm ile ana düğüm arasına üst düğüm eklenmesinin neden olduğu uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:292
+msgid ""
+"Attempting to fix UI issue where dark mode is changed by the system, causing some icons to visually "
+"disappear."
+msgstr ""
+"Sistem tarafından karanlık mod değiştirildiğinde bazı simgelerin görsel olarak kaybolmasına neden olan "
+"arayüz sorunu düzeltilmeye çalışıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:300
+msgid "Removed unnecessary OARS values from appdata.xml."
+msgstr "Appdata.xml dosyasından gereksiz OARS değerleri kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:301
+msgid "Allowed window height to be much smaller when sidebar is displayed."
+msgstr "Kenar çubuğu gösterildiğinde pencere yüksekliğinin çok daha küçük olmasına izin verildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:302
+msgid "Improved performance of selections when dragging selection box over nodes."
+msgstr "Seçim kutusu düğümlerin üzerine sürüklenirken seçimlerin performansı iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:303
+msgid "Removed theme value to prefer dark mode, using system setting in window always."
+msgstr ""
+"Karanlık modu tercih etmek için tema değeri kaldırıldı; pencerede her zaman sistem ayarı kullanılıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:304
+msgid "Increased default padding for root nodes to make it more visible."
+msgstr "Kök düğümlerin daha görünür olması için varsayılan iç boşluk artırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:305
+msgid "Improved default position of root node when a new mindmap is created."
+msgstr "Yeni zihin haritası oluşturulduğunda kök düğümün varsayılan konumu iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:309
+msgid "Fixed issue with some style settings not taking immediate effect in the mindmap."
+msgstr "Bazı stil ayarlarının zihin haritasında hemen etkili olmaması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:310
+msgid "Fixed issue with sequence numbers being obfuscated when multiple nodes selected."
+msgstr "Birden fazla düğüm seçildiğinde sıra numaralarının belirsizleşmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:311
+msgid "Fixed issue with autopan when dragging out selection box."
+msgstr "Seçim kutusu sürüklenerek çıkarılırken otomatik kaydırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:312
+msgid "Fixed issue with alpha when selection box is dragged over a single node."
+msgstr "Seçim kutusu tek bir düğümün üzerine sürüklendiğinde alfa sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:313
+msgid "Fixed potential issue with releasing selection box causing node changes."
+msgstr ""
+"Seçim kutusunun bırakılmasının düğüm değişikliklerine neden olmasıyla ilgili olası sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:314
+msgid "Fixed display of branch corner radius adjustment in styles sidebar."
+msgstr "Stiller kenar çubuğunda dal köşe yarıçapı ayarının görüntülenmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:315
+msgid "Fixed issue where panning with middle button continued to pan after button released."
+msgstr "Orta düğmeyle kaydırma, düğme bırakıldıktan sonra kaydırmaya devam etmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:323
+msgid "Added support for node text alignment controls in Style sidebar"
+msgstr "Stil kenar çubuğunda düğüm metni hizalama denetimleri desteği eklendi"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:324
+msgid "Added new brainstorming UI for quickly adding ideas without organizing them into the node tree"
+msgstr "Fikirleri düğüm ağacına düzenlemeden hızlıca eklemek için yeni beyin fırtınası arayüzü eklendi"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:325
+msgid "Added support for configuring shortcuts within preferences."
+msgstr "Tercihler içinde kısayolları yapılandırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:326
+msgid "Added support for exporting as a Mermaid mindmap."
+msgstr "Mermaid zihin haritası olarak dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:327
+msgid "Added support for exporting as a WebP image file."
+msgstr "WebP resim dosyası olarak dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:328
+msgid "Added support for exporting most formats to the clipboard."
+msgstr "Çoğu biçimi panoya dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:329
+msgid "Added shortcut ability to close current tab."
+msgstr "Geçerli sekmeyi kapatmak için kısayol yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:330
+msgid "Added support for node tagging."
+msgstr "Düğüm etiketleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:331
+msgid "Added support for style templates."
+msgstr "Stil şablonları desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:332
+msgid "Added support for copying/pasting style."
+msgstr "Stil kopyalama/yapıştırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:333
+msgid "Added support for adjust size of link and connection arrows in style sidebar."
+msgstr "Stil kenar çubuğunda bağlantı ve bağlantı oklarının boyutunu ayarlama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:334
+msgid "Added support for multi-node selection drag-drop operations."
+msgstr "Çoklu düğüm seçimi sürükle-bırak işlemleri desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:335
+msgid "Added read-only support."
+msgstr "Salt okunur destek eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:336
+msgid "Added support for automatic mindmap panning when dragging nodes."
+msgstr "Düğümler sürüklenirken zihin haritasının otomatik kaydırılması desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:337
+msgid "Added preference option to enable compact sidebar width (useful for Gnome environments)."
+msgstr ""
+"Kompakt kenar çubuğu genişliğini etkinleştirmek için tercih seçeneği eklendi (Gnome ortamları için "
+"kullanışlıdır)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:338
+msgid ""
+"Added preference option to control the default style settings used in new mindmaps (Minder default, last "
+"used, or a saved style template)."
+msgstr ""
+"Yeni zihin haritalarında kullanılan varsayılan stil ayarlarını denetlemek için tercih seçeneği eklendi "
+"(Minder varsayılanı, son kullanılan veya kaydedilmiş bir stil şablonu)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:340
+msgid "Added preference option to control whether a new node style matches its sibling or parent node."
+msgstr ""
+"Yeni bir düğüm stilinin kardeş düğümüyle mi yoksa üst düğümüyle mi eşleşeceğini denetlemek için tercih "
+"seçeneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:341
+msgid "Added Swedish translation (thanks to Daniel Nylander)."
+msgstr "İsveççe çeviri eklendi (Daniel Nylander'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:345
+msgid "Updated Italian translation (thanks to Albano Battistella)"
+msgstr "İtalyanca çeviri güncellendi (Albano Battistella'ya teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:346
+msgid "Updated Russian translation (thanks to Maksim Syomochkin)."
+msgstr "Rusça çeviri güncellendi (Maksim Syomochkin'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:347
+msgid "Updated code base from Gtk3 to Gtk4."
+msgstr "Kod tabanı Gtk3'ten Gtk4'e güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:348
+msgid "Updated text editors from gtksourceview4 to gtksourceview5."
+msgstr "Metin düzenleyicileri gtksourceview4'ten gtksourceview5'e güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:349
+msgid "Updated granite to granite-7."
+msgstr "Granite, granite-7'ye güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:350
+msgid ""
+"Changed .minder save format to contain mindmap, embedded images, etc. (IMPORTANT NOTES: .minder files "
+"created with previous versions will load in Minder 2.0 but will be converted and saved in the new format "
+"upon opening. New save format is not backward compatible with older versions of Minder)."
+msgstr ""
+".minder kaydetme biçimi zihin haritası, gömülü resimler vb. içerecek şekilde değiştirildi (ÖNEMLİ NOTLAR: "
+"Önceki sürümlerle oluşturulan .minder dosyaları Minder 2.0'da yüklenecek ancak açıldığında yeni biçime "
+"dönüştürülüp kaydedilecektir. Yeni kaydetme biçimi Minder'ın eski sürümleriyle geriye dönük uyumlu "
+"değildir)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:353
+msgid ""
+"Saving to the new save format only occurs when Control-S is used by the user or the application is closed "
+"by the user. Reduced number of saves to disk during application usage dramatically."
+msgstr ""
+"Yeni kaydetme biçimine kaydetme yalnızca kullanıcı Control-S kullandığında veya uygulama kullanıcı "
+"tarafından kapatıldığında gerçekleşir. Uygulama kullanımı sırasında diske kaydetme sayısı önemli ölçüde "
+"azaltıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:355
+msgid "Updated elementary OS Flatpak runtime version from 6 to 8.2."
+msgstr "Elementary OS Flatpak çalışma zamanı sürümü 6'dan 8.2'ye güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:356
+msgid ""
+"Added support for creating Flathub manifests (Flathub flatpaks are now officially supported by the "
+"project; Gnome 49 SDK used)."
+msgstr ""
+"Flathub manifestleri oluşturma desteği eklendi (Flathub flatpakları artık proje tarafından resmi olarak "
+"destekleniyor; Gnome 49 SDK kullanılıyor)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:357
+msgid "Added more support for tree change animations."
+msgstr "Ağaç değişikliği animasyonları için daha fazla destek eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:358
+msgid "Under the hood code improvements to improve code quality and maintenance issues."
+msgstr "Kod kalitesini ve bakım sorunlarını iyileştirmek için arka planda kod iyileştirmeleri yapıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:359
+msgid "Node trees with only two main branches can still be balanced in horizontal or vertical node layouts."
+msgstr ""
+"Yalnızca iki ana dalı olan düğüm ağaçları, yatay veya dikey düğüm düzenlerinde yine de dengelenebilir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:360
+msgid "Moved random link colors switch from Map sidebar to preferences."
+msgstr "Rastgele bağlantı renkleri anahtarı Harita kenar çubuğundan tercihlere taşındı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:361
+msgid ""
+"Changed automatic task enablement to only adding a node task when a new node is created. New sibling "
+"nodes will be enabled if the sibling node was enabled. New child nodes will be enabled if the parent was "
+"enabled."
+msgstr ""
+"Otomatik görev etkinleştirme, yalnızca yeni düğüm oluşturulduğunda düğüm görevi ekleyecek şekilde "
+"değiştirildi. Kardeş düğüm etkinse yeni kardeş düğümler etkinleştirilir. Üst düğüm etkinse yeni alt "
+"düğümler etkinleştirilir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:365
+msgid "Improved look of icons when dark mode is changed between light and dark."
+msgstr "Karanlık mod açık ve koyu arasında değiştirildiğinde simgelerin görünümü iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:366
+msgid "Improved URL detection to detect URLs that do not contain a period."
+msgstr "Nokta içermeyen URL'leri algılamak için URL algılama iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:367
+msgid "Fixed issues with including node groups in copy and paste of node tree containing them."
+msgstr ""
+"İçeren düğüm ağacının kopyalanıp yapıştırılmasında düğüm gruplarının dahil edilmesiyle ilgili sorunlar "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:368
+msgid "Fixed issue with all nodes getting selected when a group is selected."
+msgstr "Bir grup seçildiğinde tüm düğümlerin seçilmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:369
+msgid "Fixed application crashes when right-clicking on tabs (thanks to Quaylyn Rimer)."
+msgstr "Sekmelere sağ tıklandığında uygulama çökmeleri düzeltildi (Quaylyn Rimer'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:370
+msgid "Fixed application crashes when resizing nodes with images (thanks to Quaylyn Rimer)."
+msgstr ""
+"Resim içeren düğümler yeniden boyutlandırılırken uygulama çökmeleri düzeltildi (Quaylyn Rimer'e "
+"teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:371
+msgid "Fixed application crash when adding a child to a folded node."
+msgstr "Katlanmış bir düğüme alt düğüm eklenirken uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:372
+msgid "Fixed location of text cursor when text is selected."
+msgstr "Metin seçildiğinde metin imlecinin konumu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:373
+msgid "Fixed issues with cutting and pasting or deletion of more than one selected nodes."
+msgstr "Birden fazla seçili düğümün kesilip yapıştırılması veya silinmesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:374
+msgid "Eliminated unnecessary move undo operations."
+msgstr "Gereksiz taşıma geri alma işlemleri ortadan kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:375
+msgid ""
+"Fixed issue with selecting a node with a connection (previously the connection was incorrectly selected)."
+msgstr "Bağlantısı olan bir düğümün seçilmesi sorunu düzeltildi (önceden bağlantı yanlışlıkla seçiliyordu)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:376
+msgid "Fixed issue where not was not reporting a resize correctly."
+msgstr "Yeniden boyutlandırmanın doğru bildirilmemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:377
+msgid "Fixed potential issue when connecting nodes."
+msgstr "Düğümler bağlanırken oluşabilecek olası sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:378
+msgid "Fixed issues with sequence numbers not updating correctly."
+msgstr "Sıra numaralarının doğru güncellenmemesi sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:379
+msgid "Fixed issue with undo-ing a root node deletion."
+msgstr "Kök düğüm silme işlemini geri alma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:380
+msgid "Fixed potential text selection issue when hitting backspace."
+msgstr "Backspace tuşuna basıldığında oluşabilecek metin seçimi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:381
+msgid "Fixed issues with the location of contextual menus when the mindmap zoom level is not 100%."
+msgstr ""
+"Zihin haritası yakınlaştırma düzeyi %100 değilken bağlam menülerinin konumuyla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:382
+msgid "Fixed issues with handling potential errors during clipboard paste operation."
+msgstr "Pano yapıştırma işlemi sırasında olası hataların işlenmesi sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:383
+msgid "Fixed issues with clearing attachment indicator when the cursor leaves the mindmap canvas."
+msgstr "İmleç zihin haritası tuvalinden ayrıldığında ek göstergesinin temizlenmesi sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:384
+msgid "Fixed layout issues caused by tasks being enabled in some nodes."
+msgstr "Bazı düğümlerde görevlerin etkinleştirilmesinin neden olduğu düzen sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:392
+msgid "Added support for removing Markdown syntax highlighting in the note field."
+msgstr "Not alanında Markdown sözdizimi vurgulamasını kaldırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:393
+msgid "Added support for moving a node to be a sibling of its parent (with Alt+direction-of-parent)."
+msgstr "Bir düğümü üst düğümünün kardeşi olacak şekilde taşıma desteği eklendi (Alt+üst-yönü ile)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:394
+msgid "Added support for displaying child nodes as a sequence, including auto-numbering."
+msgstr "Alt düğümleri otomatik numaralandırma dahil bir dizi olarak gösterme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:395
+msgid "Added support for Shift-I keyboard shortcut to add an image to a node."
+msgstr "Bir düğüme resim eklemek için Shift-I klavye kısayolu desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:401
+msgid "Updated Flatpak platform from 7.2 to 8."
+msgstr "Flatpak platformu 7.2'den 8'e güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:402
+msgid "Adjusted blue color used in note field to improve readability in dark themes."
+msgstr "Koyu temalarda okunabilirliği artırmak için not alanında kullanılan mavi renk ayarlandı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:403
+msgid "Regrouped node commands in shortcuts cheatsheet to reduce required window height."
+msgstr ""
+"Gerekli pencere yüksekliğini azaltmak için kısayol kopya sayfasındaki düğüm komutları yeniden gruplandı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:404
+msgid ""
+"Changed keyboard shortcut for moving child nodes of a node to be siblings with that node from "
+"Alt+direction-of-parent to Alt+direction-of-children."
+msgstr ""
+"Bir düğümün alt düğümlerini o düğümün kardeşleri olacak şekilde taşıma klavye kısayolu Alt+üst-yönü "
+"yerine Alt+alt-yönü olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:405
+msgid ""
+"Added tooltip to new info icon to Default Theme within preferences to improve user documentation on what "
+"this setting does."
+msgstr ""
+"Bu ayarın ne yaptığına dair kullanıcı belgelerini iyileştirmek için tercihlerdeki Varsayılan Tema yeni "
+"bilgi simgesine ipucu eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:406
+msgid "Updated gtksourceview location in Flatpak manifest."
+msgstr "Flatpak manifestinde gtksourceview konumu güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:410
+msgid "Fixed memory leak issue when saving the document."
+msgstr "Belge kaydedilirken bellek sızıntısı sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:411
+msgid "Fixed issue with inserting root nodes using the quick entry feature."
+msgstr "Hızlı giriş özelliği kullanılarak kök düğüm ekleme sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:412
+msgid "Fixed potential issue when creating a new tab."
+msgstr "Yeni sekme oluşturulurken oluşabilecek olası sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:413
+msgid "Fixed issue with centering a node with the keyboard shortcut."
+msgstr "Klavye kısayoluyla bir düğümü ortalamaya çalışma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:414
+msgid "Fixed issue with pasting by replacement using the keyboard shortcut."
+msgstr "Klavye kısayolu kullanılarak değiştirerek yapıştırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:415
+msgid "Fixed issues using up, down, left, right to navigate nodes when selected node is a root node."
+msgstr ""
+"Seçili düğüm bir kök düğüm olduğunda düğümler arasında gezinmek için yukarı, aşağı, sol, sağ tuşlarının "
+"kullanılmasıyla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:416
+msgid "Fixed issue with deleting the previous word when editing node text."
+msgstr "Düğüm metni düzenlenirken önceki sözcüğün silinmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:417
+msgid ""
+"Fixed issue where application would crash when hovering over node note icon on systems that installed "
+"Discount version &gt;= 3.0."
+msgstr ""
+"Discount sürümü &gt;= 3.0 kurulu sistemlerde düğüm notu simgesinin üzerine gelindiğinde uygulamanın "
+"çökmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:418
+msgid "Fixed issue where Minder process could remain running after application was closed."
+msgstr "Uygulama kapatıldıktan sonra Minder sürecinin çalışmaya devam edebilmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:419
+msgid "Fixed issue related to invoking Minder while application is running."
+msgstr "Uygulama çalışırken Minder'ı çağırmayla ilgili sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:420
+msgid "Fixed issue with installation of application icon in the wrong directory."
+msgstr "Uygulama simgesinin yanlış dizine kurulması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:421
+msgid "Fixed potential issue with tab handling on startup."
+msgstr "Başlangıçta sekme işlemeyle ilgili olası sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:429
+msgid "Added ability to search group notes in search UI."
+msgstr "Arama arayüzünde grup notlarını arama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:433
+msgid "Removed executable permissions from SVG (thanks to @yangfl)."
+msgstr "SVG'den çalıştırma izinleri kaldırıldı (@yangfl'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:437
+msgid "Removing node summary menu option when a single node is selected (unsupported feature)."
+msgstr "Tek bir düğüm seçildiğinde düğüm özeti menü seçeneği kaldırılıyor (desteklenmeyen özellik)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:445
+msgid "Added ability to use either Control key for keyboard commands."
+msgstr "Klavye komutları için iki Control tuşundan birini kullanma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:450
+msgid "Removed natural scrolling preference option and just using system setting."
+msgstr "Doğal kaydırma tercih seçeneği kaldırıldı ve yalnızca sistem ayarı kullanılıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:451
+msgid "Changed panning with Alt key when dragging on the canvas."
+msgstr "Tuvalde sürüklerken Alt tuşuyla kaydırma değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:455
+msgid ""
+"Fixed issues with panning when using Alt key or middle mouse button panning (canvas follows mouse cursor)."
+msgstr ""
+"Alt tuşu veya orta fare düğmesiyle kaydırma kullanılırken kaydırma sorunları düzeltildi (tuval fare "
+"imlecini izler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:463
+msgid "Added support for Shift-L to change the color of any selected nodes."
+msgstr "Seçili düğümlerin rengini değiştirmek için Shift-L desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:464
+msgid "Added support for natural scrolling preference."
+msgstr "Doğal kaydırma tercihi desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:468 data/io.github.phase1geo.minder.appdata.xml.in:511
+#: data/io.github.phase1geo.minder.appdata.xml.in:558 data/io.github.phase1geo.minder.appdata.xml.in:745
+msgid "Updated Russian translation (thanks to Alexandre Prokoudine)."
+msgstr "Rusça çeviri güncellendi (Alexandre Prokoudine'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:469
+msgid ""
+"Updated README.md to change the installation instructions for Arch-based distros to avoid issues with "
+"discount library."
+msgstr ""
+"Discount kütüphanesiyle ilgili sorunlardan kaçınmak için Arch tabanlı dağıtımlara yönelik kurulum "
+"talimatlarını değiştirmek üzere README.md güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:482
+msgid "Added support for Shift-Tab to unindent nodes in Quick Entry."
+msgstr "Hızlı Giriş'te düğümlerin girintisini azaltmak için Shift-Tab desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:486 data/io.github.phase1geo.minder.appdata.xml.in:508
+msgid "Updated Italian translation (thanks to @albanobatistella)."
+msgstr "İtalyanca çeviri güncellendi (@albanobatistella'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:487
+msgid "Improved Quick Entry auto-formatting to reduce user errors."
+msgstr "Kullanıcı hatalarını azaltmak için Hızlı Giriş otomatik biçimlendirmesi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:500
+msgid "Added support for adding node links in node, connection or group notes."
+msgstr "Düğüm, bağlantı veya grup notlarında düğüm bağlantıları ekleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:501
+msgid "Added support for providing custom stickers."
+msgstr "Özel çıkartmalar sağlama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:502
+msgid "Added support for callouts that can be applied to nodes."
+msgstr "Düğümlere uygulanabilen çağrı balonları desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:503
+msgid "Added node alignment toolbar in map sidebar when manual layout mode is selected."
+msgstr "Elle düzen modu seçildiğinde harita kenar çubuğunda düğüm hizalama araç çubuğu eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:504
+msgid "Added output scaling to PNG/JPEG export options."
+msgstr "PNG/JPEG dışa aktarma seçeneklerine çıktı ölçekleme eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:509
+msgid "Updated Revised Simplified Chinese translation (thanks to @aerowolf)."
+msgstr "Gözden geçirilmiş Basitleştirilmiş Çince çeviri güncellendi (@aerowolf'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:515
+msgid "Fixed potential issues with custom themes."
+msgstr "Özel temalarla ilgili olası sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:516
+msgid "Fixed tab state saving when tabs are closed."
+msgstr "Sekmeler kapatıldığında sekme durumunun kaydedilmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:517
+msgid "Fixed contextual menu when connection text is editable."
+msgstr "Bağlantı metni düzenlenebilir olduğunda bağlam menüsü düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:531
+msgid "Adding auto-adjusting bottom margin in quick entry."
+msgstr "Hızlı girişte otomatik ayarlanan alt kenar boşluğu ekleniyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:535
+msgid "Fixed application crash when root node contains a note/link and node fill style is enabled."
+msgstr ""
+"Kök düğüm bir not/bağlantı içerdiğinde ve düğüm dolgu stili etkin olduğunda uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:536
+msgid "Fixed issue with unfolding all nodes."
+msgstr "Tüm düğümleri açma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:537
+msgid "Fixing middle mouse drag pan behavior."
+msgstr "Orta fare düğmesiyle sürükleyerek kaydırma davranışı düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:545
+msgid "Added app script subcommands for building/running flatpaks."
+msgstr "Flatpak'leri derlemek/çalıştırmak için uygulama betiği alt komutları eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:549
+msgid "Fixed issues with Flatpak"
+msgstr "Flatpak ile ilgili sorunlar düzeltildi"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:559
+msgid "Adjusted codebase to compile on Fedora"
+msgstr "Kod tabanı Fedora'da derlenecek şekilde ayarlandı"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:567
+msgid "Added new --import command-line option for importing directly from command-line."
+msgstr "Doğrudan komut satırından içe aktarma için yeni --import komut satırı seçeneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:568
+msgid "Added support for importing Markdown."
+msgstr "Markdown içe aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:572
+msgid "Removed --format command-line option in favor of new --import and --export options."
+msgstr "Yeni --import ve --export seçenekleri lehine --format komut satırı seçeneği kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:573
+msgid "Improved export of Markdown output."
+msgstr "Markdown çıktısının dışa aktarımı iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:574
+msgid ""
+"Improved loading of Minder Markdown syntax highlighting to make this an application-only syntax (not user-"
+"wide)."
+msgstr ""
+"Minder Markdown sözdizimi vurgulamasının yüklenmesi, bunu yalnızca uygulamaya özel bir sözdizimi yapacak "
+"şekilde iyileştirildi (kullanıcı genelinde değil)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:578
+msgid "Fixed Markdown export issue with root nodes."
+msgstr "Kök düğümlerle Markdown dışa aktarma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:579
+msgid "Fixed issue with inserting non-printable characters."
+msgstr "Yazdırılamayan karakterlerin eklenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:580
+msgid "Fixed issues with cursor movement for RTL languages."
+msgstr "Sağdan sola diller için imleç hareketi sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:581
+msgid "Fixed issue with using Control-W shortcut when only a single tab is shown."
+msgstr "Yalnızca tek bir sekme gösterilirken Control-W kısayolunun kullanılması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:582
+msgid "Fixed potential issue with adding a new tab."
+msgstr "Yeni sekme eklerken oluşabilecek olası sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:583
+msgid "Fixed issues with tab naming of new, unchanged documents."
+msgstr "Yeni ve değiştirilmemiş belgelerin sekme adlandırmasıyla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:584
+msgid "Fixed cursor/selection issue when the Delete key is used (includes application crash issue)."
+msgstr "Delete tuşu kullanıldığında imleç/seçim sorunu düzeltildi (uygulama çökmesi sorunu dahil)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:585
+msgid "Fixed issue with Control-Up cursor selection shortcut."
+msgstr "Control-Up imleç seçimi kısayolu sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:586
+msgid "Fixed issue with centering a node with Shift-C."
+msgstr "Shift-C ile bir düğümü ortalamayla ilgili sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:587
+msgid "Fixed several issues related to zoom/scaling."
+msgstr "Yakınlaştırma/ölçekleme ile ilgili birkaç sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:588
+msgid "Fixed location of input method entry field (thanks to @aeghn)."
+msgstr "Giriş yöntemi giriş alanının konumu düzeltildi (@aeghn'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:596
+msgid "Added support for embedding image path in Quick Entry."
+msgstr "Hızlı Giriş'te resim yolu gömme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:600 data/io.github.phase1geo.minder.appdata.xml.in:616
+#: data/io.github.phase1geo.minder.appdata.xml.in:647 data/io.github.phase1geo.minder.appdata.xml.in:722
+#: data/io.github.phase1geo.minder.appdata.xml.in:775 data/io.github.phase1geo.minder.appdata.xml.in:809
+msgid "Updated Italian translation (thanks to @albanobattistella)"
+msgstr "İtalyanca çeviri güncellendi (@albanobattistella'ya teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:601
+msgid "Code cleanup"
+msgstr "Kod temizliği"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:605
+msgid "Fixed issues with exported images including selection."
+msgstr "Dışa aktarılan resimlerin seçimi içermesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:606
+msgid "Fixed issue with importing OPML files (thanks to Ygor Mutti)."
+msgstr "OPML dosyalarını içe aktarma sorunu düzeltildi (Ygor Mutti'ye teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:607
+msgid "Fixed issue with undo/redo of Unicode characters."
+msgstr "Unicode karakterlerinin geri alınması/yinelenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:608
+msgid "Fixed issues with exporting to Outliner format."
+msgstr "Outliner biçimine dışa aktarmayla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:620
+msgid "Fixing translation issues with Flatpak"
+msgstr "Flatpak ile çeviri sorunları düzeltiliyor"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:628
+msgid "Added ability to change the size of the node while leaving the embedded image size unchanged."
+msgstr "Gömülü resim boyutunu değiştirmeden düğümün boyutunu değiştirme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:629
+msgid "Added tooltip to node resize handle."
+msgstr "Düğüm yeniden boyutlandırma tutamacına ipucu eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:630
+msgid "Added Flatpak permission for home folder access by default (thanks to @SubhadeepJasu)."
+msgstr "Varsayılan olarak ana klasöre erişim için Flatpak izni eklendi (@SubhadeepJasu'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:631
+msgid "Added header font scaling in notes field."
+msgstr "Not alanında başlık yazı tipi ölçekleme eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:632
+msgid "Added support for exporting a mindmap via the command-line."
+msgstr "Komut satırı üzerinden zihin haritası dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:633
+msgid "Added support for importing via the command-line."
+msgstr "Komut satırı üzerinden içe aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:634
+msgid "Added ability to import a given filesystem as a mindmap."
+msgstr "Belirli bir dosya sistemini zihin haritası olarak içe aktarma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:635
+msgid "Added ability to export a mindmap as a filesystem."
+msgstr "Bir zihin haritasını dosya sistemi olarak dışa aktarma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:636
+msgid "Added zh_CN translation (thanks to @potrans)."
+msgstr "Tercüme zh_CN eklendi (@potrans'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:637
+msgid "Added ability to enable/disable UI animations via gsettings."
+msgstr "Gsettings aracılığıyla arayüz animasyonlarını etkinleştirme/devre dışı bırakma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:638
+msgid "Added ability to associate a note with a selected group."
+msgstr "Seçili bir grupla not ilişkilendirme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:639
+msgid "Added ability to copy and cut nodes via shortcuts when multiple nodes are selected."
+msgstr ""
+"Birden fazla düğüm seçildiğinde kısayollar aracılığıyla düğümleri kopyalama ve kesme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:640
+msgid ""
+"Added ability to insert unicode characters in nodes, connections, and notes when a backslash character is "
+"entered."
+msgstr ""
+"Ters eğik çizgi karakteri girildiğinde düğümlere, bağlantılara ve notlara unicode karakterleri ekleme "
+"yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:641
+msgid "Added support to detect read-only mindmap files and handle them appropriately."
+msgstr "Salt okunur zihin haritası dosyalarını algılama ve uygun şekilde işleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:645
+msgid "Updated German translation (thanks to @hztirf and @bewe)"
+msgstr "Almanca çeviri güncellendi (@hztirf ve @bewe'ye teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:646
+msgid "Updated Czech translation (thanks to @G020B)"
+msgstr "Çekçe çeviri güncellendi (@G020B'ye teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:648 data/io.github.phase1geo.minder.appdata.xml.in:776
+msgid "Updated Russian translation (thanks to Alexandre Prokoudine)"
+msgstr "Rusça çeviri güncellendi (Alexandre Prokoudine'a teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:649
+msgid "Updated Portugese translation (thanks to @AncientBlueFrog)"
+msgstr "Portekizce çeviri güncellendi (@AncientBlueFrog'a teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:650
+msgid "Updated Polish translation (thanks to @pyotr71)"
+msgstr "Lehçe çeviri güncellendi (@pyotr71'e teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:651
+msgid "Updated Flatpak SDK from 6 to 6.1."
+msgstr "Flatpak SDK 6'dan 6.1'e güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:652
+msgid "Improved sticker search (now case insensitive and uses fuzzy search -- thanks to @sibevin)"
+msgstr ""
+"Çıkartma araması iyileştirildi (artık büyük/küçük harfe duyarsız ve bulanık arama kullanıyor -- "
+"@sibevin'e teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:653
+msgid "Changed node borders to use node padding to control shape."
+msgstr "Düğüm kenarlıklarının şekli denetlemek için düğüm iç boşluğunu kullanması sağlandı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:654
+msgid "Changed note popup to display rendered text instead of literal text."
+msgstr "Not açılır penceresi, düz metin yerine işlenmiş metni gösterecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:655
+msgid "Updated headerbar icons for Gnome environments."
+msgstr "Gnome ortamları için başlık çubuğu simgeleri güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:656
+msgid "Mindmap root node text is now used for default filename when initially saving mindmap."
+msgstr ""
+"Zihin haritası ilk kez kaydedilirken varsayılan dosya adı için artık zihin haritası kök düğüm metni "
+"kullanılıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:657
+msgid "Changed image UI in sidebar."
+msgstr "Kenar çubuğundaki resim arayüzü değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:658
+msgid "Removed connection sidebar button bar."
+msgstr "Bağlantı kenar çubuğu düğme çubuğu kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:659
+msgid ""
+"Improved Zoom to Selected Node functionality with name change (to better reflect what this feature does) "
+"and keyboard shortcut."
+msgstr ""
+"Seçili Düğüme Yakınlaştır işlevi, adı değiştirilerek (bu özelliğin ne yaptığını daha iyi yansıtmak için) "
+"ve klavye kısayolu eklenerek iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:660
+msgid "Enhanced OrgMode exporter (includes support for indent mode and improved output)."
+msgstr "OrgMode dışa aktarıcısı geliştirildi (girinti modu desteği ve iyileştirilmiş çıktı içerir)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:661
+msgid "Enhanced image exporting features."
+msgstr "Resim dışa aktarma özellikleri geliştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:662
+msgid ""
+"Minder files no longer contain precise positioning information so eliminate file changes on pan and zoom "
+"operations."
+msgstr ""
+"Minder dosyaları artık hassas konumlandırma bilgisi içermiyor; böylece kaydırma ve yakınlaştırma "
+"işlemlerinde dosya değişiklikleri ortadan kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:663
+msgid "Removed Control-E (export) from shortcuts documentation."
+msgstr "Kısayol belgelerinden Control-E (dışa aktar) kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:664
+msgid "Improved autosave frequency."
+msgstr "Otomatik kaydetme sıklığı iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:668
+msgid "Fixed issues with connections being displayed when ancestor node is folded."
+msgstr "Üst düğüm katlandığında bağlantıların görüntülenmesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:669
+msgid "Fixed issue with loading an older mindmap."
+msgstr "Daha eski bir zihin haritasını yükleme sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:670
+msgid "Fixed syntax highlighting in note fields."
+msgstr "Not alanlarındaki sözdizimi vurgulaması düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:671
+msgid "Fixed Edit Text node menu functionality."
+msgstr "Metni Düzenle düğüm menüsü işlevi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:672
+msgid "Fixed issue with node fonts not following the style inspector."
+msgstr "Düğüm yazı tiplerinin stil denetçisini izlememesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:673
+msgid "Fixed application crashes when exporting to Freemind, Freeplane, XMind8 and Yed formats."
+msgstr "Freemind, Freeplane, XMind8 ve Yed biçimlerine dışa aktarırken uygulama çökmeleri düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:674
+msgid "Fixed issue with saving the state of export switch values."
+msgstr "Dışa aktarma anahtar değerlerinin durumunun kaydedilmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:675
+msgid "Fixed application crash when an image is dropped onto a blank portion of the mindmap canvas."
+msgstr "Zihin haritası tuvalinin boş bir bölümüne resim bırakıldığında uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:676
+msgid "Fixed issues with URL link and text colors not changing when theme is changed."
+msgstr "Tema değiştirildiğinde URL bağlantı ve metin renklerinin değişmemesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:677
+msgid "Fixed application crash when grouping root nodes."
+msgstr "Kök düğümleri gruplarken uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:678
+msgid "Fixed issue causing app script to generate a warning message."
+msgstr "Uygulama betiğinin uyarı mesajı üretmesine neden olan sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:679
+msgid "Fixed potential issue which caused notes to get deleted when selecting nodes, connections or groups."
+msgstr ""
+"Düğümler, bağlantılar veya gruplar seçilirken notların silinmesine neden olabilecek olası sorun "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:680
+msgid "Fixed application crash when saving an unsaved document with no root node."
+msgstr "Kök düğümü olmayan kaydedilmemiş bir belge kaydedilirken uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:681
+msgid "Fixed issues with capitalized keyboard shortcuts."
+msgstr "Büyük harfli klavye kısayollarıyla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:682
+msgid "Fixed issue with loading file via the command-line."
+msgstr "Komut satırı üzerinden dosya yükleme sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:690
+msgid "Added support for shallow (one-level folding)"
+msgstr "Sığ (tek seviyeli katlama) desteği eklendi"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:691
+msgid "Added import/export support for XMind version 2021."
+msgstr "XMind 2021 sürümü için içe/dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:692
+msgid "Added support for external mind-map node linking."
+msgstr "Harici zihin haritası düğümü bağlama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:693
+msgid "Added node link tooltips."
+msgstr "Düğüm bağlantısı ipuçları eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:694
+msgid "Added support for overriding the color of a root node."
+msgstr "Kök düğümün rengini geçersiz kılma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:695
+msgid "Added support for Markdown strikethrough syntax."
+msgstr "Markdown üstü çizili sözdizimi desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:696
+msgid ""
+"Added support for Control-Backspace/Delete to delete the previous/next word when editing node/connection "
+"titles."
+msgstr ""
+"Düğüm/bağlantı başlıkları düzenlenirken önceki/sonraki sözcüğü silmek için Control-Backspace/Delete "
+"desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:697
+msgid "Added tooltip to node fill switch in style inspector."
+msgstr "Stil denetçisindeki düğüm dolgu anahtarına ipucu eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:698
+msgid "Added keyboard shortcuts for adding and removing URL links from node text."
+msgstr "Düğüm metninden URL bağlantıları eklemek ve kaldırmak için klavye kısayolları eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:702
+msgid "Updates to Italian translation (thanks to @albanobattistella)"
+msgstr "İtalyanca çeviri güncellemeleri (@albanobattistella'ya teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:703
+msgid "Updates to German translation (thanks to Hannes Fritz)"
+msgstr "Almanca çeviri güncellemeleri (Hannes Fritz'e teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:704
+msgid "Improved accuracy of the list of translatable files."
+msgstr "Çevrilebilir dosyalar listesinin doğruluğu iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:705
+msgid "Removed ability to use keyboard shortcuts when a mouse button is pressed."
+msgstr "Bir fare düğmesi basılıyken klavye kısayollarını kullanma yeteneği kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:706
+msgid "Removed Accounts permissions from Flatpak manifest as it is no longer needed."
+msgstr "Artık gerekli olmadığından Flatpak manifestinden Accounts izinleri kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:707
+msgid "Improved adding URL link UI to automatically add URL from clipboard if one exists."
+msgstr "Pano'da varsa URL'yi otomatik eklemek için URL bağlantısı ekleme arayüzü iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:711
+msgid "Fixed layout issues when pressing keys while animations are in process."
+msgstr "Animasyonlar sürerken tuşlara basıldığında oluşan düzen sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:712
+msgid "Fixed location of text size help information in the appearances preferences dialog."
+msgstr "Görünüm tercihleri iletişim kutusundaki metin boyutu yardım bilgisinin konumu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:713
+msgid "Fixed UX issues when the Hide Connections switch is enabled."
+msgstr "Bağlantıları Gizle anahtarı etkinleştirildiğinde oluşan kullanıcı deneyimi sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:714
+msgid "Fixed issue with pasting nodes when a node is not selected in a map."
+msgstr "Bir haritada düğüm seçili değilken düğüm yapıştırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:723
+msgid "Updated screenshots for elementary OS 6."
+msgstr "Elementary OS 6 için ekran görüntüleri güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:727
+msgid "Fixed command support for non-English keyboard layouts."
+msgstr "İngilizce olmayan klavye düzenleri için komut desteği düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:735
+msgid "Added support for toggling the task indicator when multiple nodes are selected."
+msgstr "Birden fazla düğüm seçildiğinde görev göstergesini değiştirme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:736
+msgid "Added German translation (thanks to Peter Sonntaga)."
+msgstr "Almanca çeviri eklendi (Peter Sonntaga'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:737
+msgid "Added zoom amount in the zoom button tooltip."
+msgstr "Yakınlaştırma düğmesi ipucuna yakınlaştırma miktarı eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:738
+msgid "Added support for y command to create/remove node links when multiple nodes are selected."
+msgstr ""
+"Birden fazla düğüm seçildiğinde düğüm bağlantıları oluşturmak/kaldırmak için y komutu desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:739
+msgid "Added support for x command to create connections when two nodes are selected."
+msgstr "İki düğüm seçildiğinde bağlantı oluşturmak için x komutu desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:740
+msgid "Added support for system dark mode setting."
+msgstr "Sistem karanlık mod ayarı desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:746
+msgid "Improved task indicator sizes in leaf nodes."
+msgstr "Yaprak düğümlerde görev göstergesi boyutları iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:747
+msgid "Changed fold indicator from a circle to a square."
+msgstr "Katlama göstergesi daireden kareye değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:748
+msgid "Removed zoom in/out menu items and made them buttons instead."
+msgstr "Yakınlaştır/uzaklaştır menü öğeleri kaldırıldı ve bunun yerine düğme yapıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:749
+msgid "Node/connection is now automatically selected on right click if it is not selected."
+msgstr "Seçili değilse sağ tıklandığında düğüm/bağlantı artık otomatik olarak seçiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:750
+msgid "Moved node change contextual menu items into their own submenu."
+msgstr "Düğüm değiştirme bağlam menüsü öğeleri kendi alt menülerine taşındı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:751
+msgid "Changed forward slash command to Control-A for selecting all text."
+msgstr "Tüm metni seçmek için eğik çizgi komutu Control-A olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:752
+msgid "Changed backward slash command to Control-Shift-A for deselecting all text."
+msgstr "Tüm metnin seçimini kaldırmak için ters eğik çizgi komutu Control-Shift-A olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:753
+msgid "Changed F1 command to Control-? for displaying keyboard shortcuts."
+msgstr "Klavye kısayollarını göstermek için F1 komutu Control-? olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:754
+msgid "Updated keyboard shortcuts cheatsheet."
+msgstr "Klavye kısayolları kopya sayfası güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:755
+msgid "Updated code base for elementary OS 6 (gtksourceview-4, libhandy-1, Flatpak support, etc.)"
+msgstr "Elementary OS 6 için kod tabanı güncellendi (gtksourceview-4, libhandy-1, Flatpak desteği vb.)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:759
+msgid "Fixed issue where sticker tooltips were not displaying translated names."
+msgstr "Çıkartma ipuçlarının çevrilmiş adları göstermemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:760
+msgid "Fixed node resizing issues when system font is changed in system settings."
+msgstr ""
+"Sistem ayarlarında sistem yazı tipi değiştirildiğinde düğüm yeniden boyutlandırma sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:761
+msgid "Fixed Flatpak issue to allow dark mode system settings to affect application."
+msgstr "Karanlık mod sistem ayarlarının uygulamayı etkilemesine izin vermek için Flatpak sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:762
+msgid "Fixed layout issues when root node is resized."
+msgstr "Kök düğüm yeniden boyutlandırıldığında oluşan düzen sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:763
+msgid "Fixed squared and rounded link display for nodes attached to root node."
+msgstr "Kök düğüme bağlı düğümler için kare ve yuvarlatılmış bağlantı görünümü düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:764
+msgid "Fixed cursor location when End key used."
+msgstr "End tuşu kullanıldığında imleç konumu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:765
+msgid "Fixed potential node identification generation issue that can lead to bad connections on load."
+msgstr "Yüklemede hatalı bağlantılara yol açabilecek olası düğüm kimliği oluşturma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:766
+msgid "Fixed location of node stickers within the node to improve look."
+msgstr "Görünümü iyileştirmek için düğüm çıkartmalarının düğüm içindeki konumu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:767
+msgid "Fixed issues copying and pasting a single selected node."
+msgstr "Tek bir seçili düğümün kopyalanıp yapıştırılması sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:780
+msgid "Added missing translatable strings in various parts of the UI."
+msgstr "Arayüzün çeşitli bölümlerinde eksik çevrilebilir dizeler eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:781
+msgid "Fixed URL parser issues."
+msgstr "URL ayrıştırıcı sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:782
+msgid "Fixed application crash when forward deleting non-Latin text."
+msgstr "Latin olmayan metni ileri doğru silerken uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:790
+msgid "Small optimization to Meson build procedure."
+msgstr "Meson derleme yordamında küçük iyileştirme."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:794
+msgid "Fixed compile and run issue for distros lacking full granite support."
+msgstr "Tam granite desteği olmayan dağıtımlar için derleme ve çalıştırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:795
+msgid "Fixed issue with displaying correct themes when themes are hidden that don't match system theme."
+msgstr "Sistem temasıyla eşleşmeyen temalar gizlendiğinde doğru temaların görüntülenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:796
+msgid "Added missing translatable strings."
+msgstr "Eksik çevrilebilir dizeler eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:804
+msgid "Added rounded branching style."
+msgstr "Yuvarlatılmış dallanma stili eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:805
+msgid "Added support for drawing clickable folding areas."
+msgstr "Tıklanabilir katlama alanları çizme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:810
+msgid "Changed shape of the unfold indicator."
+msgstr "Açma göstergesinin şekli değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:814
+msgid "Fixed application crash on Manjaro."
+msgstr "Manjaro'da uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:815
+msgid "Fixed link drawing order regression."
+msgstr "Bağlantı çizim sırası gerilemesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:816
+msgid "Removed error output when XML storage files do not exist."
+msgstr "XML depolama dosyaları yokken hata çıktısı kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:817
+msgid "Fixed parsing issue with filepaths starting with file://."
+msgstr "File:// ile başlayan dosya yollarındaki ayrıştırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:825
+msgid "Added support for Control-Home/End to move the cursor to the beginning/end of the text."
+msgstr "İmleci metnin başına/sonuna taşımak için Control-Home/End desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:826
+msgid "Added support for folded children count tooltip."
+msgstr "Katlanmış alt düğüm sayısı ipucu desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:830
+msgid ""
+"Fixed issue where selected text at beginning of text would not be deleted when the Backspace key was used."
+msgstr "Metnin başındaki seçili metnin Backspace tuşu kullanıldığında silinmemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:831
+msgid "Fixed issue where selected text at end of text would not be deleted when the Delete key was used."
+msgstr "Metnin sonundaki seçili metnin Delete tuşu kullanıldığında silinmemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:832
+msgid "Fixed selection issues after moving the cursor by a word."
+msgstr "İmleci bir sözcük hareket ettirdikten sonra oluşan seçim sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:833
+msgid "Fixed Home/End keys to move the cursor to the beginning/end of the current line."
+msgstr "Home/End tuşlarının imleci geçerli satırın başına/sonuna taşıması düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:834
+msgid "Fixed node size and layout when system text size changes between Minder sessions."
+msgstr "Minder oturumları arasında sistem metin boyutu değiştiğinde düğüm boyutu ve düzeni düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:835
+msgid "Fixed issue with application crashing when older Minder file is loaded that used a custom theme."
+msgstr "Özel tema kullanan eski bir Minder dosyası yüklendiğinde uygulamanın çökmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:836
+msgid "Fixed issue with node sidebar image not being properly updated when sidebar is hidden."
+msgstr "Kenar çubuğu gizlendiğinde düğüm kenar çubuğu resminin düzgün güncellenmemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:837
+msgid "Fixed square branch link drawing when some links have arrows drawn in them."
+msgstr "Bazı bağlantılarda oklar çiziliyken kare dal bağlantısı çizimi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:838
+msgid ""
+"Fixed issue with the background border being drawn around link arrows in contexts where it should not."
+msgstr ""
+"Olması gerekmeyen bağlamlarda bağlantı oklarının çevresine arka plan kenarlığı çizilmesi sorunu "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:846
+msgid "Added Basque translation (thanks to @alexgabi)"
+msgstr "Baskça çeviri eklendi (@alexgabi'ye teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:850
+msgid "Updated to Italian translation (thanks to @albanobattistella)."
+msgstr "İtalyanca çeviri güncellendi (@albanobattistella'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:851
+msgid "Updated to Brazilian Portugese translation (thanks to Felipe Simoes)."
+msgstr "Brezilya Portekizcesi çeviri güncellendi (Felipe Simoes'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:852
+msgid "Opening a file will automatically close an existing unsaved, unchanged tab."
+msgstr "Bir dosya açmak, mevcut kaydedilmemiş ve değiştirilmemiş bir sekmeyi otomatik olarak kapatır."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:853
+msgid "Changed color of connection drag handles to yellow."
+msgstr "Bağlantı sürükleme tutamaçlarının rengi sarı olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:854
+msgid "Making it easier to grab connection drag handle when it is close to connection handles."
+msgstr "Bağlantı tutamaçlarına yakın olduğunda bağlantı sürükleme tutamacını yakalamayı kolaylaştırıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:855
+msgid "Reducing auto-saves when editing node text."
+msgstr "Düğüm metni düzenlenirken otomatik kaydetmeler azaltıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:859
+msgid "Removed help information from PNG export panel."
+msgstr "PNG dışa aktarma panelinden yardım bilgisi kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:860
+msgid "Fixed issue with exporting images with connections/stickers which could get cropped out."
+msgstr ""
+"Bağlantılar/çıkartmalar içeren resimleri dışa aktarırken kırpılabilen öğelerle ilgili sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:861
+msgid "Fixed issue with empty tab when file cannot be loaded."
+msgstr "Dosya yüklenemediğinde boş sekme sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:862
+msgid "Fixed issues with application crashes on startup in non-elementary environments."
+msgstr "Elementary olmayan ortamlarda başlangıçta uygulama çökmeleriyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:870
+msgid "Added subscript and superscript support to Markdown parser."
+msgstr "Markdown ayrıştırıcısına alt simge ve üst simge desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:871
+msgid "Added support for switching tabs with Control-Tab and Shift-Control-Tab."
+msgstr "Control-Tab ve Shift-Control-Tab ile sekme değiştirme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:872
+msgid "Added support for remembering last used open/save dialog directories."
+msgstr "Son kullanılan aç/kaydet iletişim kutusu dizinlerini hatırlama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:873
+msgid "Added support for Alt-Left/Right/Up/Down keyboard shortcuts to rearrange sibling nodes."
+msgstr ""
+"Kardeş düğümleri yeniden düzenlemek için Alt-Sol/Sağ/Yukarı/Aşağı klavye kısayolları desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:874
+msgid "Added support for searching all tabs (thanks to @Messius58)."
+msgstr "Tüm sekmelerde arama desteği eklendi (@Messius58'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:875
+msgid "Added about window for non-elementary builds."
+msgstr "Elementary olmayan derlemeler için hakkında penceresi eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:876
+msgid "Added ability to move child nodes to parent via Alt+direction."
+msgstr "Alt+yön ile alt düğümleri üst düğüme taşıma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:877
+msgid "Added support for including images in Markdown export."
+msgstr "Markdown dışa aktarımına resimleri dahil etme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:881
+msgid "Added installation instructions to README.md for Debian (thanks to Robert Hubinak)."
+msgstr "README.md'ye Debian için kurulum talimatları eklendi (Robert Hubinak'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:882
+msgid "Replaced export UI with a new, improved UI with support for export options."
+msgstr ""
+"Dışa aktarma arayüzü, dışa aktarma seçeneklerini destekleyen yeni ve iyileştirilmiş bir arayüzle "
+"değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:883
+msgid "Moved add node menu items to a submenu."
+msgstr "Düğüm ekleme menü öğeleri bir alt menüye taşındı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:884
+msgid "Improved focus mode behavior."
+msgstr "Odak modu davranışı iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:885
+msgid "Changed property header button to a toggle button and clarified the tooltip."
+msgstr "Özellik başlık düğmesi bir açma/kapama düğmesine dönüştürüldü ve ipucu netleştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:886
+msgid "Changed keyboard shortcut to open sidebar from Control-| to F9."
+msgstr "Kenar çubuğunu açma klavye kısayolu Control-| yerine F9 olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:887
+msgid "Changed non-symbolic header bar icons to symbolic icons for non-elementary OS environments."
+msgstr ""
+"Elementary OS olmayan ortamlar için sembolik olmayan başlık çubuğu simgeleri sembolik simgelerle "
+"değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:888
+msgid "Improved link drawing algorithm to make link connections easier to see."
+msgstr "Bağlantı çizgilerinin daha kolay görülmesi için bağlantı çizim algoritması iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:889
+msgid "Changed Link Color in node inspector to Color to reflect the colors use."
+msgstr "Düğüm denetçisindeki Bağlantı Rengi, kullanılan renkleri yansıtması için Renk olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:890
+msgid "Improved task button drawing."
+msgstr "Görev düğmesi çizimi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:894
+msgid "Fixed issue where tab background colors were incorrect when changing tabs."
+msgstr "Sekmeler değiştirilirken sekme arka plan renklerinin yanlış olması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:895
+msgid "Fixed issue with getting valac pathname from Meson (thanks to paluszak)."
+msgstr "Meson'dan valac yol adını alma sorunu düzeltildi (paluszak'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:896
+msgid "Added desktop update call to post_install.py script."
+msgstr "Betiğine post_install.py masaüstü güncelleme çağrısı eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:897
+msgid "Fixed issue with sidebar sizing."
+msgstr "Kenar çubuğu boyutlandırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:898
+msgid "Fixed issue with remembering the sticker sidebar panel was last opened when restarting."
+msgstr ""
+"Yeniden başlatıldığında çıkartma kenar çubuğu panelinin en son ne zaman açıldığını hatırlama sorunu "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:899
+msgid "Fixed layout issues when unfolding a parent with folded children."
+msgstr "Katlanmış alt düğümleri olan bir üst düğüm açılırken oluşan düzen sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:900
+msgid "Fixed issue with hiding node groups when the main node in group is folded."
+msgstr "Gruptaki ana düğüm katlandığında düğüm gruplarının gizlenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:901
+msgid "Fixed issue with displaying link color in sidebar when root node is selected."
+msgstr "Kök düğüm seçildiğinde kenar çubuğunda bağlantı renginin görüntülenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:902
+msgid ""
+"Fixed alpha value used for drawing node grouping when encompassed nodes are not in focus when focus mode "
+"is enabled."
+msgstr ""
+"Odak modu etkinleştirildiğinde kapsanan düğümler odakta değilken düğüm gruplamasını çizmek için "
+"kullanılan alfa değeri düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:903
+msgid "Fixed issue with saving manually added embedded links in node text."
+msgstr "Düğüm metnine elle eklenen gömülü bağlantıların kaydedilmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:904
+msgid "Fixed undo/redo text editing support."
+msgstr "Geri al/yinele metin düzenleme desteği düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:905
+msgid "Updated keyboard shortcuts in help window."
+msgstr "Yardım penceresindeki klavye kısayolları güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:906
+msgid "Fixed issue of tab content flashing when application opens with multiple tabs."
+msgstr "Uygulama birden fazla sekmeyle açıldığında sekme içeriğinin yanıp sönmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:907
+msgid "Fixed error when closing a tab."
+msgstr "Bir sekmeyi kapatırken oluşan hata düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:908
+msgid "Fixed issue with undo'ing text modifications."
+msgstr "Metin değişikliklerini geri alma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:909
+msgid "Fixed issues with style inspector scale widgets not properly reflecting their current value."
+msgstr ""
+"Stil denetçisi ölçek bileşenlerinin geçerli değerlerini düzgün yansıtmamasıyla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:910
+msgid "Fixed various issues with node layout."
+msgstr "Düğüm düzeniyle ilgili çeşitli sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:911
+msgid "Fixed issue with undo'ing the deletion of a single node."
+msgstr "Tek bir düğümün silinmesini geri alma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:923
+msgid "Fixed application crash issues due to using custom themes."
+msgstr "Özel temalar kullanımından kaynaklanan uygulama çökme sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:924
+msgid "Added missing theme colors in custom theme pane."
+msgstr "Özel tema bölmesinde eksik tema renkleri eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:925
+msgid "Fixed issues with application crash when editing a root node."
+msgstr "Kök düğüm düzenlenirken uygulama çökmesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:926
+msgid "Fixed issue with filepath parser highlighting normal text that contains slash characters."
+msgstr "Eğik çizgi karakterleri içeren normal metni vurgulayan dosya yolu ayrıştırıcısı sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:934
+msgid "Added Shift-e keyboard shortcut to edit note text for nodes and connections."
+msgstr "Düğümler ve bağlantılar için not metnini düzenlemek üzere Shift-e klavye kısayolu eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:939
+msgid "Improved automatic layout of node trees when adjacent tree sizes change."
+msgstr "Bitişik ağaç boyutları değiştiğinde düğüm ağaçlarının otomatik düzeni iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:940
+msgid ""
+"Changed node and connection contextual menus to show (Edit Note) instead of (Add Note) and (Remove Note) "
+"options."
+msgstr ""
+"Düğüm ve bağlantı bağlam menüleri, (Not Ekle) ve (Notu Kaldır) seçenekleri yerine (Notu Düzenle) "
+"gösterecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:944
+msgid "Fixing compilation issues."
+msgstr "Derleme sorunları düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:945
+msgid "Fixing behavior of 't' command when node is selected."
+msgstr "Düğüm seçiliyken 't' komutunun davranışı düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:946
+msgid "Fixing support for undo/redo of root node insertion."
+msgstr "Kök düğüm eklemenin geri alınması/yinelenmesi desteği düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:954
+msgid "Added Preferences dialog."
+msgstr "Tercihler iletişim kutusu eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:955
+msgid "Added Portuguese translation (thanks to Andre Barata)."
+msgstr "Portekizce çeviri eklendi (Andre Barata'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:956
+msgid "Added keyboard shortcut (Menu or Shift-F10) to display contextual menus in mindmap."
+msgstr "Zihin haritasında bağlam menülerini göstermek için klavye kısayolu (Menu veya Shift-F10) eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:957
+msgid "Added default theme preference option."
+msgstr "Varsayılan tema tercih seçeneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:958
+msgid "Added preference option to select map items on cursor hover."
+msgstr "İmleç üzerine geldiğinde harita öğelerini seçme tercih seçeneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:959
+msgid ""
+"Added Shift+Home/End support for selecting all text from current cursor to beginning/end of node or "
+"connection titles when editing."
+msgstr ""
+"Düzenleme sırasında geçerli imleçten düğüm veya bağlantı başlıklarının başına/sonuna kadar tüm metni "
+"seçmek için Shift+Home/End desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:960
+msgid "Added support for PlantUML import/export."
+msgstr "PlantUML içe/dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:961
+msgid "Added support for displaying notifications on completion of export operation."
+msgstr "Dışa aktarma işlemi tamamlandığında bildirim gösterme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:962
+msgid "Added keyboard shortcuts for displaying tabs in sidebar."
+msgstr "Kenar çubuğunda sekmeleri göstermek için klavye kısayolları eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:963
+msgid ""
+"Added support for making filepath URIs clickable in nodes, connections and notes (displays the files in "
+"the file manager application)."
+msgstr ""
+"Düğümler, bağlantılar ve notlarda dosya yolu URI'lerini tıklanabilir yapma desteği eklendi (dosyaları "
+"dosya yöneticisi uygulamasında görüntüler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:967
+msgid ""
+"When nodes are copied to clipboard, pasting them as text in an external application will be displayed as "
+"in text export format."
+msgstr ""
+"Düğümler panoya kopyalandığında, bunlar bir harici uygulamada metin olarak yapıştırıldığında metin dışa "
+"aktarma biçimindeki gibi görüntülenir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:968
+msgid ""
+"When text is copied to the clipboard from an external application, pasting as nodes in Minder will parse "
+"in text import format."
+msgstr ""
+"Bir harici uygulamadan panoya metin kopyalandığında, Minder'da düğüm olarak yapıştırma metin içe aktarma "
+"biçiminde ayrıştırılır."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:969
+msgid "Improved look of menu accelerators and added missing accelerators."
+msgstr "Menü hızlandırıcılarının görünümü iyileştirildi ve eksik hızlandırıcılar eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:970
+msgid "Changed 't' command to transition task status from disabled to enabled to done and back to disabled."
+msgstr ""
+"'t' komutu görev durumunu devre dışından etkine, tamamlandıya ve tekrar devre dışına geçirecek şekilde "
+"değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:974
+msgid "Fixed issues with undo/redo of node/connection title changes."
+msgstr "Düğüm/bağlantı başlığı değişikliklerinin geri alınması/yinelenmesi sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:975
+msgid "Fixed issue with undoing a connection add operation."
+msgstr "Bağlantı ekleme işlemini geri alma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:976
+msgid "Fixed issue with connection titles being clear when connection is moved to a different node."
+msgstr "Bağlantı farklı bir düğüme taşındığında bağlantı başlıklarının temizlenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:977
+msgid "Fixed UI issue with changing window width by dragging right side of window when sidebar is hidden."
+msgstr ""
+"Kenar çubuğu gizliyken pencerenin sağ tarafı sürüklenerek pencere genişliği değiştirildiğinde oluşan "
+"arayüz sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:978
+msgid "Fixed issues with inputting special characters with US international keyboard."
+msgstr "US international klavye ile özel karakter girme sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:979
+msgid "Fixed issue where images in resized nodes were not displaying properly on application restart."
+msgstr ""
+"Uygulama yeniden başlatıldığında yeniden boyutlandırılmış düğümlerdeki resimlerin düzgün görüntülenmemesi "
+"sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:980
+msgid ""
+"Fixed issue where copying a filename in a file manager and pasting in Minder would attempt to past the "
+"icon image instead of the filename when editing text."
+msgstr ""
+"Bir dosya yöneticisinde dosya adı kopyalanıp Minder'da metin düzenlenirken yapıştırıldığında dosya adı "
+"yerine simge resmini yapıştırmaya çalışma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:988
+msgid "Added Markdown highlighting support to node titles."
+msgstr "Düğüm başlıklarına Markdown vurgulama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:989
+msgid "Added ability to set the maximum node size in style inspector."
+msgstr "Stil denetçisinde maksimum düğüm boyutunu ayarlama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:990
+msgid "Added ability to set the maximum connection title size in style inspector."
+msgstr "Stil denetçisinde maksimum bağlantı başlığı boyutunu ayarlama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:991
+msgid "Added ability to set text field font size via gsetting."
+msgstr "Gsetting aracılığıyla metin alanı yazı tipi boyutunu ayarlama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:992
+msgid "Added ability to set branch margin in the style inspector."
+msgstr "Stil denetçisinde dal kenar boşluğunu ayarlama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:993
+msgid "Added ability to add stickers to nodes, connections and anywhere else in the mind map."
+msgstr "Düğümlere, bağlantılara ve zihin haritasının herhangi bir yerine çıkartma ekleme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:994
+msgid "Added ability to visually create and display node groupings."
+msgstr "Düğüm gruplamalarını görsel olarak oluşturma ve gösterme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:995
+msgid "Added import/export support for XMind."
+msgstr "XMind için içe/dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:996
+msgid ""
+"Added support for specifying if connection titles should be added immediately after creating a connection."
+msgstr ""
+"Bir bağlantı oluşturulduktan hemen sonra bağlantı başlıklarının eklenip eklenmeyeceğini belirtme desteği "
+"eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:997
+msgid "Added support for middle-click-and-drag to pan the canvas (Alt + mouse movement still supported)."
+msgstr ""
+"Tuvali kaydırmak için orta tıkla ve sürükle desteği eklendi (Alt + fare hareketi hâlâ destekleniyor)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:998
+msgid "Added keyboard shortcut for the Zoom to Fit option (Control-1)."
+msgstr "Sığdıracak Şekilde Yakınlaştır seçeneği için klavye kısayolu (Control-1) eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:999
+msgid "Added new Mouse Events shortcut panel in shortcut cheatsheet."
+msgstr "Kısayol kopya sayfasına yeni Fare Olayları kısayol paneli eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1003
+msgid "Removed the sidebar style affects selector and using the status of the current selection instead."
+msgstr "Kenar çubuğu stil etkileri seçicisi kaldırıldı ve bunun yerine geçerli seçimin durumu kullanılıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1004
+msgid "Lowered the minimum node margin from 5 pixels to 1 pixel to allow for greater node density."
+msgstr ""
+"Daha yüksek düğüm yoğunluğuna izin vermek için minimum düğüm kenar boşluğu 5 pikselden 1 piksele "
+"düşürüldü."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1005
+msgid "Removed connection title editing field in sidebar for better UI consistency."
+msgstr "Daha iyi arayüz tutarlılığı için kenar çubuğundaki bağlantı başlığı düzenleme alanı kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1006
+msgid "Removed bold and italicized fonts from the style inspector font selectors."
+msgstr "Stil denetçisi yazı tipi seçicilerinden kalın ve eğik yazı tipleri kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1007
+msgid "If connection title is empty, the title will be automatically removed."
+msgstr "Bağlantı başlığı boşsa başlık otomatik olarak kaldırılır."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1008
+msgid "Updated application icon (thanks to Fatih20)."
+msgstr "Uygulama simgesi güncellendi (Fatih20'ye teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1012
+msgid "Fixed issue with importing Freemind notes."
+msgstr "Freemind notlarını içe aktarma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1013
+msgid "Fixed display of right-to-left text within nodes."
+msgstr "Düğümler içindeki sağdan sola metnin görüntülenmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1014
+msgid "Fixed issues with loading a .minder file that contains errant information."
+msgstr "Hatalı bilgi içeren bir .minder dosyasını yükleme sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1015
+msgid "Fixed issues with the layout of connection titles."
+msgstr "Bağlantı başlıklarının düzeniyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1016
+msgid "Fixed input method support when editing connection titles."
+msgstr "Bağlantı başlıkları düzenlenirken giriş yöntemi desteği düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1017
+msgid "Fixed position of fold indicator when tree layout is Upwards."
+msgstr "Ağaç düzeni Yukarı doğru olduğunda katlama göstergesinin konumu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1018
+msgid "Fixed node display issue when a node link is clicked to a node that is folded."
+msgstr "Katlanmış bir düğüme düğüm bağlantısı tıklandığında oluşan düğüm görüntüleme sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1019
+msgid "Fixed error when connection title is double clicked when no text is present."
+msgstr "Metin yokken bağlantı başlığına çift tıklandığında oluşan hata düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1020
+msgid "Fixed issue with opening the same document twice (only one tab will now exist per file)."
+msgstr "Aynı belgeyi iki kez açma sorunu düzeltildi (artık her dosya için yalnızca bir sekme bulunur)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1021
+msgid ""
+"Fixed Shift-Control-s keyboard shortcut to display the 'Save As' dialog instead of the 'Open' dialog."
+msgstr ""
+"Shift-Control-s klavye kısayolu, 'Aç' iletişim kutusu yerine 'Farklı Kaydet' iletişim kutusunu gösterecek "
+"şekilde düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1022
+msgid "Fixed issue that allows you to click on or drag onto a hidden node."
+msgstr "Gizli bir düğüme tıklamanıza veya üzerine sürüklemenize izin veren sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1030 data/io.github.phase1geo.minder.appdata.xml.in:1043
+msgid "Fixed issue with setting cursor position with mouse when zoom factor is not 100 percent."
+msgstr "Yakınlaştırma faktörü %100 değilken fareyle imleç konumunu ayarlama sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1031 data/io.github.phase1geo.minder.appdata.xml.in:1044
+msgid "Fixed issue with reading in Minder files that exceed the XML parser size limitations."
+msgstr "XML ayrıştırıcısı boyut sınırlarını aşan Minder dosyalarını okuma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1052
+msgid "Added support for selecting nodes by dragging out a selection box."
+msgstr "Seçim kutusu sürükleyerek düğüm seçme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1053
+msgid "Added ability to configure the color used in connection titles."
+msgstr "Bağlantı başlıklarında kullanılan rengi yapılandırma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1054
+msgid "Added Italian translation (thanks to albanobattistella on GitHub)."
+msgstr "İtalyanca çeviri eklendi (GitHub'da albanobattistella'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1058
+msgid "Refined and pixel fitted the application icon (thanks to Fatih20 on GitHub)."
+msgstr "Uygulama simgesi rafine edildi ve piksel uyumlu hale getirildi (GitHub'da Fatih20'ye teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1059
+msgid "Changed panning with mouse from left-click with motion to Alt with motion."
+msgstr "Fareyle kaydırma, hareketle sol tıklamadan hareketle Alt'a değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1060
+msgid "Changed select parent to work with multiple selected nodes."
+msgstr "Üst düğümü seçme, birden fazla seçili düğümle çalışacak şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1061
+msgid "Updated keyboard shortcuts cheatsheet for task commands."
+msgstr "Görev komutları için klavye kısayolları kopya sayfası güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1062
+msgid "Updated Spanish translation (thanks to febrezo on GitHub)."
+msgstr "İspanyolca çeviri güncellendi (GitHub'da febrezo'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1066
+msgid "Fixed issues with changing connection styles."
+msgstr "Bağlantı stillerini değiştirmeyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1067
+msgid ""
+"Fixed application crashes associated with changing layout to a balanceable layout with animations enabled."
+msgstr ""
+"Animasyonlar etkinken düzeni dengelenebilir bir düzene değiştirmeyle ilişkili uygulama çökmeleri "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1068
+msgid "Fixed display of cursor when it is over a clickable feature in the mind map."
+msgstr "İmleç zihin haritasında tıklanabilir bir özelliğin üzerindeyken imleç görüntülenmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1069
+msgid "Fixed issues with creating custom themes."
+msgstr "Özel temalar oluşturmayla ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1070
+msgid "Fixed cursor in note editor when Control key is held over a URL link."
+msgstr "Not düzenleyicide bir URL bağlantısı üzerinde Control tuşu basılıyken imleç düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1071
+msgid "Fixed meson.build issue when comparing valac version."
+msgstr "Valac sürümü karşılaştırılırken oluşan meson.build sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1072
+msgid "Fixed connection colors in dark themes to help them be more visible."
+msgstr "Koyu temalarda bağlantı renkleri daha görünür olmaları için düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1073
+msgid "Fixed issue where connection colors don't follow theme if they have not been manually changed."
+msgstr "Bağlantı renkleri elle değiştirilmediyse temayı izlememesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1074
+msgid ""
+"Fixed application crash when animation is disabled, a node is moved, animation is enabled and a node is "
+"moved."
+msgstr ""
+"Animasyon devre dışıyken bir düğüm taşındığında, animasyon etkinleştirilip bir düğüm taşındığında oluşan "
+"uygulama çökmesi düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1075
+msgid "Fixed various issues with quick entry."
+msgstr "Hızlı girişle ilgili çeşitli sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1076
+msgid "Fixed ability to open one or more files from the command-line or from a file browser."
+msgstr "Komut satırından veya bir dosya tarayıcısından bir veya daha fazla dosya açma yeteneği düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1077
+msgid "Fixed issues with connection coloring."
+msgstr "Bağlantı renklendirmeyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1078
+msgid "Fixed issue with pasting UTF8 strings from clipboard."
+msgstr "Panodan UTF8 dizeleri yapıştırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1086
+msgid "Added support for pasting an image or text as a new node."
+msgstr "Bir resmi veya metni yeni bir düğüm olarak yapıştırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1087
+msgid "Added support for pasting an image or text, replacing the current node content."
+msgstr "Geçerli düğüm içeriğini değiştirerek bir resim veya metin yapıştırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1088
+msgid "Added support for pasting text, replacing the current connection content."
+msgstr "Geçerli bağlantı içeriğini değiştirerek metin yapıştırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1089
+msgid "Added task support to Outliner import/export."
+msgstr "Outliner içe/dışa aktarmasına görev desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1090
+msgid "Added keyboard shortcut (Control-E) to display export interface."
+msgstr "Dışa aktarma arayüzünü göstermek için klavye kısayolu (Control-E) eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1091
+msgid "Added support for creating a new root node hitting the Return key when no node is selected."
+msgstr "Hiçbir düğüm seçili değilken Return tuşuna basarak yeni bir kök düğüm oluşturma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1092
+msgid "Added ability to add a new root node via the contextual menu when no node is selected."
+msgstr "Hiçbir düğüm seçili değilken bağlam menüsü aracılığıyla yeni bir kök düğüm ekleme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1093
+msgid "Added ability to launch quick entry dialog via the contextual menu when no node is selected."
+msgstr ""
+"Hiçbir düğüm seçili değilken bağlam menüsü aracılığıyla hızlı giriş iletişim kutusunu başlatma yeteneği "
+"eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1094
+msgid "Added node alignment support for manual node layouts."
+msgstr "Elle düğüm düzenleri için düğüm hizalama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1095
+msgid "Added ability to create a connected root node."
+msgstr "Bağlantılı bir kök düğüm oluşturma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1096
+msgid "Added ability to replace/edit nodes via the Quick Entry feature."
+msgstr "Hızlı Giriş özelliği aracılığıyla düğümleri değiştirme/düzenleme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1100
+msgid "Updated image editor dialog button bar to include support for clipboard operations."
+msgstr ""
+"Resim düzenleyici iletişim kutusu düğme çubuğu, pano işlemleri desteğini içerecek şekilde güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1101
+msgid "Improved display of buttons in image area of the node inspector sidebar."
+msgstr "Düğüm denetçisi kenar çubuğunun resim alanındaki düğmelerin görüntülenmesi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1102
+msgid "Updated keyboard shortcut cheatsheet."
+msgstr "Klavye kısayolları kopya sayfası güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1103
+msgid "Changed quick text entry keyboard shortcut from Control-E to Control-Shift-E."
+msgstr "Hızlı metin girişi klavye kısayolu Control-E'den Control-Shift-E'ye değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1104
+msgid "Changed the paste text in contextual menu to indicate what will be pasted."
+msgstr ""
+"Bağlam menüsündeki metni yapıştır seçeneği, neyin yapıştırılacağını belirtecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1105
+msgid "Updated Outliner import/export support for tasks."
+msgstr "Görevler için Outliner içe/dışa aktarma desteği güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1106
+msgid "Added tooltip and changed cursor when cursor is over a link and the Control key is held down."
+msgstr "İmleç bir bağlantının üzerindeyken ve Control tuşu basılıyken ipucu eklendi ve imleç değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1110
+msgid "Removed empty Outliner rows from being added when Outliner file is imported."
+msgstr "Outliner dosyası içe aktarıldığında boş Outliner satırlarının eklenmesi kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1111
+msgid "Fixed loss of selection when shift key is held down and the background is clicked."
+msgstr "Shift tuşu basılıyken arka plana tıklandığında seçimin kaybolması düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1112
+msgid "Added themed background color to exported PDF format."
+msgstr "Dışa aktarılan PDF biçimine temalı arka plan rengi eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1113
+msgid "Fixed exports to allow existing files to be overwritten."
+msgstr "Mevcut dosyaların üzerine yazılmasına izin vermek için dışa aktarmalar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1114
+msgid "Fixed Org-Mode export syntax errors."
+msgstr "Org-Mode dışa aktarma sözdizimi hataları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1122
+msgid "Added support for using input methods."
+msgstr "Giriş yöntemlerini kullanma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1123
+msgid "Added Dutch translation (thanks to Heimen Stoffels)."
+msgstr "Felemenkçe çeviri eklendi (Heimen Stoffels'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1127
+msgid "Updated README.md to indicate which version of valac should be used if building from source."
+msgstr ""
+"Kaynaktan derleme yapılacaksa hangi valac sürümünün kullanılması gerektiğini belirtmek için README.md "
+"güncellendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1128
+msgid "Changed unnamed default filename to use translated value."
+msgstr "Adsız varsayılan dosya adı, çevrilmiş değeri kullanacak şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1129
+msgid "Updated French translations (thanks to Nathan Bonnemains)."
+msgstr "Fransızca çeviriler güncellendi (Nathan Bonnemains'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1130
+msgid "Changed tab colors to match current document background."
+msgstr "Sekme renkleri, geçerli belge arka planıyla eşleşecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1131
+msgid "Adjusted dark theme to help with current tab contrast."
+msgstr "Geçerli sekme kontrastına yardımcı olmak için koyu tema ayarlandı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1135
+msgid "Fixed issue with New Document plank command to load application data before opening new tab."
+msgstr "Yeni Belge plank komutunun yeni sekme açmadan önce uygulama verilerini yüklemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1136
+msgid "Fixed build issues with compiling libarchive code using newer versions of libarchive and valac."
+msgstr ""
+"Daha yeni libarchive ve valac sürümleriyle libarchive kodunu derlerken oluşan derleme sorunları "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1137
+msgid "Fixed issues with translating shortcut cheetsheat strings."
+msgstr "Kısayol kopya sayfası dizelerinin çevrilmesiyle ilgili sorunlar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1138
+msgid "Fixed issue with exporting images when manual layout mode is selected."
+msgstr "Elle düzen modu seçildiğinde resimleri dışa aktarma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1146
+msgid "Added support for importing/exporting Outliner files (new app in AppCenter!)."
+msgstr "Outliner dosyalarını içe/dışa aktarma desteği eklendi (AppCenter'da yeni uygulama!)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1147
+msgid "Added map inspector switch to enable/disable automatic rotation of main branch link color selection."
+msgstr ""
+"Ana dal bağlantı rengi seçiminin otomatik döndürülmesini etkinleştirmek/devre dışı bırakmak için harita "
+"denetçisi anahtarı eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1148
+msgid "Added ability to set all selected nodes to a specific color."
+msgstr "Tüm seçili düğümleri belirli bir renge ayarlama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1149
+msgid "Added ability to set all selected nodes to a randomly selected link color."
+msgstr "Tüm seçili düğümleri rastgele seçilen bir bağlantı rengine ayarlama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1150
+msgid "Added ability to allow descendant nodes to have different link colors than ancestor nodes."
+msgstr ""
+"Alt düğümlerin üst düğümlerden farklı bağlantı renklerine sahip olmasına izin verme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1151
+msgid ""
+"Added ability to cause a descendant node with a different color than its parent to re-use the parent "
+"color."
+msgstr ""
+"Üst düğümünden farklı bir renge sahip bir alt düğümün üst düğüm rengini yeniden kullanmasına neden olma "
+"yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1152
+msgid "Added ability to select children nodes using Control-click."
+msgstr "Control-tıklama kullanarak alt düğümleri seçme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1153
+msgid ""
+"Added ability to export a mind-map as a new Portable Minder filetype which will allow Minder files to be "
+"copied between different users/filesystems."
+msgstr ""
+"Bir zihin haritasını yeni Portable Minder dosya türü olarak dışa aktarma yeteneği eklendi; bu, Minder "
+"dosyalarının farklı kullanıcılar/dosya sistemleri arasında kopyalanmasına izin verir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1154
+msgid "Added ability to export to Org-Mode format."
+msgstr "Org-Mode biçimine dışa aktarma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1158
+msgid "Updated French translation (thanks to Nathan Bonnemains)."
+msgstr "Fransızca çeviri güncellendi (Nathan Bonnemains'e teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1159
+msgid "Improved OPML import support."
+msgstr "OPML içe aktarma desteği iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1160
+msgid "Changed ability to select a subtree by Control + double-click."
+msgstr "Control + çift tıklama ile alt ağaç seçme yeteneği değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1161
+msgid "Changed ability to select all nodes of the current level by Control + triple-click."
+msgstr "Control + üçlü tıklama ile geçerli düzeydeki tüm düğümleri seçme yeteneği değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1165
+msgid "Fixed NodeJS version for Travis CI."
+msgstr "Travis CI için NodeJS sürümü düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1166
+msgid "Fixed issue with adding a new child node that doesn't cause other descendant nodes to unfold."
+msgstr "Yeni bir alt düğüm eklenmesinin diğer alt düğümlerin açılmasına neden olmaması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1167
+msgid "Fixed issue with showing/hiding sidebar."
+msgstr "Kenar çubuğunu gösterme/gizleme sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1168
+msgid "Fixed segmentation faults when loading a theme."
+msgstr "Bir tema yüklenirken oluşan segmentasyon hataları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1169
+msgid ""
+"Fixed issue with the style inspector Change Affect value when selection changes (thanks to Viliam K.)."
+msgstr ""
+"Seçim değiştiğinde stil denetçisi Değişiklik Etkisi değeri sorunu düzeltildi (Viliam K.'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1170
+msgid "Fixed issue with node markup within the node text (thanks to Viliam K)."
+msgstr "Düğüm metni içindeki düğüm işaretlemesi sorunu düzeltildi (Viliam K'ya teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1171
+msgid "Fixed issue with tab state not being properly saved when a new tab is added."
+msgstr "Yeni sekme eklendiğinde sekme durumunun düzgün kaydedilmemesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1172
+msgid "Fixed bug with updating tab tooltip and saving tab state when filename is changed."
+msgstr ""
+"Dosya adı değiştirildiğinde sekme ipucunun güncellenmesi ve sekme durumunun kaydedilmesi hatası "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1180
+msgid "Added ability to delete a single node (instead of the node and its subtree) in the contextual menu."
+msgstr "Bağlam menüsünde tek bir düğümü silme yeteneği eklendi (düğüm ve alt ağacı yerine)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1181
+msgid "When a new document is first saved, the first root node text is used as the default filename."
+msgstr "Yeni bir belge ilk kez kaydedildiğinde varsayılan dosya adı olarak ilk kök düğüm metni kullanılır."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1182
+msgid ""
+"Added multi-select support which includes: Changing styles; Copy, cut, paste and delete support; Connect "
+"two selected nodes; Create node links between two or more selected nodes; and Fold/unfold selected nodes."
+msgstr ""
+"Çoklu seçim desteği eklendi: Stilleri değiştirme; Kopyalama, kesme, yapıştırma ve silme desteği; İki "
+"seçili düğümü bağlama; İki veya daha fazla seçili düğüm arasında düğüm bağlantıları oluşturma; ve Seçili "
+"düğümleri katlama/açma."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1184
+msgid "Added support for URLs in node titles."
+msgstr "Düğüm başlıklarında URL desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1185
+msgid ""
+"Added support for Markdown within a note: Notes are syntax highlighted; and Embedded URLs can be opened "
+"by Control-Clicking on them."
+msgstr ""
+"Not içinde Markdown desteği eklendi: Notlar sözdizimi vurgulanır; ve Gömülü URL'ler üzerlerine Control-"
+"tıklanarak açılabilir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1189
+msgid ""
+"Updated application icon and other recently improved icons for improved readability (thanks to Nararyans "
+"R.I.)."
+msgstr ""
+"Okunabilirliği artırmak için uygulama simgesi ve yakın zamanda iyileştirilen diğer simgeler güncellendi "
+"(Nararyans R.I.'ye teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1190
+msgid "Improved look and readability of theme icons in the sidebar."
+msgstr "Kenar çubuğundaki tema simgelerinin görünümü ve okunabilirliği iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1191
+msgid "Changed sidebar to display theme icons in a grid layout."
+msgstr "Kenar çubuğu tema simgelerini ızgara düzeninde gösterecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1192
+msgid "Improved various export format output."
+msgstr "Çeşitli dışa aktarma biçimi çıktıları iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1196
+msgid "Fixed various compiler warnings/errors after compiling with latest version of Vala compiler."
+msgstr ""
+"Vala derleyicisinin en son sürümüyle derledikten sonra oluşan çeşitli derleyici uyarıları/hataları "
+"düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1204
+msgid "Improved various icons (thanks to Nararyans R.I.)"
+msgstr "Çeşitli simgeler iyileştirildi (Nararyans R.I.'ye teşekkürler)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1208
+msgid "Downgraded Node.js to fix Travis CI builds"
+msgstr "Travis CI derlemelerini düzeltmek için Node.js sürümü düşürüldü"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1209
+msgid "Fixed various compiler errors/warnings"
+msgstr "Çeşitli derleyici hataları/uyarıları düzeltildi"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1217
+msgid "Added export to yEd."
+msgstr "Dışa aktarma yEd eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1218
+msgid "Added ability to create, edit and delete custom themes."
+msgstr "Özel temalar oluşturma, düzenleme ve silme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1219
+msgid "Added new quick entry mode, allowing node trees to be input within a text editor."
+msgstr ""
+"Yeni hızlı giriş modu eklendi; düğüm ağaçlarının bir metin düzenleyici içinde girilmesine izin verir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1220
+msgid "Added Control-W keyboard shortcut to close the current tab."
+msgstr "Geçerli sekmeyi kapatmak için Control-W klavye kısayolu eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1221
+msgid "Added shortcut exploration help window (use F1 key to display)."
+msgstr "Kısayol keşif yardım penceresi eklendi (göstermek için F1 tuşunu kullanın)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1225
+msgid "New search icon which has better contrast for Minder's themed header bar (thanks to Nararyans R.I.)."
+msgstr ""
+"Minder'ın temalı başlık çubuğu için daha iyi kontrasta sahip yeni arama simgesi (Nararyans R.I.'ye "
+"teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1226
+msgid "New non-symbolic sidebar icon in header bar (thanks to Nararyans R.I.)."
+msgstr "Başlık çubuğunda yeni sembolik olmayan kenar çubuğu simgesi (Nararyans R.I.'ye teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1227
+msgid ""
+"New Minder application icon which fits in with the elementary OS color scheme better (thansk to Nararyans "
+"R.I.)."
+msgstr ""
+"Elementary OS renk şemasına daha iyi uyan yeni Minder uygulama simgesi (Nararyans R.I.'ye teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1228
+msgid "New focus icon in header bar (thanks to Nararyans R.I.)."
+msgstr "Başlık çubuğunda yeni odak simgesi (Nararyans R.I.'ye teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1229
+msgid "Improved styling when creating a new node/connection."
+msgstr "Yeni bir düğüm/bağlantı oluştururken stil iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1233
+msgid "Fixed issue where separate trees in same mind-map where allowed to overlap."
+msgstr "Aynı zihin haritasındaki ayrı ağaçların üst üste binmesine izin verilmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1234
+msgid "Fixed node link drawing issue when using manual layout mode."
+msgstr "Elle düzen modu kullanılırken düğüm bağlantısı çizimi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1235
+msgid "Fixed issues drawing arrows properly when straight node links were being used."
+msgstr "Düz düğüm bağlantıları kullanılırken okların düzgün çizilmesi sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1236
+msgid "Fixed display issues with the node fill switch in the style inspector."
+msgstr "Stil denetçisindeki düğüm dolgu anahtarının görüntüleme sorunları düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1237
+msgid "Fixed support for cut, copy and pasting connection title text."
+msgstr "Bağlantı başlığı metnini kesme, kopyalama ve yapıştırma desteği düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1238
+msgid "Fixed keyboard shortcut for toggling focus mode."
+msgstr "Odak modunu değiştirme klavye kısayolu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1245
+msgid "Fixed issue with automatic layout that was introduced in 1.4.0."
+msgstr "1.4.0'da ortaya çıkan otomatik düzen sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1253
+msgid "Added support for focus mode."
+msgstr "Odak modu desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1254
+msgid "Added support for multiple documents with tabs."
+msgstr "Sekmelerle birden fazla belge desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1255
+msgid "Added support for resizing the inspector sidebar."
+msgstr "Denetçi kenar çubuğunu yeniden boyutlandırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1256
+msgid ""
+"Added support for creating a new node directly from editing an existing node presssing Return or Tab."
+msgstr ""
+"Mevcut bir düğümü düzenlerken Return veya Tab tuşuna basarak doğrudan yeni bir düğüm oluşturma desteği "
+"eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1257
+msgid "Added support for adding a new parent node to an existing node."
+msgstr "Mevcut bir düğüme yeni bir üst düğüm ekleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1258
+msgid "Added support for importing/exporting to FreeMind and Freeplane formats."
+msgstr "FreeMind ve Freeplane biçimlerine içe/dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1259
+msgid "Added support for sorting children either alphabetically or randomly."
+msgstr "Alt düğümleri alfabetik olarak veya rastgele sıralama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1260
+msgid "Added support for creating a link from one node to another node in the same map."
+msgstr "Aynı haritadaki bir düğümden başka bir düğüme bağlantı oluşturma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1261
+msgid "Added support for building a Flatpak."
+msgstr "Flatpak derleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1265
+msgid "Removed markup from translated strings."
+msgstr "Çevrilmiş dizelerden işaretleme kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1266
+msgid "Standardized tooltips that display accelerator information."
+msgstr "Hızlandırıcı bilgisini gösteren ipuçları standartlaştırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1267
+msgid "Changed the way that node/connection titles are displayed in inspector."
+msgstr "Düğüm/bağlantı başlıklarının denetçide görüntülenme biçimi değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1268
+msgid "Changed app terminal script to allow command-line arguments to be passed to debug subcommand."
+msgstr ""
+"Uygulama terminal betiği, hata ayıklama alt komutuna komut satırı bağımsız değişkenlerinin geçirilmesine "
+"izin verecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1269
+msgid "Changed header bar and widget colors to match Minder brand color."
+msgstr "Başlık çubuğu ve bileşen renkleri Minder marka rengiyle eşleşecek şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1270
+msgid "Changed search icon in header bar to a symbolic icon to improve readability."
+msgstr "Okunabilirliği artırmak için başlık çubuğundaki arama simgesi sembolik simgeye değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1271
+msgid "When note tooltip is displayed, markup text is rendered for improved readability."
+msgstr "Not ipucu gösterildiğinde okunabilirliği artırmak için işaretleme metni işlenir."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1272
+msgid "Enhanced app script to allow command-line arguments to be passed to debug subcommand."
+msgstr ""
+"Hata ayıklama alt komutuna komut satırı bağımsız değişkenlerinin geçirilmesine izin vermek için uygulama "
+"betiği geliştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1276
+msgid "Fixed an issue with calculating connection endpoints when a portion of the node is not visible."
+msgstr ""
+"Düğümün bir bölümü görünür değilken bağlantı uç noktalarının hesaplanmasıyla ilgili bir sorun düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1277
+msgid "Fixed file naming issue when a file is imported."
+msgstr "Bir dosya içe aktarıldığında dosya adlandırma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1278
+msgid "Fixed issue with displaying resized nodes on open or application startup."
+msgstr ""
+"Açma veya uygulama başlangıcında yeniden boyutlandırılmış düğümlerin görüntülenmesi sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1285
+msgid "Fixing issue with export functions."
+msgstr "Dışa aktarma işlevleriyle ilgili sorun düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1291
+msgid "Let's stay connected!"
+msgstr "Bağlantıda kalalım!"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1293
+msgid "Added support for creating a visual connection between any two nodes."
+msgstr "Herhangi iki düğüm arasında görsel bağlantı oluşturma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1294
+msgid "Added ability to show/hide all connections in the map."
+msgstr "Haritadaki tüm bağlantıları gösterme/gizleme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1295
+msgid ""
+"Added support for remembering the last selected child of a node when navigating the map with the keyboard."
+msgstr "Haritada klavyeyle gezinirken bir düğümün son seçili alt düğümünü hatırlama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1296
+msgid "When escape key is used when editing text, editing mode is ended without reverting text."
+msgstr "Metin düzenlenirken Escape tuşu kullanıldığında, metin geri alınmadan düzenleme modu sona erer."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1297
+msgid "Created unique contextual menus depending on what is selected in the mind map."
+msgstr "Zihin haritasında neyin seçili olduğuna bağlı olarak benzersiz bağlam menüleri oluşturuldu."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1298
+msgid "Changed Node sidebar tab to Current which shows either the currently selected node or connection."
+msgstr ""
+"Düğüm kenar çubuğu sekmesi, geçerli seçili düğümü veya bağlantıyı gösteren Geçerli olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1299
+msgid "Improved link drawing when a node tree is being moved."
+msgstr "Bir düğüm ağacı taşınırken bağlantı çizimi iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1300
+msgid "Switched from using GtkFileChooserDialog to GtkFileChooserNative."
+msgstr "GtkFileChooserDialog kullanımından GtkFileChooserNative'e geçildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1301
+msgid "Added support for inserting emoji when editing text in the mind map (use Control-period)."
+msgstr "Zihin haritasında metin düzenlenirken emoji ekleme desteği eklendi (Control-nokta kullanın)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1302
+msgid "Improved readability of theme name when the theme is selected."
+msgstr "Tema seçildiğinde tema adının okunabilirliği iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1303
+msgid "Fixed issue where changing a global style was not saved/applied to new nodes."
+msgstr "Genel bir stili değiştirmenin kaydedilmemesi/yeni düğümlere uygulanmaması sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1304
+msgid "Improved copy/paste support of nodes so that copied items can be pasted in other mind maps."
+msgstr ""
+"Kopyalanan öğelerin diğer zihin haritalarına yapıştırılabilmesi için düğümlerin kopyalama/yapıştırma "
+"desteği iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1305
+msgid ""
+"Added support for dynamically changing to dark mode in the UI if the prefer-dark desktop gsetting is set."
+msgstr ""
+"Prefer-dark masaüstü gsetting ayarı yapılmışsa arayüzde dinamik olarak karanlık moda geçme desteği "
+"eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1306
+msgid "Added ability to show/hide each panel within the style inspector."
+msgstr "Stil denetçisi içindeki her paneli gösterme/gizleme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1307
+msgid "Removed support for Loki builds."
+msgstr "Loki derlemeleri desteği kaldırıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1314
+msgid "Fixing appdata.xml file omission."
+msgstr "Dosya eksikliği appdata.xml düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1315
+msgid "Removing automatic style apply when the affects is set to certain values."
+msgstr "Etkiler belirli değerlere ayarlandığında otomatik stil uygulaması kaldırılıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1322
+msgid "Added Spanish translation."
+msgstr "İspanyolca çeviri eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1323
+msgid "Added support for Control-Return/Tab to support adding newlines/tabs in a node's title."
+msgstr ""
+"Bir düğümün başlığında yeni satırlar/sekmeler eklemeyi desteklemek için Control-Return/Tab desteği "
+"eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1324
+msgid "Improved node title editing support for selection and cursor movement."
+msgstr "Seçim ve imleç hareketi için düğüm başlığı düzenleme desteği iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1325
+msgid "Added support for automatically opening Minder files from Files."
+msgstr "Dosyalar'dan Minder dosyalarını otomatik açma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1326
+msgid "Added ability to modify styles of nodes and links."
+msgstr "Düğümlerin ve bağlantıların stillerini değiştirme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1327
+msgid "Changed layouts to be stored on a per tree basis instead of a per document basis."
+msgstr "Düzenler belge başına yerine ağaç başına depolanacak şekilde değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1328
+msgid "Added support for exporting to the Mermaid format."
+msgstr "Mermaid biçimine dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1329
+msgid "Added support for disabling/enabling displaying markup in node title."
+msgstr "Düğüm başlığında işaretlemeyi göstermeyi devre dışı bırakma/etkinleştirme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1330
+msgid "Improved the look of the fold indicators."
+msgstr "Katlama göstergelerinin görünümü iyileştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1331
+msgid "Lots of bug fixes."
+msgstr "Çok sayıda hata düzeltmesi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1338
+msgid "Adding Spanish translation (thanks to Adolfo Jayme-Barrientos)."
+msgstr "İspanyolca çeviri ekleniyor (Adolfo Jayme-Barrientos'a teşekkürler)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1339
+msgid "Adding support for special character insertion via the Compose key."
+msgstr "Compose tuşu aracılığıyla özel karakter ekleme desteği ekleniyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1345
+msgid "Updating French translation."
+msgstr "Fransızca çeviri güncelleniyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1350
+msgid "Bug fix release"
+msgstr "Hata düzeltme sürümü"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1352
+msgid "Fixed bugs related to editing unicode characters in map area."
+msgstr "Harita alanında unicode karakterlerini düzenlemeyle ilgili hatalar düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1353
+msgid "Reduced height of node textbox in sidebar to help alleviate window sizing problems."
+msgstr ""
+"Pencere boyutlandırma sorunlarını hafifletmeye yardımcı olmak için kenar çubuğundaki düğüm metin "
+"kutusunun yüksekliği azaltıldı."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1354
+msgid "Fixed issue with moving a node to a different position within a parent node."
+msgstr "Bir düğümü üst düğüm içinde farklı bir konuma taşıma sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1355
+msgid "Fixed issue connecting a root node to another node."
+msgstr "Bir kök düğümü başka bir düğüme bağlama sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1361
+msgid "Images now supported!"
+msgstr "Artık resimler destekleniyor!"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1363
+msgid "Added support for images within nodes."
+msgstr "Düğümler içinde resim desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1364
+msgid "Added basic image editing support."
+msgstr "Temel resim düzenleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1365
+msgid "Added support for dragging and dropping local and web images."
+msgstr "Yerel ve web resimlerini sürükleyip bırakma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1366
+msgid "Added support for resizing node width."
+msgstr "Düğüm genişliğini yeniden boyutlandırma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1367
+msgid "Changed cursors when over a task button."
+msgstr "Görev düğmesinin üzerindeyken imleçler değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1368
+msgid "Changed location of task and note elements in a node."
+msgstr "Bir düğümdeki görev ve not öğelerinin konumu değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1369
+msgid "Added support for keeping the map from scrolling off screen."
+msgstr "Haritanın ekran dışına kaydırılmasını önleme desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1370
+msgid "Added support for shift-mousewheel to scroll horizontally."
+msgstr "Yatay kaydırma için shift-fare tekerleği desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1371
+msgid "Added support for control-mousewheel to zoom in/out."
+msgstr "Yakınlaştırma/uzaklaştırma için control-fare tekerleği desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1372
+msgid "Fixed issue with drawing background when zoom factor was small."
+msgstr "Yakınlaştırma faktörü küçükken arka plan çizme sorunu düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1373
+msgid "Custom icons are now stored as a gresource rather than in the file system."
+msgstr "Özel simgeler artık dosya sisteminde değil gresource olarak depolanıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1374
+msgid "Other minor bug fixes."
+msgstr "Diğer küçük hata düzeltmeleri."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1380
+msgid "Support for more export types and bug fixes."
+msgstr "Daha fazla dışa aktarma türü desteği ve hata düzeltmeleri."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1382
+msgid "Added support for exporting to SVG, JPEG, BMP, Markdown, PlainText and CSV formats."
+msgstr "SVG, JPEG, BMP, Markdown, PlainText ve CSV biçimlerine dışa aktarma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1383
+msgid "Added support for folding all completed tasks in map inspector."
+msgstr "Harita denetçisinde tamamlanmış tüm görevleri katlama desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1384
+msgid "Added support for unfolding all folded nodes in map inspector."
+msgstr "Harita denetçisinde katlanmış tüm düğümleri açma desteği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1385
+msgid "Added Solarized Dark and Solarized Light themes."
+msgstr "Solarized Dark ve Solarized Light temaları eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1386
+msgid "Changing button display in map inspector."
+msgstr "Harita denetçisindeki düğme görünümü değiştiriliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1387
+msgid "Cleaning up Export menu to include a single \"Export\" option."
+msgstr "Dışa Aktar menüsü tek bir \"Dışa Aktar\" seçeneği içerecek şekilde temizleniyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1388
+msgid "Fixing issue where modified node title in node inspector was lost when input focus was changed."
+msgstr ""
+"Giriş odağı değiştirildiğinde düğüm denetçisindeki değiştirilmiş düğüm başlığının kaybolması sorunu "
+"düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1389
+msgid "Fixing issue where an entire tree is attached to another tree."
+msgstr "Bir ağacın tamamının başka bir ağaca eklendiği sorun düzeltiliyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1390
+msgid "Added Czech translation (thanks to Jan Marek!)."
+msgstr "Çekçe çeviri eklendi (Jan Marek'e teşekkürler!)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1391
+msgid "Added French translation (thanks to Yannick A.!)."
+msgstr "Fransızca çeviri eklendi (Yannick A.'ya teşekkürler!)."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1392
+msgid "Added Brazilian Portuguese translation (thanks to btd1337!)"
+msgstr "Brezilya Portekizcesi çeviri eklendi (btd1337'ye teşekkürler!)"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1398
+msgid "Initial startup bug fix."
+msgstr "İlk başlatma hata düzeltmesi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1403
+msgid "Search improvements and bug fixes"
+msgstr "Arama iyileştirmeleri ve hata düzeltmeleri"
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1405
+msgid "Added ability to search within notes."
+msgstr "Notlar içinde arama yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1406
+msgid "Added ability to optionally control search criteria within search popover."
+msgstr "Arama açılır penceresi içinde arama ölçütlerini isteğe bağlı olarak denetleme yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1407
+msgid "Fixed screenshots."
+msgstr "Ekran görüntüleri düzeltildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1408
+msgid "Changed properties header bar icon to a sidebar hide/show icon for clarity."
+msgstr ""
+"Netlik için özellikler başlık çubuğu simgesi, kenar çubuğunu gizle/göster simgesi olarak değiştirildi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1409
+msgid "Several minor UI improvements."
+msgstr "Birkaç küçük arayüz iyileştirmesi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1410
+msgid "Removing deprecated GTK calls."
+msgstr "Kullanımdan kaldırılmış GTK çağrıları kaldırılıyor."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1411
+msgid "Added ability to double-click on a node to make it editable."
+msgstr "Bir düğüme çift tıklayarak onu düzenlenebilir yapma yeteneği eklendi."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1412
+msgid "Bug fixes."
+msgstr "Hata düzeltmeleri."
+
+#: data/io.github.phase1geo.minder.appdata.xml.in:1418
+msgid "Initial release"
+msgstr "İlk sürüm"
