@@ -1062,6 +1062,18 @@ public class FormattedText {
   }
 
   //-------------------------------------------------------------
+  // Returns true if the given tag is applied to the entire text.
+  public bool is_tag_applied_to_all( FormatTag tag ) {
+    var tags = get_full_tags_in_range( tag, 0, _text.length );
+    for( int i=0; i<tags.length; i++ ) {
+      if( (tags.index( i ).start == 0) && (tags.index( i ).end == _text.length) ) {
+        return( true );
+      }
+    }
+    return( false );
+  }
+
+  //-------------------------------------------------------------
   // Returns true if at least one tag is applied to the text
   public bool tags_exist() {
     foreach( TagInfo f in _formats ) {
