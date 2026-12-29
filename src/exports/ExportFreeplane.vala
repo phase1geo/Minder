@@ -145,8 +145,8 @@ public class ExportFreeplane : Export {
     Xml.Node* n = new Xml.Node( null, "font" );
     n->new_prop( "NAME",   node.style.node_font.get_family() );
     n->new_prop( "SIZE",   (node.style.node_font.get_size() / Pango.SCALE).to_string() );
-    n->new_prop( "BOLD",   ((node.name.text.text.substring( 0, 3 ) == "<b>") || (node.name.text.text.substring( 0, 6 ) == "<i><b>")).to_string() );
-    n->new_prop( "ITALIC", ((node.name.text.text.substring( 0, 3 ) == "<i>") || (node.name.text.text.substring( 0, 6 ) == "<b><i>")).to_string() );
+    n->new_prop( "BOLD",   node.name.text.is_tag_applied_to_all( FormatTag.BOLD ).to_string() );
+    n->new_prop( "ITALIC", node.name.text.is_tag_applied_to_all( FormatTag.ITALICS ).to_string() );
     return( n );
   }
 
@@ -435,14 +435,14 @@ public class ExportFreeplane : Export {
     string? b = n->get_prop( "BOLD" );
     if( b != null ) {
       if( bool.parse( b ) ) {
-        node.name.text.insert_text( 0, "<b>" + node.name.text.text + "</b>" );
+        node.name.text.replace_tag( FormatTag.BOLD, 0, node.name.text.text.length, false );
       }
     }
 
     string? i = n->get_prop( "ITALIC" );
     if( i != null ) {
       if( bool.parse( i ) ) {
-        node.name.text.insert_text( 0, "<i>" + node.name.text.text + "</i>" );
+        node.name.text.replace_tag( FormatTag.ITALICS, 0, node.name.text.text.length, false );
       }
     }
 
