@@ -424,12 +424,16 @@ public class ExportFreeplane : Export {
 
     string? f = n->get_prop( "NAME" );
     if( f != null ) {
-      node.style.node_font.set_family( f );
+      var style = node.style;
+      style.node_font.set_family( f );
+      node.style = style;
     }
 
     string? s = n->get_prop( "SIZE" );
     if( s != null ) {
-      node.style.node_font.set_size( int.parse( s ) * Pango.SCALE );
+      var style = node.style;
+      style.node_font.set_size( int.parse( s ) * Pango.SCALE );
+      node.style = style;
     }
 
     string? b = n->get_prop( "BOLD" );
