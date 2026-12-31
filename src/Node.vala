@@ -1770,15 +1770,17 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Returns the node within the subtree that is closest to the
   // right of x which is in the horizontal range.
-  public Node? get_closest_right( Node node ) {
+  public Node? get_closest_right( Node node, bool recursive ) {
     Node? cnode = (node.right <= left) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    for( int i=0; i<children().length; i++ ) {
-      var child = children().index( i ).get_closest_right( node );
-      var dist  = node.get_distance_from( child );
-      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
-        cnode = child;
-        cdist = dist;
+    if( recursive ) {
+      for( int i=0; i<children().length; i++ ) {
+        var child = children().index( i ).get_closest_right( node, recursive );
+        var dist  = node.get_distance_from( child );
+        if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+          cnode = child;
+          cdist = dist;
+        }
       }
     }
     return( cnode );
@@ -1787,15 +1789,17 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Returns the node within the subtree that is closest to the
   // left of x which is in the horizontal range.
-  public Node? get_closest_left( Node node ) {
+  public Node? get_closest_left( Node node, bool recursive ) {
     Node? cnode = (node.left >= right) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    for( int i=0; i<children().length; i++ ) {
-      var child = children().index( i ).get_closest_left( node );
-      var dist  = node.get_distance_from( child );
-      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
-        cnode = child;
-        cdist = dist;
+    if( recursive ) {
+      for( int i=0; i<children().length; i++ ) {
+        var child = children().index( i ).get_closest_left( node, recursive );
+        var dist  = node.get_distance_from( child );
+        if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+          cnode = child;
+          cdist = dist;
+        }
       }
     }
     return( cnode );
@@ -1804,15 +1808,17 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Returns the node within the subtree that is closest above
   // y in the vertical range.
-  public Node? get_closest_above( Node node ) {
+  public Node? get_closest_above( Node node, bool recursive ) {
     Node? cnode = (node.top >= bottom) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    for( int i=0; i<children().length; i++ ) {
-      var child = children().index( i ).get_closest_above( node );
-      var dist  = node.get_distance_from( child );
-      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
-        cnode = child;
-        cdist = dist;
+    if( recursive ) {
+      for( int i=0; i<children().length; i++ ) {
+        var child = children().index( i ).get_closest_above( node, recursive );
+        var dist  = node.get_distance_from( child );
+        if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+          cnode = child;
+          cdist = dist;
+        }
       }
     }
     return( cnode );
@@ -1821,15 +1827,17 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Returns the node within the subtree that is closest below
   // y in the vertical range.
-  public Node? get_closest_below( Node node ) {
+  public Node? get_closest_below( Node node, bool recursive ) {
     Node? cnode = (node.bottom <= top) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    for( int i=0; i<children().length; i++ ) {
-      var child = children().index( i ).get_closest_below( node );
-      var dist  = node.get_distance_from( child );
-      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
-        cnode = child;
-        cdist = dist;
+    if( recursive ) {
+      for( int i=0; i<children().length; i++ ) {
+        var child = children().index( i ).get_closest_below( node, recursive );
+        var dist  = node.get_distance_from( child );
+        if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+          cnode = child;
+          cdist = dist;
+        }
       }
     }
     return( cnode );

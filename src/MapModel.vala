@@ -2242,11 +2242,13 @@ public class MapModel {
   // Returns the node that is the closest node physically to the
   // right of the given node.
   private Node? get_node_closest_right( Node node ) {
-    Node? closest = null;
-    for( int i=0; i<_nodes.length; i++ ) {
-      var found = _nodes.index( i ).get_closest_right( node );
-      if( (closest == null) || ((found != null) && (double.min( closest.left, found.left ) == found.left)) ) {
-        closest = found;
+    var closest = node.get_root().get_closest_right( node, true );
+    if( closest == null ) {
+      for( int i=0; i<_nodes.length; i++ ) {
+        var found = _nodes.index( i ).get_closest_right( node, false );
+        if( (closest == null) || ((found != null) && (double.min( closest.left, found.left ) == found.left)) ) {
+          closest = found;
+        }
       }
     }
     return( closest );
@@ -2256,11 +2258,13 @@ public class MapModel {
   // Returns the node that is the closest node physically to the
   // left of the given node.
   private Node? get_node_closest_left( Node node ) {
-    Node? closest = null;
-    for( int i=0; i<_nodes.length; i++ ) {
-      var found = _nodes.index( i ).get_closest_left( node );
-      if( (closest == null) || ((found != null) && (double.max( closest.right, found.right ) == found.right)) ) {
-        closest = found;
+    var closest = node.get_root().get_closest_left( node, true );
+    if( closest == null ) {
+      for( int i=0; i<_nodes.length; i++ ) {
+        var found = _nodes.index( i ).get_closest_left( node, false );
+        if( (closest == null) || ((found != null) && (double.max( closest.right, found.right ) == found.right)) ) {
+          closest = found;
+        }
       }
     }
     return( closest );
@@ -2270,11 +2274,13 @@ public class MapModel {
   // Returns the node that is the closest node physically to the
   // top of the given node.
   private Node? get_node_closest_above( Node node ) {
-    Node? closest = null;
-    for( int i=0; i<_nodes.length; i++ ) {
-      var found = _nodes.index( i ).get_closest_above( node );
-      if( (closest == null) || ((found != null) && (double.max( closest.bottom, found.bottom ) == found.bottom)) ) {
-        closest = found;
+    var closest = node.get_root().get_closest_above( node, true );
+    if( closest == null ) {
+      for( int i=0; i<_nodes.length; i++ ) {
+        var found = _nodes.index( i ).get_closest_above( node, false );
+        if( (closest == null) || ((found != null) && (double.max( closest.bottom, found.bottom ) == found.bottom)) ) {
+          closest = found;
+        }
       }
     }
     return( closest );
@@ -2284,11 +2290,13 @@ public class MapModel {
   // Returns the node that is the closest node physically to the
   // left of the given node.
   private Node? get_node_closest_below( Node node ) {
-    Node? closest = null;
-    for( int i=0; i<_nodes.length; i++ ) {
-      var found = _nodes.index( i ).get_closest_below( node );
-      if( (closest == null) || ((found != null) && (double.min( closest.top, found.top ) == found.top)) ) {
-        closest = found;
+    var closest = node.get_root().get_closest_below( node, true );
+    if( closest == null ) {
+      for( int i=0; i<_nodes.length; i++ ) {
+        var found = _nodes.index( i ).get_closest_below( node, false );
+        if( (closest == null) || ((found != null) && (double.min( closest.top, found.top ) == found.top)) ) {
+          closest = found;
+        }
       }
     }
     return( closest );
