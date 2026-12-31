@@ -2239,8 +2239,67 @@ public class MapModel {
   }
 
   //-------------------------------------------------------------
+  // Returns the node that is the closest node physically to the
+  // right of the given node.
+  private Node? get_node_closest_right( Node node ) {
+    Node? closest = null;
+    for( int i=0; i<_nodes.length; i++ ) {
+      var found = _nodes.index( i ).get_closest_right( node );
+      if( (closest == null) || ((found != null) && (double.min( closest.left, found.left ) == found.left)) ) {
+        closest = found;
+      }
+    }
+    return( closest );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the node that is the closest node physically to the
+  // left of the given node.
+  private Node? get_node_closest_left( Node node ) {
+    Node? closest = null;
+    for( int i=0; i<_nodes.length; i++ ) {
+      var found = _nodes.index( i ).get_closest_left( node );
+      if( (closest == null) || ((found != null) && (double.max( closest.right, found.right ) == found.right)) ) {
+        closest = found;
+      }
+    }
+    return( closest );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the node that is the closest node physically to the
+  // top of the given node.
+  private Node? get_node_closest_above( Node node ) {
+    Node? closest = null;
+    for( int i=0; i<_nodes.length; i++ ) {
+      var found = _nodes.index( i ).get_closest_above( node );
+      if( (closest == null) || ((found != null) && (double.max( closest.bottom, found.bottom ) == found.bottom)) ) {
+        closest = found;
+      }
+    }
+    return( closest );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the node that is the closest node physically to the
+  // left of the given node.
+  private Node? get_node_closest_below( Node node ) {
+    Node? closest = null;
+    for( int i=0; i<_nodes.length; i++ ) {
+      var found = _nodes.index( i ).get_closest_below( node );
+      if( (closest == null) || ((found != null) && (double.min( closest.top, found.top ) == found.top)) ) {
+        closest = found;
+      }
+    }
+    return( closest );
+  }
+
+  //-------------------------------------------------------------
   // Returns the node to the right of the given node.
   public Node? get_node_right( Node node ) {
+    if( node.layout.is_manual() ) {
+      return( get_node_closest_right( node ) );
+    }
     if( node.is_root() ) {
       if( node.side.horizontal() ) {
         if( (node.last_selected_child != null) && (node.last_selected_child.side == NodeSide.RIGHT) ) {
@@ -2258,7 +2317,9 @@ public class MapModel {
     } else {
       switch( node.side ) {
         case NodeSide.TOP    :
-        case NodeSide.BOTTOM :  return( node.is_summary() ? null : node.parent.next_child( node ) );
+        case NodeSide.BOTTOM :
+          var next = node.is_summary() ? null : node.parent.next_child( node );
+          return( (next != null) ? next : get_node_closest_right( node ) );
         case NodeSide.LEFT   :  return( get_select_parent( node ) );
         default              :  return( node.last_selected_child ?? node.first_child( NodeSide.RIGHT ) );
       }
@@ -2268,6 +2329,9 @@ public class MapModel {
   //-------------------------------------------------------------
   // Returns the node to the left of the given node
   public Node? get_node_left( Node node ) {
+    if( node.layout.is_manual() ) {
+      return( get_node_closest_left( node ) );
+    }
     if( node.is_root() ) {
       if( node.side.horizontal() ) {
         if( (node.last_selected_child != null) && (node.last_selected_child.side == NodeSide.LEFT) ) {
@@ -2284,8 +2348,10 @@ public class MapModel {
       return( null );
     } else {
       switch( node.side ) {
-        case NodeSide.TOP :
-        case NodeSide.BOTTOM :  return( node.is_summary() ? null : node.parent.prev_child( node ) );
+        case NodeSide.TOP    :
+        case NodeSide.BOTTOM :
+          var prev = node.is_summary() ? null : node.parent.prev_child( node );
+          return( (prev != null) ? prev : get_node_closest_left( node ) );
         case NodeSide.LEFT   :  return( node.last_selected_child ?? node.first_child( NodeSide.LEFT ) );
         default              :  return( get_select_parent( node ) );
       }
@@ -2295,6 +2361,9 @@ public class MapModel {
   //-------------------------------------------------------------
   // Returns the node above the given node
   public Node? get_node_up( Node node ) {
+    if( node.layout.is_manual() ) {
+      return( get_node_closest_above( node ) );
+    }
     if( node.is_root() ) {
       if( node.side.vertical() ) {
         if( (node.last_selected_child != null) && (node.last_selected_child.side == NodeSide.TOP) ) {
@@ -2313,7 +2382,9 @@ public class MapModel {
       switch( node.side ) {
         case NodeSide.TOP    :  return( node.last_selected_child ?? node.first_child( NodeSide.TOP ) );
         case NodeSide.BOTTOM :  return( get_select_parent( node ) );
-        default              :  return( node.is_summary() ? null : node.parent.prev_child( node ) );
+        default              :
+          var prev = node.is_summary() ? null : node.parent.prev_child( node );
+          return( (prev != null) ? prev : get_node_closest_above( node ) );
       }
     }
   }
@@ -2321,6 +2392,9 @@ public class MapModel {
   //-------------------------------------------------------------
   // Returns the node below the given node
   public Node? get_node_down( Node node ) {
+    if( node.layout.is_manual() ) {
+      return( get_node_closest_below( node ) );
+    }
     if( node.is_root() ) {
       if( node.side.vertical() ) {
         if( (node.last_selected_child != null) && (node.last_selected_child.side == NodeSide.BOTTOM) ) {
@@ -2339,7 +2413,9 @@ public class MapModel {
       switch( node.side ) {
         case NodeSide.TOP    :  return( get_select_parent( node ) );
         case NodeSide.BOTTOM :  return( node.last_selected_child ?? node.first_child( NodeSide.BOTTOM ) );
-        default              :  return( node.is_summary() ? null : node.parent.next_child( node ) );
+        default              :
+          var next = node.is_summary() ? null : node.parent.next_child( node );
+          return( (next != null) ? next : get_node_closest_below( node ) );
       }
     }
   }

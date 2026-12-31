@@ -354,6 +354,36 @@ public class Node : Object {
       }
     }
   }
+  public double top {
+    get {
+      return( posy );
+    }
+  }
+  public double bottom {
+    get {
+      return( posy + height );
+    }
+  }
+  public double left {
+    get {
+      return( posx );
+    }
+  } 
+  public double right {
+    get {
+      return( posx + width );
+    }
+  }
+  public double midx {
+    get {
+      return( left + (width / 2) );
+    }
+  }
+  public double midy {
+    get {
+      return( top + (height / 2) );
+    }
+  }
   public string note {
     get {
       return( _note );
@@ -1729,6 +1759,83 @@ public class Node : Object {
   }
 
   //-------------------------------------------------------------
+  // Returns the distance between two nodes.
+  private double get_distance_from( Node? node ) {
+    if( node == null ) return( (double)1000000000.0 );
+    var xdiff = (node.midx - midx).abs();
+    var ydiff = (node.midy - midy).abs();
+    return( Math.sqrt( (xdiff * xdiff) + (ydiff * ydiff) ) );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the node within the subtree that is closest to the
+  // right of x which is in the horizontal range.
+  public Node? get_closest_right( Node node ) {
+    Node? cnode = (node.right <= left) ? this : null;
+    var   cdist = node.get_distance_from( cnode );
+    for( int i=0; i<children().length; i++ ) {
+      var child = children().index( i ).get_closest_right( node );
+      var dist  = node.get_distance_from( child );
+      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+        cnode = child;
+        cdist = dist;
+      }
+    }
+    return( cnode );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the node within the subtree that is closest to the
+  // left of x which is in the horizontal range.
+  public Node? get_closest_left( Node node ) {
+    Node? cnode = (node.left >= right) ? this : null;
+    var   cdist = node.get_distance_from( cnode );
+    for( int i=0; i<children().length; i++ ) {
+      var child = children().index( i ).get_closest_left( node );
+      var dist  = node.get_distance_from( child );
+      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+        cnode = child;
+        cdist = dist;
+      }
+    }
+    return( cnode );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the node within the subtree that is closest above
+  // y in the vertical range.
+  public Node? get_closest_above( Node node ) {
+    Node? cnode = (node.top >= bottom) ? this : null;
+    var   cdist = node.get_distance_from( cnode );
+    for( int i=0; i<children().length; i++ ) {
+      var child = children().index( i ).get_closest_above( node );
+      var dist  = node.get_distance_from( child );
+      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+        cnode = child;
+        cdist = dist;
+      }
+    }
+    return( cnode );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the node within the subtree that is closest below
+  // y in the vertical range.
+  public Node? get_closest_below( Node node ) {
+    Node? cnode = (node.bottom <= top) ? this : null;
+    var   cdist = node.get_distance_from( cnode );
+    for( int i=0; i<children().length; i++ ) {
+      var child = children().index( i ).get_closest_below( node );
+      var dist  = node.get_distance_from( child );
+      if( (cnode == null) || (double.min( cdist, dist ) == dist) ) {
+        cnode = child;
+        cdist = dist;
+      }
+    }
+    return( cnode );
+  }
+
+  //-------------------------------------------------------------
   // LOAD
   //-------------------------------------------------------------
 
@@ -2666,26 +2773,26 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Returns a reference to the first child of this node.
   public virtual Node? first_child( NodeSide? side = null ) {
-    if( !folded ) {
+    // if( !folded ) {
       for( int i=0; i<_children.length; i++ ) {
         if( (side == null) || (_children.index( i ).side == side) ) {
           return( _children.index( i ) );
         }
       }
-    }
+    // }
     return( null );
   }
 
   //-------------------------------------------------------------
   // Returns a reference to the last child of this node.
   public virtual Node? last_child( NodeSide? side = null ) {
-    if( !folded ) {
+    // if( !folded ) {
       for( int i=((int)_children.length - 1); i>=0; i-- ) {
         if( (side == null) || (_children.index( i ).side == side) ) {
           return( _children.index( i ) );
         }
       }
-    }
+    // }
     return( null );
   }
 
