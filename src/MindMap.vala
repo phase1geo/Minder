@@ -532,7 +532,8 @@ public class MindMap {
       if( n != _selected.current_node() ) {
         var folded = n.folded_ancestor();
         if( folded != null ) {
-          folded.set_fold_only( false );
+          _model.toggle_fold( folded, false );
+          return( false );
         }
         _selected.set_current_node( n, (_focus_mode ? _focus_alpha : 1.0) );
         if( n.parent != null ) {

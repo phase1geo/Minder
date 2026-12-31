@@ -707,6 +707,7 @@ public class MapModel {
     var parents = new Array<Node>();
     parents.append_val( node );
     var changes = new Array<Node>();
+    _map.selected.set_current_node( node );
     _map.animator.add_nodes_fold( _nodes, parents, "node fold" );
     node.set_fold( !node.folded, deep, changes );
     _map.add_undo( new UndoNodeFolds( changes ) );
