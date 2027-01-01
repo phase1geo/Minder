@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 17:07-0600\n"
+"POT-Creation-Date: 2027-01-01 11:27-0600\n"
 "PO-Revision-Date: 2023-10-10 17:50+0800\n"
 "Last-Translator: Aerowolf <aerowolf@tom.com>\n"
 "Language-Team: 简体中文\n"
@@ -163,7 +163,7 @@ msgstr "选择节点"
 msgid "Callout"
 msgstr "标记"
 
-#: src/CanvasText.vala:349 src/FormattedText.vala:1239
+#: src/CanvasText.vala:349 src/FormattedText.vala:1251
 msgid "No text found"
 msgstr "未找到文本"
 
@@ -356,7 +356,7 @@ msgstr "总计： %d"
 msgid "connection drag"
 msgstr "连接拖动"
 
-#: src/DrawArea.vala:2335 src/MapModel.vala:1904 src/MapModel.vala:1919
+#: src/DrawArea.vala:2335 src/MapModel.vala:1905 src/MapModel.vala:1920
 msgid "Another Idea"
 msgstr "其他想法"
 
@@ -2126,7 +2126,7 @@ msgstr "展开所有节点"
 msgid "Unfold All Nodes"
 msgstr "展开所有节点"
 
-#: src/MapModel.vala:2944
+#: src/MapModel.vala:3029
 msgid "connection endpoint change"
 msgstr "连接端点修改"
 
@@ -2134,7 +2134,7 @@ msgstr "连接端点修改"
 msgid "Main Idea"
 msgstr "主要想法"
 
-#: src/MindMap.vala:1084
+#: src/MindMap.vala:1085
 msgid "Select a link color"
 msgstr "选择链接颜色"
 
@@ -2525,20 +2525,20 @@ msgstr ""
 msgid "Tables are limited to %d rows, %d columns, and %d cells."
 msgstr ""
 
-#: src/Node.vala:2901
+#: src/Node.vala:3016
 msgid "Node Title"
 msgstr "节点标题"
 
-#: src/Node.vala:2907
+#: src/Node.vala:3022
 msgid "Node Note"
 msgstr "节点备注"
 
-#: src/Node.vala:2913
+#: src/Node.vala:3028
 #, fuzzy
 msgid "Node Table"
 msgstr "节点标题"
 
-#: src/Node.vala:2921
+#: src/Node.vala:3036
 msgid "Callout Text"
 msgstr "标记文本"
 

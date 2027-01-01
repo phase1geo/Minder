@@ -195,6 +195,30 @@
   </custom>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="3.1.2" date="2027-01-01">
+      <description>
+        <p>Changes</p>
+        <p xml:lang="tr_TR">Değişiklikler</p>
+        <p xml:lang="ru">Изменения</p>
+        <p xml:lang="pt">Alterações</p>
+        <p xml:lang="fr">Modifications</p>
+        <ul>
+          <li>When nodes are in manual layout, arrow keys more accurately select nodes based on direction.</li>
+          <li>Arrow keys select nodes that are within different subtree or tree when we can no longer traverse the current subtree or tree.</li>
+          <li>Attempting to select folded node with keyboard will now automatically unfold the subtree first.</li>
+        </ul>
+        <p>Bug Fixes</p>
+        <p xml:lang="tr_TR">Hata Düzeltmeleri</p>
+        <p xml:lang="ru">Исправления ошибок</p>
+        <p xml:lang="pt">Correções</p>
+        <p xml:lang="fr">Corrections de bugs</p>
+        <ul>
+          <li>Fixed issue in Freemind and Freeplane export that could lead to bad node text output (thanks to @Claniel).</li>
+          <li>Fixed issues with Freeplane importing.</li>
+          <li>Folding a subtree containing a selected node will change the selection to the folded parent node.</li>
+        </ul>
+      </description>
+    </release>
     <release version="3.1.1" date="2026-12-28">
       <description>
         <p>New</p>

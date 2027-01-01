@@ -1773,7 +1773,7 @@ public class Node : Object {
   public Node? get_closest_right( Node node, bool recursive ) {
     Node? cnode = (node.right <= left) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    if( recursive ) {
+    if( recursive && !folded ) {
       for( int i=0; i<children().length; i++ ) {
         var child = children().index( i ).get_closest_right( node, recursive );
         var dist  = node.get_distance_from( child );
@@ -1792,7 +1792,7 @@ public class Node : Object {
   public Node? get_closest_left( Node node, bool recursive ) {
     Node? cnode = (node.left >= right) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    if( recursive ) {
+    if( recursive && !folded ) {
       for( int i=0; i<children().length; i++ ) {
         var child = children().index( i ).get_closest_left( node, recursive );
         var dist  = node.get_distance_from( child );
@@ -1811,7 +1811,7 @@ public class Node : Object {
   public Node? get_closest_above( Node node, bool recursive ) {
     Node? cnode = (node.top >= bottom) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    if( recursive ) {
+    if( recursive && !folded ) {
       for( int i=0; i<children().length; i++ ) {
         var child = children().index( i ).get_closest_above( node, recursive );
         var dist  = node.get_distance_from( child );
@@ -1830,7 +1830,7 @@ public class Node : Object {
   public Node? get_closest_below( Node node, bool recursive ) {
     Node? cnode = (node.bottom <= top) ? this : null;
     var   cdist = node.get_distance_from( cnode );
-    if( recursive ) {
+    if( recursive && !folded ) {
       for( int i=0; i<children().length; i++ ) {
         var child = children().index( i ).get_closest_below( node, recursive );
         var dist  = node.get_distance_from( child );

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 17:07-0600\n"
+"POT-Creation-Date: 2027-01-01 11:27-0600\n"
 "PO-Revision-Date: 2019-03-24 15:24+0100\n"
 "Last-Translator: Félix Brezo <felixbrezo@disroot.org>\n"
 "Language-Team: none\n"
@@ -157,7 +157,7 @@ msgstr "Seleccionar nodo"
 msgid "Callout"
 msgstr ""
 
-#: src/CanvasText.vala:349 src/FormattedText.vala:1239
+#: src/CanvasText.vala:349 src/FormattedText.vala:1251
 #, fuzzy
 msgid "No text found"
 msgstr "Palabra siguiente"
@@ -363,7 +363,7 @@ msgstr ""
 msgid "connection drag"
 msgstr "arrastrar conexión"
 
-#: src/DrawArea.vala:2335 src/MapModel.vala:1904 src/MapModel.vala:1919
+#: src/DrawArea.vala:2335 src/MapModel.vala:1905 src/MapModel.vala:1920
 msgid "Another Idea"
 msgstr "Otra idea"
 
@@ -2141,7 +2141,7 @@ msgstr "Desplegar todos los nodos"
 msgid "Unfold All Nodes"
 msgstr "Desplegar todos los nodos"
 
-#: src/MapModel.vala:2944
+#: src/MapModel.vala:3029
 #, fuzzy
 msgid "connection endpoint change"
 msgstr "cambio de punto final de conexión"
@@ -2150,7 +2150,7 @@ msgstr "cambio de punto final de conexión"
 msgid "Main Idea"
 msgstr "Idea principal"
 
-#: src/MindMap.vala:1084
+#: src/MindMap.vala:1085
 #, fuzzy
 msgid "Select a link color"
 msgstr "Seleccionar color de enlace"
@@ -2571,22 +2571,22 @@ msgstr ""
 msgid "Tables are limited to %d rows, %d columns, and %d cells."
 msgstr ""
 
-#: src/Node.vala:2901
+#: src/Node.vala:3016
 #, fuzzy
 msgid "Node Title"
 msgstr "Título de nodo"
 
-#: src/Node.vala:2907
+#: src/Node.vala:3022
 #, fuzzy
 msgid "Node Note"
 msgstr "Nota de nodo"
 
-#: src/Node.vala:2913
+#: src/Node.vala:3028
 #, fuzzy
 msgid "Node Table"
 msgstr "Título de nodo"
 
-#: src/Node.vala:2921
+#: src/Node.vala:3036
 #, fuzzy
 msgid "Callout Text"
 msgstr "Pegar texto"

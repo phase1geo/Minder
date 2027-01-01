@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: io.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 17:07-0600\n"
+"POT-Creation-Date: 2027-01-01 11:27-0600\n"
 "PO-Revision-Date: 2026-12-28 21:02+0300\n"
 "Last-Translator: \n"
 "Language-Team: Ümit Solmaz\n"
@@ -156,7 +156,7 @@ msgstr "Düğüm Seç"
 msgid "Callout"
 msgstr "Belirtme"
 
-#: src/CanvasText.vala:349 src/FormattedText.vala:1239
+#: src/CanvasText.vala:349 src/FormattedText.vala:1251
 msgid "No text found"
 msgstr "Metin bulunamadı"
 
@@ -356,7 +356,7 @@ msgstr "Toplam: %d"
 msgid "connection drag"
 msgstr "bağlantı sürükleme"
 
-#: src/DrawArea.vala:2335 src/MapModel.vala:1904 src/MapModel.vala:1919
+#: src/DrawArea.vala:2335 src/MapModel.vala:1905 src/MapModel.vala:1920
 msgid "Another Idea"
 msgstr "Başka Bir Fikir"
 
@@ -1996,7 +1996,7 @@ msgstr "Tüm düğümleri aç"
 msgid "Unfold All Nodes"
 msgstr "Tüm Düğümleri Aç"
 
-#: src/MapModel.vala:2944
+#: src/MapModel.vala:3029
 msgid "connection endpoint change"
 msgstr "bağlantı uç noktası değişimi"
 
@@ -2004,7 +2004,7 @@ msgstr "bağlantı uç noktası değişimi"
 msgid "Main Idea"
 msgstr "Ana Fikir"
 
-#: src/MindMap.vala:1084
+#: src/MindMap.vala:1085
 msgid "Select a link color"
 msgstr "Bir bağlantı rengi seç"
 
@@ -2380,19 +2380,19 @@ msgstr "Tablo Kısaltıldı"
 msgid "Tables are limited to %d rows, %d columns, and %d cells."
 msgstr "Tablolar %d satır, %d sütun ve %d hücre ile sınırlıdır."
 
-#: src/Node.vala:2901
+#: src/Node.vala:3016
 msgid "Node Title"
 msgstr "Düğüm Başlığı"
 
-#: src/Node.vala:2907
+#: src/Node.vala:3022
 msgid "Node Note"
 msgstr "Düğüm Notu"
 
-#: src/Node.vala:2913
+#: src/Node.vala:3028
 msgid "Node Table"
 msgstr "Düğüm Tablosu"
 
-#: src/Node.vala:2921
+#: src/Node.vala:3036
 msgid "Callout Text"
 msgstr "Belirtme Metni"
 

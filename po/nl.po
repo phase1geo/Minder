@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: com.github.phase1geo.minder\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-28 17:07-0600\n"
+"POT-Creation-Date: 2027-01-01 11:27-0600\n"
 "PO-Revision-Date: 2020-04-20 14:26+0200\n"
 "Last-Translator: Heimen Stoffels <vistausss@outlook.com>\n"
 "Language-Team: \n"
@@ -158,7 +158,7 @@ msgstr "Knoop kiezen"
 msgid "Callout"
 msgstr ""
 
-#: src/CanvasText.vala:349 src/FormattedText.vala:1239
+#: src/CanvasText.vala:349 src/FormattedText.vala:1251
 #, fuzzy
 msgid "No text found"
 msgstr "Volgende woord"
@@ -356,7 +356,7 @@ msgstr ""
 msgid "connection drag"
 msgstr "verbinding verslepen"
 
-#: src/DrawArea.vala:2335 src/MapModel.vala:1904 src/MapModel.vala:1919
+#: src/DrawArea.vala:2335 src/MapModel.vala:1905 src/MapModel.vala:1920
 msgid "Another Idea"
 msgstr "Nóg een idee"
 
@@ -2126,7 +2126,7 @@ msgstr "Alle knopen uitklappen"
 msgid "Unfold All Nodes"
 msgstr "Alle knopen uitklappen"
 
-#: src/MapModel.vala:2944
+#: src/MapModel.vala:3029
 msgid "connection endpoint change"
 msgstr "eindknoop van verbinding aanpassen"
 
@@ -2134,7 +2134,7 @@ msgstr "eindknoop van verbinding aanpassen"
 msgid "Main Idea"
 msgstr "Hoofdidee"
 
-#: src/MindMap.vala:1084
+#: src/MindMap.vala:1085
 msgid "Select a link color"
 msgstr "Verbindingskleur kiezen"
 
@@ -2540,20 +2540,20 @@ msgstr ""
 msgid "Tables are limited to %d rows, %d columns, and %d cells."
 msgstr ""
 
-#: src/Node.vala:2901
+#: src/Node.vala:3016
 msgid "Node Title"
 msgstr "Titel van knoop"
 
-#: src/Node.vala:2907
+#: src/Node.vala:3022
 msgid "Node Note"
 msgstr "Aantekening"
 
-#: src/Node.vala:2913
+#: src/Node.vala:3028
 #, fuzzy
 msgid "Node Table"
 msgstr "Titel van knoop"
 
-#: src/Node.vala:2921
+#: src/Node.vala:3036
 #, fuzzy
 msgid "Callout Text"
 msgstr "Tekst plakken"
