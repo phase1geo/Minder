@@ -859,14 +859,19 @@ public class Connection : Object {
   }
 
   //-------------------------------------------------------------
+  // Returns true if we should avoid drawing any connection element.
+  private bool stop_draw() {
+    return(
+      ((_from_node != null) && !_from_node.is_root() && (_from_node.folded_ancestor() != null)) ||
+      ((_to_node   != null) && !_to_node.is_root()   && (_to_node.folded_ancestor() != null))
+    );
+  }
+
+  //-------------------------------------------------------------
   // Draws the connection to the given context.
   public virtual void draw_line( Cairo.Context ctx, Theme theme, bool exporting ) {
 
-    // If either the from or to node is hidden, don't bother to draw ourselves
-    if( ((_from_node != null) && !_from_node.is_root() && (_from_node.folded_ancestor() != null)) ||
-        ((_to_node   != null) && !_to_node.is_root()   && (_to_node.folded_ancestor() != null)) ) {
-      return;
-    }
+    if( stop_draw() ) return;
 
     double start_x, start_y;
     double end_x,   end_y;
@@ -990,7 +995,7 @@ public class Connection : Object {
   // Draws the connection title if it has been enabled.
   public void draw_title( Cairo.Context ctx, Theme theme, bool exporting ) {
 
-    if( !has_title_box() ) return;
+    if( !has_title_box() || stop_draw() ) return;
 
     var    ccolor  = (_color != null) ? _color : theme.get_color( "connection_background" );
     var    fg      = theme.get_color( "connection_foreground" ) ?? theme.get_color( "background" );

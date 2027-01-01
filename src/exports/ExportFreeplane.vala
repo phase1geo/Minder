@@ -160,6 +160,9 @@ public class ExportFreeplane : Export {
       n->new_prop( "COLOR", Utils.color_from_rgba( map.get_theme().get_color( "connection_background" ) ) );
     }
     n->new_prop( "DESTINATION", "id_" + conn.to_node.id().to_string() );
+    if( conn.title != null ) {
+      n->new_prop( "MIDDLE_LABEL", conn.title.text.text );
+    }
     n->new_prop( "STARTARROW",  ((conn.style.connection_arrow == "none") || (conn.style.connection_arrow == "fromto")) ? "None" : "Default" );
     n->new_prop( "ENDARROW",    ((conn.style.connection_arrow == "none") || (conn.style.connection_arrow == "tofrom")) ? "None" : "Default" );
     return( n );
@@ -252,6 +255,10 @@ public class ExportFreeplane : Export {
     return( hook );
 
   }
+
+  //-------------------------------------------------------------
+  // IMPORT
+  //-------------------------------------------------------------
 
   //-------------------------------------------------------------
   // Reads the contents of an OPML file and creates a new document
@@ -476,6 +483,11 @@ public class ExportFreeplane : Export {
     string? d = n->get_prop( "DESTINATION" );
     if( d != null ) {
       to_nodes.append_val( d );
+    }
+
+    string? l = n->get_prop( "MIDDLE_LABEL" );
+    if( l != null ) {
+      conn.change_title( map, l );
     }
 
     string? sa = n->get_prop( "STARTARROW" );

@@ -207,13 +207,13 @@ public class ExportOPML : Export {
   private void import_node( MindMap map, Node node, Xml.Node* parent, bool shown, ref int exp_id, Array<int>? expand_state, Theme theme ) {
 
     // Get the node name
-    string? n = parent->get_prop( "text" );
+    var n = parent->get_prop( "text" );
     if( n != null ) {
       node.name.text.insert_text( 0, n );
     }
 
     // Get the task information
-    string? t = parent->get_prop( "checked" );
+    var t = parent->get_prop( "checked" );
     if( t != null ) {
       node.enable_task( true );
       if( bool.parse( t ) ) {
@@ -222,9 +222,14 @@ public class ExportOPML : Export {
     }
 
     // Get the note information
-    string? o = parent->get_prop( "note" );
+    var o = parent->get_prop( "note" );
     if( o != null ) {
       node.note = o;
+    }
+
+    var _o = parent->get_prop( "_note" );
+    if( _o != null ) {
+      node.note = _o;
     }
 
     string? c = parent->get_prop( "category" );
