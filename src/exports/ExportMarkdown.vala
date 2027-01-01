@@ -29,6 +29,17 @@ public class ExportMarkdown : Export {
     public Node   node;
   }
 
+  // A connection read from the file, to be created once all nodes exist
+  private class Link {
+    public string from_id;
+    public string to_id;
+    public string source_id;
+    public string arrow;
+    public string label;
+    public bool   paired = false;
+    public string[] note_lines = {};
+  }
+
   //-------------------------------------------------------------
   // Constructor
   public ExportMarkdown() {
@@ -210,6 +221,63 @@ public class ExportMarkdown : Export {
   }
 
   //-------------------------------------------------------------
+  // Records a connection line found beneath the source node.  Each
+  // connection is listed at both of its ends, so the second listing
+  // is paired with the first rather than stored again.
+  private Link add_link( GenericArray<Link> links, string source_id, string target_id, string symbol, string label ) {
+
+    var link = new Link();
+    link.source_id = source_id;
+    link.from_id   = (symbol == "←") ? target_id : source_id;
+    link.to_id     = (symbol == "←") ? source_id : target_id;
+    link.label     = label;
+
+    switch( symbol ) {
+      case "↔" :  link.arrow = "both";    break;
+      case "—" :  link.arrow = "none";    break;
+      default  :  link.arrow = "fromto";  break;
+    }
+
+    var directed = (link.arrow == "fromto");
+
+    for( int i=0; i<links.length; i++ ) {
+      var other   = links[i];
+      var same    = (other.from_id == link.from_id) && (other.to_id == link.to_id);
+      var swapped = (other.from_id == link.to_id) && (other.to_id == link.from_id);
+      if( !other.paired && (other.source_id != source_id) && (other.arrow == link.arrow) &&
+          (other.label == label) && (same || (!directed && swapped)) ) {
+        other.paired = true;
+        return( other );
+      }
+    }
+
+    links.add( link );
+    return( link );
+
+  }
+
+  //-------------------------------------------------------------
+  // Creates the collected connections between the imported nodes.
+  private void create_connections( MindMap map, GenericArray<Link> links, HashTable<string,Node> anchors ) {
+    for( int i=0; i<links.length; i++ ) {
+      var link      = links[i];
+      var from_node = anchors.lookup( link.from_id );
+      var to_node   = anchors.lookup( link.to_id );
+      if( (from_node == null) || (to_node == null) ) continue;
+      var conn = new Connection( map, from_node );
+      conn.connect_to( to_node );
+      conn.style.connection_arrow = link.arrow;
+      if( link.label != "" ) {
+        conn.change_title( map, link.label );
+      }
+      if( link.note_lines.length > 0 ) {
+        conn.note = string.joinv( "\n", link.note_lines );
+      }
+      map.connections.add_connection( conn );
+    }
+  }
+
+  //-------------------------------------------------------------
   // Imports a mindmap from the given text
   private void import_text( string txt, MindMap map, string current_dir ) {
 
@@ -222,6 +290,27 @@ public class ExportMarkdown : Export {
       var table_rows = new Array<string>();
       Node? table_node = null;
 
+      var anchor_re = new Regex( "<a id=\"node-(\\d+)\"></a>" );
+      var link_re   = new Regex( "^(→|←|↔|—)\\s+(?:\\*((?:\\\\.|[^*\\\\])*)\\*\\s+)?\\[(?:\\\\.|[^\\]\\\\])*\\]\\(#node-(\\d+)\\)$" );
+      var escape_re = new Regex( "\\\\([\\\\\\[\\]*])" );
+      var anchors   = new HashTable<string,Node>( str_hash, str_equal );
+      var node_ids  = new HashTable<Node,string>( direct_hash, direct_equal );
+      var targets   = new GenericSet<string>( str_hash, str_equal );
+      var links     = new GenericArray<Link>();
+      var quote_re  = new Regex( "^(\\s*)> ?(.*)$" );
+
+      // The connection whose note may be on the following lines
+      Link? note_link   = null;
+      int   link_indent = 0;
+
+      // Find all anchors up front since links can point further down
+      MatchInfo anchor_info;
+      anchor_re.match( txt, 0, out anchor_info );
+      while( anchor_info.matches() ) {
+        targets.add( anchor_info.fetch( 1 ) );
+        anchor_info.next();
+      }
+
       // Populate the stack with the current node, if one exists.  Set the spaces
       // count to -1 so that everything but a new header is added to this node.
       if( current != null ) {
@@ -232,6 +321,24 @@ public class ExportMarkdown : Export {
 
         MatchInfo match_info;
         Node      node;
+
+        // A blockquote indented below a connection line is its note
+        if( note_link != null ) {
+          MatchInfo? quote_info = null;
+          // MatchInfo does not copy the string, so keep it in a local
+          var quote_line = line.replace( "\r", "" );
+          if( quote_re.match( quote_line, 0, out quote_info ) &&
+              (quote_info.fetch( 1 ).length > link_indent) ) {
+            var text = quote_info.fetch( 2 );
+            // Remove the hard line break added by the exporter
+            if( text.has_suffix( "  " ) ) {
+              text = text.substring( 0, text.length - 2 );
+            }
+            note_link.note_lines += text;
+            continue;
+          }
+          note_link = null;
+        }
 
         // If we found some useful text, include it here
         if( re.match( line, 0, out match_info ) ) {
@@ -252,6 +359,29 @@ public class ExportMarkdown : Export {
 
           apply_table_rows( map, table_node, table_rows );
           table_node = null;
+
+          // A connection line must be a list item below an anchored node
+          // and must point to an anchor that exists in this file
+          MatchInfo? link_info = null;
+          if( (stack.length > 0) && ((bullet == "-") || (bullet == "*") || (bullet == "+")) &&
+              link_re.match( stripped, 0, out link_info ) ) {
+            var source_id = node_ids.lookup( stack.index( stack.length - 1 ).node );
+            var target_id = link_info.fetch( 3 );
+            if( (source_id != null) && targets.contains( target_id ) ) {
+              var label = escape_re.replace( link_info.fetch( 2 ) ?? "", -1, 0, "\\1" );
+              link_indent = spaces;
+              note_link   = add_link( links, source_id, target_id, link_info.fetch( 1 ), label );
+              continue;
+            }
+          }
+
+          // Remove the anchor from the text, remembering its ID
+          string? anchor_id = null;
+          MatchInfo? id_info = null;
+          if( (bullet != ">") && anchor_re.match( str, 0, out id_info ) ) {
+            anchor_id = id_info.fetch( 1 );
+            str       = anchor_re.replace( str, -1, 0, "" );
+          }
 
           int ncomp = (stack.length > 0) ? node_compare( spaces, bullet, stack ) : -1;
 
@@ -301,11 +431,18 @@ public class ExportMarkdown : Export {
             }
           }
 
+          if( (anchor_id != null) && (stack.length > 0) ) {
+            var anchored = stack.index( stack.length - 1 ).node;
+            anchors.insert( anchor_id, anchored );
+            node_ids.insert( anchored, anchor_id );
+          }
+
         }
 
       }
 
       apply_table_rows( map, table_node, table_rows );
+      create_connections( map, links, anchors );
 
     } catch( GLib.RegexError err ) {
       // TBD
@@ -342,14 +479,77 @@ public class ExportMarkdown : Export {
   }
 
   //-------------------------------------------------------------
+  // Returns true if the given node is at either end of a connection.
+  private bool has_connection( Array<Connection> conns, Node node ) {
+    for( int i=0; i<conns.length; i++ ) {
+      var conn = conns.index( i );
+      if( (conn.from_node == node) || (conn.to_node == node) ) {
+        return( true );
+      }
+    }
+    return( false );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the HTML anchor that connection links point to.  Only
+  // connected nodes get one.
+  private string node_anchor( Array<Connection> conns, Node node ) {
+    return( has_connection( conns, node ) ? "<a id=\"node-%d\"></a>".printf( node.id() ) : "" );
+  }
+
+  //-------------------------------------------------------------
+  // Returns the arrow character for a connection as seen from one
+  // of its ends.
+  private string connection_arrow( Connection conn, bool from_end ) {
+    switch( conn.style.connection_arrow ) {
+      case "fromto" :  return( from_end ? "→" : "←" );
+      case "tofrom" :  return( from_end ? "←" : "→" );
+      case "both"   :  return( "↔" );
+      default       :  return( "—" );
+    }
+  }
+
+  //-------------------------------------------------------------
+  // Makes the given text safe to place within a link or emphasis.
+  private string escape_inline( string str ) {
+    return( str.replace( "\\", "\\\\" ).replace( "[", "\\[" ).replace( "]", "\\]" ).replace( "*", "\\*" ).replace( "\n", " " ).strip() );
+  }
+
+  //-------------------------------------------------------------
+  // Returns one list item for each connection attached to the node.
+  private string export_connections( Array<Connection> conns, Node node, string bullet, string prefix ) {
+    var retval = "";
+    for( int i=0; i<conns.length; i++ ) {
+      var conn     = conns.index( i );
+      var from_end = (conn.from_node == node);
+      if( !from_end && (conn.to_node != node) ) continue;
+      var other = from_end ? conn.to_node : conn.from_node;
+      if( other == null ) continue;
+      var label = (conn.title != null) ? escape_inline( conn.title.text.text ) : "";
+      if( label != "" ) {
+        label = "*" + label + "* ";
+      }
+      retval += "%s%s%s %s[%s](#node-%d)\n".printf( prefix, bullet, connection_arrow( conn, from_end ), label, escape_inline( other.name.text.text ), other.id() );
+
+      // The note is written once, beneath the "from" node's listing
+      if( from_end && (conn.note != "") ) {
+        var quote = prefix + "  > ";
+        retval += quote + conn.note.replace( "\n", "  \n" + quote ) + "\n";
+      }
+    }
+    return( retval );
+  }
+
+  //-------------------------------------------------------------
   // Draws each of the top-level nodes
   private string export_top_nodes( MindMap map, string? imgdir ) {
 
     var retval = "";
     var nodes  = map.get_nodes();
+    var conns  = map.connections.connections;
 
     for( int i=0; i<nodes.length; i++ ) {
-      var title = "# " + nodes.index( i ).name.text.text + "\n\n";
+      var title = "# " + node_anchor( conns, nodes.index( i ) ) + nodes.index( i ).name.text.text + "\n\n";
       retval += title;
       if( nodes.index( i ).note != "" ) {
         var note = "> " + nodes.index( i ).note.replace( "\n", "  \n> " ) + "\n\n";
@@ -358,10 +558,14 @@ public class ExportMarkdown : Export {
       if( nodes.index( i ).table != null ) {
         retval += nodes.index( i ).table.to_markdown() + "\n\n";
       }
+      var links = export_connections( conns, nodes.index( i ), "- ", "" );
+      if( links != "" ) {
+        retval += links + "\n";
+      }
       var children = nodes.index( i ).children();
       var child_title_prefix = child_title_prefix( nodes.index( i ), "#" );
       for( int j=0; j<children.length; j++ ) {
-        retval += export_node( map.image_manager, children.index( j ), child_title_prefix, imgdir, "" );
+        retval += export_node( map.image_manager, conns, children.index( j ), child_title_prefix, imgdir, "" );
       }
     }
 
@@ -413,7 +617,7 @@ public class ExportMarkdown : Export {
 
   //-------------------------------------------------------------
   // Draws the given node and its children to the output stream
-  private string export_node( ImageManager im, Node node, string title_prefix, string? imgdir, string prefix ) {
+  private string export_node( ImageManager im, Array<Connection> conns, Node node, string title_prefix, string? imgdir, string prefix ) {
 
     var retval = "";
     var title  = prefix + (node.is_in_sequence() ? "%d. ".printf( node.index() + 1 ) : title_prefix);
@@ -439,6 +643,7 @@ public class ExportMarkdown : Export {
     var child_title_prefix = child_title_prefix( node, title_prefix );
     var child_prefix = (title_prefix.get_char( 0 ) == '#') ? "" : (prefix + string.nfill( get_scale( "indent-spaces" ), ' ' ));
 
+    title  += node_anchor( conns, node );
     title  += node.name.text.text.replace( "\n", prefix + " " ) + "\n";
     retval += title;
 
@@ -451,11 +656,22 @@ public class ExportMarkdown : Export {
       retval += child_prefix + "  " + node.table.to_markdown().replace( "\n", "\n" + child_prefix + "  " ) + "\n";
     }
 
+    // Connections share the list style of any child list items
+    var link_bullet = (child_title_prefix.get_char( 0 ) == '#') ? "- " : child_title_prefix;
+    var links       = export_connections( conns, node, link_bullet, child_prefix );
+    if( links != "" ) {
+      // Keep the list from being absorbed into a preceding note or table
+      if( (node.note != "") || (node.table != null) ) {
+        retval += "\n";
+      }
+      retval += links;
+    }
+
     retval += "\n";
 
     var children = node.children();
     for( int i=0; i<children.length; i++ ) {
-      retval += export_node( im, children.index( i ), child_title_prefix, imgdir, child_prefix );
+      retval += export_node( im, conns, children.index( i ), child_title_prefix, imgdir, child_prefix );
     }
 
     return( retval );
