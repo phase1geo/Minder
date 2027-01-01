@@ -494,7 +494,7 @@ public class ExportMarkdown : Export {
   // Returns the HTML anchor that connection links point to.  Only
   // connected nodes get one.
   private string node_anchor( Array<Connection> conns, Node node ) {
-    return( has_connection( conns, node ) ? "<a id=\"node-%d\"></a>".printf( node.id() ) : "" );
+    return( (has_connection( conns, node ) && get_bool( "include-connections" )) ? "<a id=\"node-%d\"></a>".printf( node.id() ) : "" );
   }
 
   //-------------------------------------------------------------
@@ -519,22 +519,24 @@ public class ExportMarkdown : Export {
   // Returns one list item for each connection attached to the node.
   private string export_connections( Array<Connection> conns, Node node, string bullet, string prefix ) {
     var retval = "";
-    for( int i=0; i<conns.length; i++ ) {
-      var conn     = conns.index( i );
-      var from_end = (conn.from_node == node);
-      if( !from_end && (conn.to_node != node) ) continue;
-      var other = from_end ? conn.to_node : conn.from_node;
-      if( other == null ) continue;
-      var label = (conn.title != null) ? escape_inline( conn.title.text.text ) : "";
-      if( label != "" ) {
-        label = "*" + label + "* ";
-      }
-      retval += "%s%s%s %s[%s](#node-%d)\n".printf( prefix, bullet, connection_arrow( conn, from_end ), label, escape_inline( other.name.text.text ), other.id() );
+    if( get_bool( "include-connections" ) ) {
+      for( int i=0; i<conns.length; i++ ) {
+        var conn     = conns.index( i );
+        var from_end = (conn.from_node == node);
+        if( !from_end && (conn.to_node != node) ) continue;
+        var other = from_end ? conn.to_node : conn.from_node;
+        if( other == null ) continue;
+        var label = (conn.title != null) ? escape_inline( conn.title.text.text ) : "";
+        if( label != "" ) {
+          label = "*" + label + "* ";
+        }
+        retval += "%s%s%s %s[%s](#node-%d)\n".printf( prefix, bullet, connection_arrow( conn, from_end ), label, escape_inline( other.name.text.text ), other.id() );
 
-      // The note is written once, beneath the "from" node's listing
-      if( from_end && (conn.note != "") ) {
-        var quote = prefix + "  > ";
-        retval += quote + conn.note.replace( "\n", "  \n" + quote ) + "\n";
+        // The note is written once, beneath the "from" node's listing
+        if( from_end && (conn.note != "") ) {
+          var quote = prefix + "  > ";
+          retval += quote + conn.note.replace( "\n", "  \n" + quote ) + "\n";
+        }
       }
     }
     return( retval );
@@ -691,6 +693,8 @@ public class ExportMarkdown : Export {
     add_setting_bool( "include-image-links", grid, _( "Include image links" ),
       _( "Creates a directory containing the Markdown and embedded images" ), false );
 
+    add_setting_bool( "include-connections", grid, _( "Include connections" ), null, false );
+
   }
 
   //-------------------------------------------------------------
@@ -700,6 +704,7 @@ public class ExportMarkdown : Export {
     node->set_prop( "header-depth", get_scale( "header-depth" ).to_string() );
     node->set_prop( "indent-spaces", get_scale( "indent-spaces" ).to_string() );
     node->set_prop( "include-image-links", get_bool( "include-image-links" ).to_string() );
+    node->set_prop( "include-connections", get_bool( "include-connections" ).to_string() );
 
   }
 
@@ -720,6 +725,11 @@ public class ExportMarkdown : Export {
     var i = node->get_prop( "include-image-links" );
     if( i != null ) {
       set_bool( "include-image-links", bool.parse( i ) );
+    }
+
+    var c = node->get_prop( "include-connections" );
+    if( c != null ) {
+      set_bool( "include-connections", bool.parse( c ) );
     }
 
   }
