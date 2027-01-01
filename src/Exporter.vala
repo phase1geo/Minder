@@ -129,6 +129,7 @@ public class Exporter : Box {
   public void do_export_to_file( MainWindow win, Export export ) {
 
     var dialog = Utils.make_file_chooser( _( "Export As %s" ).printf( export.label ), _( "Export" ) );
+    Utils.set_chooser_folder( dialog, true );
 
     // Set the default filename
     var default_fname = Utils.rootname( win.get_current_map().doc.filename );
@@ -156,6 +157,7 @@ public class Exporter : Box {
           } else {
             Utils.create_error_dialog( win, _( "Export failed" ), error_msg );
           }
+          Utils.store_chooser_folder( file.get_path(), false, true );
         }
       } catch( Error e ) {}
     });

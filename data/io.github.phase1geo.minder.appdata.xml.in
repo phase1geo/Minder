@@ -83,17 +83,25 @@
   <releases>
     <release version="3.1.2" date="2027-01-01">
       <description>
+        <p>New</p>
+        <ul>
+          <li>Added connections to Markdown exporter.</li>
+        </ul> 
         <p>Changes</p>
         <ul>
           <li>When nodes are in manual layout, arrow keys more accurately select nodes based on direction.</li>
           <li>Arrow keys select nodes that are within different subtree or tree when we can no longer traverse the current subtree or tree.</li>
           <li>Attempting to select folded node with keyboard will now automatically unfold the subtree first.</li>
+          <li>Enhanced OPML import to accept nodes in '_note' properties.</li>
+          <li>Separated saved open/save directory from export directory in gsettings.</li>
         </ul>
         <p>Bug Fixes</p>
         <ul>
           <li>Fixed issue in Freemind and Freeplane export that could lead to bad node text output (thanks to @Claniel).</li>
           <li>Fixed issues with Freeplane importing.</li>
           <li>Folding a subtree containing a selected node will change the selection to the folded parent node.</li>
+          <li>Fixed issue where connection text was missing in Freemind/Freeplane export/import.</li>
+          <li>Fixed issue where connection titles were still displayed when connection was hidden due to node folding.</li>
         </ul>
       </description>
     </release>

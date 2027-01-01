@@ -1802,6 +1802,7 @@ public class MainWindow : Gtk.ApplicationWindow {
   public void do_open( bool dir ) {
 
     var dialog = Utils.make_file_chooser( (dir ? _( "Open Directory" ) : _( "Open File" )), _( "Open" ) );
+    Utils.set_chooser_folder( dialog, false );
 
     var filters = new GLib.ListStore( typeof( FileFilter ) );
 
@@ -1832,7 +1833,7 @@ public class MainWindow : Gtk.ApplicationWindow {
           var file = dialog.select_folder.end( res );
           if( file != null ) {
             open_file( file.get_path(), dir );
-            Utils.store_chooser_folder( file.get_path(), dir );
+            Utils.store_chooser_folder( file.get_path(), dir, false );
             get_current_map( "do_open" ).canvas.grab_focus();
           }
         } catch( Error e ) {}
@@ -1843,7 +1844,7 @@ public class MainWindow : Gtk.ApplicationWindow {
           var file = dialog.open.end( res );
           if( file != null ) {
             open_file( file.get_path(), dir );
-            Utils.store_chooser_folder( file.get_path(), dir );
+            Utils.store_chooser_folder( file.get_path(), dir, false );
             get_current_map( "do_open" ).canvas.grab_focus();
           }
         } catch( Error e ) {}
@@ -2021,6 +2022,8 @@ public class MainWindow : Gtk.ApplicationWindow {
     var dialog  = Utils.make_file_chooser( _( "Save File" ), _( "Save" ) );
     var filters = new GLib.ListStore( typeof( FileFilter ) );
 
+    Utils.set_chooser_folder( dialog, false );
+
     var filter = new FileFilter();
     filter.set_filter_name( _( "Minder" ) );
     filter.add_pattern( "*.minder" );
@@ -2057,7 +2060,7 @@ public class MainWindow : Gtk.ApplicationWindow {
             set_tab_label_info( _nb.page, map.editable, map.doc.label, fname );
             update_title( map );
             save_tab_state( _nb.page );
-            Utils.store_chooser_folder( fname, false );
+            Utils.store_chooser_folder( fname, false, false );
             map.canvas.grab_focus();
           }
         }

@@ -396,24 +396,6 @@ public class Utils {
   }
 
   //-------------------------------------------------------------
-  // Sets the default folder in the given file dialog to the
-  // last directory used.
-  public static void set_chooser_folder( FileDialog dialog ) {
-    var dir = Minder.settings.get_string( "last-directory" );
-    if( dir != "" ) {
-      var file = File.new_for_path( dir );
-      dialog.set_initial_folder( file );
-    }
-  }
-
-  //-------------------------------------------------------------
-  // Stores the last used directory in GLib settings.
-  public static void store_chooser_folder( string file, bool is_dir ) {
-    var dir = is_dir ? file : GLib.Path.get_dirname( file );
-    Minder.settings.set_string( "last-directory", dir );
-  }
-
-  //-------------------------------------------------------------
   // Returns the child widget at the given index of the parent
   // widget (or null if one does not exist)
   public static Widget? get_child_at_index( Widget parent, int index ) {
@@ -434,6 +416,24 @@ public class Utils {
       index++;
     }
     return( (current_child == null) ? -1 : index );
+  }
+
+  //-------------------------------------------------------------
+  // Sets the default folder in the given file dialog to the
+  // last directory used.
+  public static void set_chooser_folder( FileDialog dialog, bool for_export ) {
+    var dir = Minder.settings.get_string( for_export ? "last-export-directory" : "last-directory" );
+    if( dir != "" ) {
+      var file = File.new_for_path( dir );
+      dialog.set_initial_folder( file );
+    }
+  }
+
+  //-------------------------------------------------------------
+  // Stores the last used directory in GLib settings.
+  public static void store_chooser_folder( string file, bool is_dir, bool for_export ) {
+    var dir = is_dir ? file : GLib.Path.get_dirname( file );
+    Minder.settings.set_string( (for_export ? "last-export-directory" : "last-directory"), dir );
   }
 
   //-------------------------------------------------------------
