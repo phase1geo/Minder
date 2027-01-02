@@ -627,7 +627,7 @@ public class MindMap {
     var selectable = false;
     for( int i=0; i<nodes.length; i++ ) {
       var node = nodes.index( i );
-      selectable |= (!node.is_leaf() && !node.folded);
+      selectable |= node.is_summarized() || (!node.is_leaf() && !node.folded);
     }
     return( selectable );
   }
@@ -636,7 +636,11 @@ public class MindMap {
   // Selects the last selected child node of the current node.
   public void select_child_node() {
     var current = get_current_node();
-    if( (current != null) && !current.is_leaf() && !current.folded ) {
+    if( (current != null) && current.is_summarized() ) {
+      if( select_node( current.summary_node() ) ) {
+        queue_draw();
+      }
+    } else if( (current != null) && !current.is_leaf() && !current.folded ) {
       if( select_node( current.last_selected_child ?? current.children().index( 0 ) ) ) {
         queue_draw();
       }

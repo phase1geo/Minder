@@ -636,9 +636,7 @@ public class Selection {
       if( is_node_selected( node ) ) {
         nodes.append_val( node );
       }
-      if( node.traversable() ) {
-        ordered_nodes_helper( node.children(), ref nodes );
-      }
+      ordered_nodes_helper( node.children(), ref nodes );
     }
   }
 

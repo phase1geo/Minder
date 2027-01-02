@@ -62,7 +62,7 @@ public class AnimatorPositions : Object {
       _old_y.append_val( n.posy );
       _node.append_val( n );
     }
-    if( n.traversable() && (!excluded || (n.mode == NodeMode.SELECTED)) ) {
+    if( !excluded || (n.mode == NodeMode.SELECTED) ) {
       for( int i=0; i<n.children().length; i++ ) {
         gather_old_positions( n.children().index( i ), exclude_selected );
       }

@@ -39,7 +39,7 @@ public class UndoNodeSummary : UndoItem {
   //-------------------------------------------------------------
   // Performs an undo operation for this data
   public override void undo( MindMap map ) {
-    // _n.detach( _n.side );
+    _n.detach_all();
     if( map.get_current_node() == _n ) {
       map.set_current_node( null );
     }
@@ -50,7 +50,7 @@ public class UndoNodeSummary : UndoItem {
   //-------------------------------------------------------------
   // Performs a redo operation
   public override void redo( MindMap map ) {
-    // _n.attach( _first, -1, null );
+    _n.attach_all();
     map.set_current_node( _n );
     map.queue_draw();
     map.auto_save();

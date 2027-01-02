@@ -200,7 +200,7 @@ public class NodeMenu : BaseMenu {
   // foldable.
   private bool node_foldable() {
     Node? current = map.get_current_node();
-    return( (current != null) && !current.is_leaf() );
+    return( (current != null) && (current.is_summarized() || !current.is_leaf()) );
   }
 
   //-------------------------------------------------------------

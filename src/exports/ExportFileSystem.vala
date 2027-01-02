@@ -51,7 +51,7 @@ public class ExportFileSystem : Export {
   private bool export_node( string dname, Node node, out string error_msg ) {
     var path = Path.build_filename( dname, node.name.text.text );
     error_msg = "";
-    if( node.is_leaf() ) {
+    if( node.children().length == 0 ) {
       try {
         FileUtils.set_contents( path, node.note );
       } catch( FileError e ) {

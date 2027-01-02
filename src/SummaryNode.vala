@@ -24,6 +24,7 @@ using Cairo;
 public class SummaryNode : Node {
 
   private List<Node> _nodes;
+  private Node?      _anchor = null;  // Summarized node which holds us in its children
   private double?    _first_xy = null;
   private double?    _last_xy  = null;
 
@@ -225,20 +226,79 @@ public class SummaryNode : Node {
   }
 
   //-------------------------------------------------------------
+  // We are stored in the tree exactly once, as the child of one of
+  // our summarized nodes.  This makes the given node that holder.
+  private void anchor_to( Node node ) {
+    if( _anchor == node ) return;
+    release_anchor();
+    node.children().append_val( this );
+    _anchor = node;
+    parent  = node;
+  }
+
+  //-------------------------------------------------------------
+  // Removes us from the children of the node which holds us
+  private void release_anchor() {
+    if( _anchor == null ) return;
+    var children = _anchor.children();
+    for( int i=0; i<children.length; i++ ) {
+      if( children.index( i ) == this ) {
+        children.remove_index( i );
+        break;
+      }
+    }
+    _anchor = null;
+  }
+
+  //-------------------------------------------------------------
+  // Moves us to the last summarized node which is currently in the
+  // tree, ignoring the skip node (which is about to be detached).
+  // If no such node exists, we stay where we are.
+  public void reanchor( Node? skip = null ) {
+    Node? best       = null;
+    var   best_index = -1;
+    foreach( var node in _nodes ) {
+      if( (node != skip) && (node.parent != null) && (node.index() > best_index) ) {
+        best       = node;
+        best_index = node.index();
+      }
+    }
+    if( best != null ) {
+      anchor_to( best );
+    }
+  }
+
+  //-------------------------------------------------------------
+  // Returns true if our summarized nodes form a valid summary:
+  // two or more consecutive siblings on the same side.
+  public bool validate() {
+    if( _nodes.length() < 2 ) return( false );
+    var first = first_node();
+    var index = first.index();
+    foreach( var node in _nodes ) {
+      if( (node.summarizer != this) || (node.parent != first.parent) ||
+          (node.side != first.side) || (node.index() != index++) ) {
+        return( false );
+      }
+    }
+    return( true );
+  }
+
+  //-------------------------------------------------------------
   // Attach ourself to the list of nodes
   public void attach_nodes( Node p, Array<Node> nodes, bool sort, Theme? theme ) {
     assert( nodes.length > 0 );
     for( int i=0; i<nodes.length; i++ ) {
       var node = nodes.index( i );
       _nodes.append( node );
-      node.children().append_val( this );
+      node.summarizer = this;
       connect_node( node );
     }
     p.moved.connect( parent_moved );
     if( sort ) {
       sort_nodes();
     } else {
-      parent = last_node();
+      anchor_to( last_node() );
       update_tree_bboxes();
     }
     layout.handle_update_by_insert( parent, this, -1 );
@@ -272,11 +332,11 @@ public class SummaryNode : Node {
   // values (used in undo/redo operations)
   public void attach_all() {
     foreach( var node in _nodes ) {
-      node.children().append_val( this );
+      node.summarizer = this;
       connect_node( node );
     }
     first_node().parent.moved.connect( parent_moved );
-    parent = last_node();
+    anchor_to( last_node() );
   }
 
   //-------------------------------------------------------------
@@ -284,9 +344,10 @@ public class SummaryNode : Node {
   public void detach_all() {
     first_node().parent.moved.disconnect( parent_moved );
     foreach( var node in _nodes ) {
-      node.children().remove_index( 0 );
+      node.summarizer = null;
       disconnect_node( node );
     }
+    release_anchor();
     parent = null;
   }
 
@@ -318,7 +379,7 @@ public class SummaryNode : Node {
       return( (a.index() == b.index()) ? 0 :
               (a.index() <  b.index()) ? -1 : 1 );
     });
-    parent = last_node();
+    reanchor();
     update_tree_bboxes();
   }
 
@@ -327,7 +388,7 @@ public class SummaryNode : Node {
   public void add_node( Node node ) {
 
     _nodes.append( node );
-    node.children().append_val( this );
+    node.summarizer = this;
     connect_node( node );
     sort_nodes();
 
@@ -352,7 +413,10 @@ public class SummaryNode : Node {
     var update_color = (node == parent);
 
     _nodes.remove( node );
-    node.children().remove_range( 0, 1 );
+    node.summarizer = null;
+    if( _anchor == node ) {
+      release_anchor();
+    }
     disconnect_node( node );
     sort_nodes();
 

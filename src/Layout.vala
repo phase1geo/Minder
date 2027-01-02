@@ -56,26 +56,24 @@ public class Layout : Object {
   public virtual void initialize( Node parent ) {
     var list = new SList<Node>();
     parent.side = side_mapping( parent.side );
-    if( parent.traversable() ) {
-      for( int i=0; i<parent.children().length; i++ ) {
-        var n = parent.children().index( i );
-        initialize( n );
-        if( !n.is_summary() ) {
-          list.append( n );
-        }
+    for( int i=0; i<parent.children().length; i++ ) {
+      var n = parent.children().index( i );
+      initialize( n );
+      if( !n.is_summary() ) {
+        list.append( n );
       }
-      list.@foreach((item) => {
-        item.detach( item.side );
-      });
-      list.@foreach((item) => {
-        item.attach_init( parent, -1 );
-      });
-      /*
-      if( parent.last_summarized() ) {
-        parent.summary_node().nodes_changed( 1, 1, "layout.initialize" );
-      }
-      */
     }
+    list.@foreach((item) => {
+      item.detach( item.side );
+    });
+    list.@foreach((item) => {
+      item.attach_init( parent, -1 );
+    });
+    /*
+    if( parent.last_summarized() ) {
+      parent.summary_node().nodes_changed( 1, 1, "layout.initialize" );
+    }
+    */
   }
 
   //-------------------------------------------------------------
@@ -244,7 +242,6 @@ public class Layout : Object {
   // children nodes.
   public virtual void propagate_side( Node parent, NodeSide side ) {
 
-    if( !parent.traversable() ) return;
 
     double px, py, pw, ph;
     var margin = parent.style.branch_margin;

@@ -1984,12 +1984,11 @@ public class MapModel {
     var nodes = _map.selected.ordered_nodes();
     if( nodes.length < 2 ) return( false );
     var first = nodes.index( 0 );
-    if( first.is_leaf() && !first.is_summarized() ) {
-      for( int i=1; i<nodes.length; i++ ) {
-        var prev = nodes.index( i - 1 );
-        var node = nodes.index( i );
-        if( (prev.parent != node.parent) || (prev.side != node.side) || ((prev.index() + 1) != node.index()) || !node.is_leaf() || node.is_summarized() ) return( false );
-      }
+    if( !first.is_leaf() || first.is_summarized() ) return( false );
+    for( int i=1; i<nodes.length; i++ ) {
+      var prev = nodes.index( i - 1 );
+      var node = nodes.index( i );
+      if( (prev.parent != node.parent) || (prev.side != node.side) || ((prev.index() + 1) != node.index()) || !node.is_leaf() || node.is_summarized() ) return( false );
     }
     return( true );
   }

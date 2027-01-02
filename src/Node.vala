@@ -283,6 +283,7 @@ public class Node : Object {
   protected double       _task_radius  = 7;
   protected double       _alpha        = 1.0;
   protected Array<Node>  _children;
+
   private   NodeMode     _mode         = NodeMode.NONE;
   private   NodeBounds   _tree_bbox;
   private   int          _task_count   = 0;
@@ -307,6 +308,11 @@ public class Node : Object {
   private   Tags         _tags;
   private   int          _priority       = 0;
   private   SequenceNum? _priority_text  = null;
+
+  //-------------------------------------------------------------
+  // The summary node which summarizes this node, or null if this
+  // node is not summarized.  Maintained by SummaryNode.
+  public SummaryNode? summarizer = null;
 
   // Node signals
   public signal void moved( double diffx, double diffy );
@@ -441,10 +447,8 @@ public class Node : Object {
         _link_color      = value;
         _link_color_set  = true;
         _link_color_root = true;
-        if( traversable() ) {
-          for( int i=0; i<_children.length; i++ ) {
-            _children.index( i ).link_color_child = value;
-          }
+        for( int i=0; i<_children.length; i++ ) {
+          _children.index( i ).link_color_child = value;
         }
       }
     }
@@ -460,10 +464,8 @@ public class Node : Object {
       if( !link_color_root ) {
         _link_color     = value;
         _link_color_set = true;
-        if( traversable() ) {
-          for( int i=0; i<_children.length; i++ ) {
-            _children.index( i ).link_color_child = value;
-          }
+        for( int i=0; i<_children.length; i++ ) {
+          _children.index( i ).link_color_child = value;
         }
       }
     }
@@ -502,10 +504,8 @@ public class Node : Object {
           _table.set_font( _style.node_font.get_family(), (_style.node_font.get_size() / Pango.SCALE) );
         }
         name.max_width = style.node_width;
-        if( traversable() ) {
-          for( int i=0; i<_children.length; i++ ) {
-            _layout.apply_margin( _children.index( i ) );
-          }
+        for( int i=0; i<_children.length; i++ ) {
+          _layout.apply_margin( _children.index( i ) );
         }
         if( _callout != null ) {
           _callout.position_text( false );
@@ -520,10 +520,8 @@ public class Node : Object {
     }
     set {
       _layout = value;
-      if( traversable() ) {
-        for( int i=0; i<_children.length; i++ ) {
-          _children.index( i ).layout = value;
-        }
+      for( int i=0; i<_children.length; i++ ) {
+        _children.index( i ).layout = value;
       }
     }
   }
@@ -575,10 +573,8 @@ public class Node : Object {
     }
     set {
       _alpha = value;
-      if( traversable() ) {
-        for( int i=0; i<_children.length; i++ ) {
-          _children.index( i ).alpha = value;
-        }
+      for( int i=0; i<_children.length; i++ ) {
+        _children.index( i ).alpha = value;
       }
       if( _callout != null ) {
         _callout.alpha = _alpha;
@@ -725,7 +721,6 @@ public class Node : Object {
     _name      = new CanvasText.with_text( map, "" );
     _name.resized.connect( position_text_and_update_size );
     _tags      = new Tags();
-    siblings.append_val( this );
     load( map, n, isroot, sibling_parent, ref siblings );
   }
 
@@ -863,10 +858,8 @@ public class Node : Object {
     if( _alpha < 1.0 ) {
       _alpha = value;
     }
-    if( traversable() ) {
-      for( int i=0; i<_children.length; i++ ) {
-        _children.index( i ).update_alpha( value );
-      }
+    for( int i=0; i<_children.length; i++ ) {
+      _children.index( i ).update_alpha( value );
     }
   }
 
@@ -1112,18 +1105,6 @@ public class Node : Object {
   }
 
   //-------------------------------------------------------------
-  // Returns true if the node does not have a parent.
-  public bool is_root() {
-    return( parent == null );
-  }
-
-  //-------------------------------------------------------------
-  // Returns true if this node can be traversed in the hierarchy.
-  public bool traversable() {
-    return( !is_summarized() || last_summarized() );
-  }
-
-  //-------------------------------------------------------------
   // Returns if this is a summary node.
   public virtual bool is_summary() {
     return( false );
@@ -1132,31 +1113,26 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Returns true if this node is summarized in the mindmap.
   public virtual bool is_summarized() {
-    return( (_children.length == 1) && _children.index( 0 ).is_summary() );
+    return( summarizer != null );
   }
 
   //-------------------------------------------------------------
   // Returns true if this node is the first node of a summary node.
   public virtual bool first_summarized() {
-    var sn = (_children.index( 0 ) as SummaryNode);
-    return( is_summarized() && (sn != null) && (sn.first_node() == this) );
+    return( (summarizer != null) && (summarizer.first_node() == this) );
   }
 
   //-------------------------------------------------------------
   // Returns true if this node is the last node of a summary node.
   public virtual bool last_summarized() {
-    var sn = (_children.index( 0 ) as SummaryNode);
-    return( is_summarized() && (sn != null) && (sn.last_node() == this) );
+    return( (summarizer != null) && (summarizer.last_node() == this) );
   }
 
   //-------------------------------------------------------------
   // Returns the summary node this node is attached to if it is
   // summarized; otherwise, returns null.
   public SummaryNode? summary_node() {
-    if( is_summarized() ) {
-      return( (SummaryNode)children().index( 0 ) );
-    }
-    return( null );
+    return( summarizer );
   }
 
   //-------------------------------------------------------------
@@ -1202,21 +1178,24 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Returns the number of descendants within this node.
   public int descendant_count() {
-    if( !traversable() ) {
-      return( 0 );
-    } else {
-      var count = (int)_children.length;
-      for( int i=0; i<_children.length; i++ ) {
-        count += _children.index( i ).descendant_count();
-      }
-      return( count );
+    var count = (int)_children.length;
+    for( int i=0; i<_children.length; i++ ) {
+      count += _children.index( i ).descendant_count();
     }
+    return( count );
   }
 
   //-------------------------------------------------------------
-  // Returns true if the node is a leaf node.
+  // Returns true if the node does not have a parent.
+  public bool is_root() {
+    return( parent == null );
+  }
+
+  //-------------------------------------------------------------
+  // Returns true if the node is a leaf node.  A summarized node is
+  // always a leaf, even when it holds its summary node.
   public bool is_leaf() {
-    return( (parent != null) && (_children.length == 0) );
+    return( (parent != null) && ((_children.length == 0) || is_summarized()) );
   }
 
   //-------------------------------------------------------------
@@ -1915,7 +1894,8 @@ public class Node : Object {
   //-------------------------------------------------------------
   // Loads the child nodes.
   private void load_nodes( Xml.Node* n, Node? sibling_parent, ref Array<Node> siblings ) {
-    var nodes = new Array<Node>();
+    var nodes     = new Array<Node>();
+    var summaries = new Gee.HashSet<string>();
     for( Xml.Node* it = n->children; it != null; it = it->next ) {
       if( it->type == Xml.ElementType.ELEMENT_NODE ) {
         switch( it->name ) {
@@ -1924,9 +1904,20 @@ public class Node : Object {
             node.attach( this, -1, null );
             break;
           case "summary-node" :
-            var node = new SummaryNode.from_xml( _map, _layout, it, ref nodes );
-            node.attach_nodes( sibling_parent, siblings, false, null );
-            siblings.remove_range( 0, siblings.length );
+            // Older releases could save a summary node more than once and
+            // without marking its summarized nodes.  Load one copy and, if
+            // nothing is waiting for it, let it summarize this node so that
+            // it and its subtree are not lost.
+            var id = it->get_prop( "id" ) ?? "";
+            if( (sibling_parent != null) && !summaries.contains( id ) ) {
+              if( siblings.length == 0 ) {
+                siblings.append_val( this );
+              }
+              var node = new SummaryNode.from_xml( _map, _layout, it, ref nodes );
+              node.attach_nodes( sibling_parent, siblings, false, null );
+              siblings.remove_range( 0, siblings.length );
+              summaries.add( id );
+            }
             break;
         }
       }
@@ -2155,7 +2146,7 @@ public class Node : Object {
       node->add_child( _callout.save() );
     }
 
-    if( (_children.length > 0) && traversable() ) {
+    if( _children.length > 0 ) {
       Xml.Node* nodes = new Xml.Node( null, "nodes" );
       for( int i=0; i<_children.length; i++ ) {
         _children.index( i ).save( nodes );
@@ -2306,7 +2297,7 @@ public class Node : Object {
         _children.index( i ).set_fold( value, deep, changed );
       }
     }
-    if( folded != value ) {
+    if( (folded != value) && !(value && is_summarized()) ) {
       folded = value;
       if( changed != null ) {
         changed.append_val( this );
@@ -2623,6 +2614,9 @@ public class Node : Object {
     assert( !is_summary() );
 
     if( parent != null ) {
+      if( summarizer != null ) {
+        summarizer.reanchor( this );
+      }
       int idx = index();
       propagate_task_info_up( (0 - _task_count), (0 - _task_done) );
       parent.children().remove_index( idx );
@@ -2667,6 +2661,9 @@ public class Node : Object {
       }
       _map.model.remove_root_node( this );
     } else {
+      if( summarizer != null ) {
+        summarizer.reanchor( this );
+      }
       int idx = index();
       propagate_task_info_up( (0 - _task_count), (0 - _task_done) );
       parent.children().remove_index( idx );
@@ -2679,6 +2676,7 @@ public class Node : Object {
       }
       attached = false;
       for( int i=(int)(_children.length - 1); i>=0; i-- ) {
+        if( _children.index( i ).is_summary() ) continue;
         moved.disconnect( _children.index( i ).parent_moved );
         _children.index( i )._sequence_num = null;
         _children.index( i ).attach( parent, idx, null, false );
@@ -2693,8 +2691,13 @@ public class Node : Object {
   public virtual void attach_only( Node? prev_parent, int prev_index ) {
     assert( !is_summary() );
     var temp = new Array<Node>();
+    Node? held = null;
     for( int i=(int)(children().length - 1); i>=0; i-- ) {
       var child = children().index( i );
+      if( child.is_summary() ) {
+        held = child;
+        continue;
+      }
       if( child.is_root() ) {
         _map.model.remove_root_node( child );
       } else {
@@ -2715,6 +2718,9 @@ public class Node : Object {
     for( int i=0; i<temp.length; i++ ) {
       var child = temp.index( i );
       child.attach_init( this, -1 );
+    }
+    if( held != null ) {
+      children().append_val( held );
     }
   }
 
@@ -2769,6 +2775,9 @@ public class Node : Object {
       }
     }
     parent.moved.connect( this.parent_moved );
+    if( summarizer != null ) {
+      summarizer.reanchor();
+    }
     if( layout != null ) {
       layout.handle_update_by_insert( parent, this, index );
     }
@@ -3869,7 +3878,7 @@ public class Node : Object {
     if( !is_root() ) {
       draw_link( ctx, theme );
     }
-    if( !folded && traversable() ) {
+    if( !folded ) {
       var int_child_len = (int)_children.length;
       if( int_child_len > 0 ) {
         var first_side = side_count( _children.index( 0 ).side );
@@ -3885,7 +3894,7 @@ public class Node : Object {
   // Draw this node and all child nodes.
   public void draw_all( Context ctx, Theme theme, Node? current, bool motion, bool exporting ) {
     if( this != current ) {
-      if( !folded && traversable() ) {
+      if( !folded ) {
         for( int i=0; i<_children.length; i++ ) {
           _children.index( i ).draw_all( ctx, theme, current, motion, exporting );
         }
